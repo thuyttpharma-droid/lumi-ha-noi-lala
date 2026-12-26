@@ -537,7 +537,7 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
   try{await navigator.clipboard.writeText(t);$('#ssCopy').textContent='Đã chép, dán vào Zalo được rồi'}catch(e){prompt('Chép nội dung:',t)}};}
 
  // ---- ảnh so sánh gửi khách ----
- let LAST=null;
+ let LAST=null,DL=null;try{window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{DL=d}).catch(()=>{})}catch(e){}
  const lo=()=>{const x=LAST,u=L.UNITS[x.c];return {...x,u}};
  function wrap(g,t,x,y,w,lh){const ws=t.split(' ');let l='';for(const w0 of ws){const tt=l?l+' '+w0:w0;if(g.measureText(tt).width>w&&l){g.fillText(l,x,y);y+=lh;l=w0}else l=tt}if(l){g.fillText(l,x,y);y+=lh}return y}
  function rr(g,x,y,w,h,r,fill,stroke,lw){g.beginPath();g.roundRect(x,y,w,h,r);if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.lineWidth=lw||2;g.strokeStyle=stroke;g.stroke()}}
@@ -578,8 +578,9 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
   const out=document.createElement('canvas');out.width=W*SC;out.height=(fy+150)*SC;out.getContext('2d').drawImage(cv,0,0);return out}
  async function showImg(){const b=$('#ssImg'),t0=b.textContent;b.textContent='Đang tạo ảnh…';try{const cv=await makeImg(),url=cv.toDataURL('image/jpeg',.92),nm=`so-sanh-lala1-tang${LAST.f}-can${LAST.c}.jpg`;
   let ov=$('#ssOv');if(!ov){ov=document.createElement('div');ov.id='ssOv';document.body.appendChild(ov)}
-  ov.innerHTML=`<div class="sso"><img src="${url}" alt="Ảnh so sánh phương án"><p>Nhấn giữ vào ảnh để lưu hoặc chia sẻ</p><div><a class="btn sm" href="${url}" download="${nm}">⬇ Tải ảnh</a><button type="button" class="btn sm" id="ssSh">Chia sẻ</button><button type="button" class="btn sm ghost" id="ssX">✕ Đóng</button></div></div>`;ov.hidden=false;
-  $('#ssX').onclick=()=>ov.hidden=true;ov.onclick=e=>{if(e.target===ov)ov.hidden=true};
+  ov.innerHTML=`<div class="sso"><img src="${url}" alt="Ảnh so sánh phương án"><p>Nhấn giữ vào ảnh để lưu hoặc chia sẻ</p><div>${DL?'<button type="button" class="btn sm" id="ssDl">⬇ Lưu ảnh</button>':''}<button type="button" class="btn sm" id="ssSh">Chia sẻ</button><button type="button" class="btn sm ghost" id="ssX">✕ Đóng</button></div></div>`;ov.hidden=false;
+  $('#ssX').onclick=()=>ov.hidden=true;
+  if($('#ssDl'))$('#ssDl').onclick=async()=>{const bt=$('#ssDl');try{const bl=await new Promise(r=>cv.toBlob(r,'image/jpeg',.92));await DL.save({filename:nm,data:bl});bt.textContent='✓ Đã lưu ảnh'}catch(e){const c=e&&e.code;bt.textContent=c==='declined'?'⬇ Lưu ảnh':(c==='host_unavailable'||c==='unavailable'?'Không lưu được ở đây, hãy nhấn giữ ảnh':'Thử lại sau giây lát');if(c==='host_unavailable'||c==='unavailable')bt.disabled=true}};ov.onclick=e=>{if(e.target===ov)ov.hidden=true};
   $('#ssSh').onclick=async()=>{try{const bl=await new Promise(r=>cv.toBlob(r,'image/jpeg',.92)),fl=new File([bl],nm,{type:'image/jpeg'});if(navigator.canShare&&navigator.canShare({files:[fl]}))await navigator.share({files:[fl],title:'So sánh phương án – Lalalay Lala1'});else $('#ssSh').textContent='Máy chưa hỗ trợ, hãy nhấn giữ ảnh'}catch(e){}}}
   finally{b.textContent=t0}}
  document.addEventListener('click',e=>{if(e.target.id==='ssImg')showImg()});
