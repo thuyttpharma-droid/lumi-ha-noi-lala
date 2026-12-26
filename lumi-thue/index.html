@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Căn hộ Lumi Hà Nội</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="Trang giới thiệu quỹ căn hộ cho thuê và chuyển nhượng tại dự án Lumi Hà Nội của một chuyên viên tư vấn bất động sản. Khách chọn thuê hoặc mua, chọn loại căn 1, 2, 3 phòng ngủ hay duplex, lọc theo tòa, hướng ban công và khoảng diện tích, xem giá, diện tích, hướng, đơn giá trên mét vuông , bấm vào căn để xem layout và lịch sử giá, rồi nhắn hỏi căn qua Zalo hoặc gọi điện. Bố cục trang đích bất động sản với ảnh chân dung tư vấn viên, thẻ căn hộ, bảng giá theo loại căn và các bước giao dịch. Có phần tổng quan dự án với ảnh phối cảnh tòa tháp, thư viện ảnh tiện ích như hồ bơi, đường dạo trên cao, đồi cỏ, sân thể thao, nhà mẫu, bản đồ vị trí và ảnh thực tế căn hộ. Có video giới thiệu dự án của chủ đầu tư và mục video căn hộ thực tế kèm giá, một số căn có video xem ngay trong phần chi tiết.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061c26);--ink:light-dark(#06222e,#e6f4f8);--mute:light-dark(#4a6470,#9fbcc6);--deep:#06222e;--sea:light-dark(#d9f0f6,#0b3242);--line:light-dark(#c6e1ea,#1b4757);--pink:#ff2e7e;--card:light-dark(#fff,#0b2a37);--sel:light-dark(#06222e,#e6f4f8);--selink:light-dark(#fff,#06222e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.btn.p{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.nav{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;padding:8px max(5vw,16px)}
+.nav .in{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.me{display:flex;align-items:center;gap:10px;text-decoration:none}
+.me img{width:40px;height:40px;border-radius:50%;background:var(--pink);object-fit:cover}
+.me b{font-family:'Space Grotesk';font-size:17px;display:block;line-height:1.2}.me small{color:#9fd4e4;font-size:13px}
+.nav .btn{min-height:42px;padding:0 14px;font-size:15px}
+.acts{display:flex;gap:8px}
+.hero{background:var(--deep);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);margin:0 0 14px}
+.lead{color:#cfe8f0;font-size:17px;max-width:58ch;margin:0 0 22px}
+.figs{display:flex;flex-wrap:wrap;gap:10px 32px;margin:0 0 24px}
+.figs div{font-size:14px;color:#9fd4e4}.figs b{display:block;font:700 clamp(24px,2.8vw,32px) 'Space Grotesk';color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.prof{background:#0b3242;border-radius:24px;padding:24px;text-align:center}
+.prof img{width:min(220px,60%);height:auto;aspect-ratio:1;margin:0 auto 14px;border-radius:50%;background:var(--pink);border:5px solid var(--pink);object-fit:cover}
+.prof b{font:700 26px 'Space Grotesk';display:block}
+.prof p{margin:4px 0 6px;color:#9fd4e4;font-size:15px}.prof .motto{margin:0 0 16px;color:#ffd27a;font:700 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.prof .cta{justify-content:center}
+.prof .tel{display:block;font:700 22px 'Space Grotesk';color:#fff;text-decoration:none;margin-bottom:14px}
+.note{font-size:13px;color:var(--mute)}
+.hero .note{color:#9fd4e4;margin:14px 0 0}
+.pick{background:var(--sea)}
+.mode{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin:18px 0 14px}
+.mode button{min-height:46px;padding:0 22px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:600 16px Inter,sans-serif;cursor:pointer}
+.mode button[aria-pressed=true]{background:var(--pink);color:#fff}
+.types{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.type{min-height:92px;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.type b{display:block;font:700 20px 'Space Grotesk'}
+.type span{display:block;font-size:14px;color:var(--mute)}
+.type[aria-pressed=true]{background:var(--sel);color:var(--selink);border-color:var(--sel)}
+.type[aria-pressed=true] span{color:inherit;opacity:.8}
+.type:disabled{opacity:.5;cursor:default}
+.flt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;margin-top:14px;align-items:end}.flt label{display:grid;gap:4px;font-size:14px;color:var(--mute)}.flt select{min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Inter,sans-serif;padding:0 10px;width:100%}.flt select.on{border:2px solid var(--pink)}.flt [hidden],.btn[hidden]{display:none}
+@media(max-width:820px){.flt{grid-template-columns:repeat(2,minmax(0,1fr))}.flt label:first-child{grid-column:1/-1}.flt .btn{grid-column:1/-1}}
+.bar2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:22px 0 14px}
+.bar2 select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Inter;padding:0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.pr{font:700 30px 'Space Grotesk';color:var(--pink);white-space:nowrap}.pr small{font:500 14px Inter;color:var(--mute)}
+.card h3{font-size:19px}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:15px}
+.card dt{color:var(--mute)}.card dd{margin:0}
+.card .btn{margin-top:auto;min-height:44px;font-size:15px}
+.hl{font-size:14px;font-weight:600;color:var(--pink)}
+.ref{font-size:13px;color:var(--mute)}
+.more{width:100%;margin-top:14px}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:16px;color:var(--mute);grid-column:1/-1}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.rows{display:grid;gap:4px;margin-top:16px}
+.rows div{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.rows b{font-family:'Space Grotesk'}.rows span{color:var(--mute);font-size:14px}.rows em{font-style:normal;font-weight:600;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.steps div{border-top:4px solid var(--ink);padding-top:12px}
+.steps b{display:block;font:700 18px 'Space Grotesk';margin-bottom:4px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+.tips{columns:2 300px;column-gap:40px;margin:20px 0 0;padding-left:20px}
+.tips li{margin-bottom:10px;break-inside:avoid}
+.contact{background:var(--deep);color:#fff}
+.contact .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:start}
+.contact h2{margin-bottom:12px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:#cfe8f0}
+form select,form input,form textarea{font:16px Inter,sans-serif;min-height:46px;border-radius:10px;border:1px solid #2b5b6c;background:#0b3242;color:#fff;padding:8px 12px}
+textarea{min-height:80px;resize:vertical}
+.full{grid-column:1/-1}
+#msg{font-size:14px;color:#9fd4e4;min-height:20px;margin:0}
+.foot{font-size:13px;color:var(--mute);text-align:center}
+.card{cursor:pointer}.card:hover{border-color:var(--pink)}
+.cbtns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:auto}.cbtns .btn{margin:0;padding:0 10px}
+.tagx{display:inline-block;font-size:13px;font-weight:600;color:#fff;background:var(--pink);border-radius:6px;padding:2px 8px}
+dialog{width:min(920px,100vw - 24px);max-height:calc(100dvh - 24px);border:0;border-radius:20px;padding:0;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#06222ecc}
+.dh{position:sticky;top:0;z-index:2;background:var(--deep);color:#fff;padding:16px 20px;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.dh .pr{color:#fff}.dh .pr small{color:#9fd4e4}.dh h3{font-size:20px;margin-top:2px}
+.dh button{min-height:44px;min-width:44px;border-radius:12px;border:2px solid #fff;background:transparent;color:#fff;font:600 15px Inter;cursor:pointer;padding:0 14px}
+.db{padding:20px;display:grid;gap:22px}
+.db h4{font:700 18px 'Space Grotesk';margin:0 0 10px}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.specs div{background:var(--sea);border-radius:12px;padding:10px 12px}.specs span{display:block;font-size:13px;color:var(--mute)}.specs b{font-family:'Space Grotesk';font-size:17px}
+.fx{display:flex;flex-wrap:wrap;gap:8px}.fx span{background:light-dark(#ffe3ee,#4a0f27);color:light-dark(#b0004a,#ffb3cf);border-radius:8px;padding:6px 10px;font-weight:600;font-size:15px}
+.tl{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:7em minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.tl li:last-child{font-weight:600}.tl time{color:var(--mute);font-size:14px}.tl em{font-style:normal;font-size:14px;white-space:nowrap}.dn{color:#0a8a4a}.up{color:#c2410c}
+.drop{font-size:16px;margin:10px 0 0;font-weight:600;color:var(--pink)}
+.vid{margin:0 0 10px}.vid video{width:100%;max-height:70vh;border-radius:12px;background:#000;display:block}.vid figcaption{font-size:13px;color:var(--mute);margin-top:4px}.tagv{display:inline-block;background:var(--deep);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;margin-top:6px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:18px}.vc{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.vc video{width:100%;max-height:72vh;object-fit:contain;background:#000;display:block}.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin-top:18px}.pv{margin:0}.pv video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#000;display:block}.pv figcaption{display:grid;gap:2px;margin-top:8px}.pv b{font-size:16px}.pv span{color:var(--mute);font-size:14px}.vc figcaption{padding:12px 14px 14px;display:grid;gap:8px}.vc b{font-size:17px}.vc span{color:var(--mute);font-size:14px}
+.card.done{opacity:.62;filter:grayscale(.7);position:relative}.card.done:hover{opacity:.85}.badge{display:inline-block;background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;margin-bottom:6px}
+.lay{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.lay figure{margin:0}.lay img{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff}.lay figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.ov{background:var(--deep);color:#fff}
+.ov h2{max-width:22ch}.ovlead{color:#cfe8f0;font-size:17px;max-width:62ch;margin:12px 0 20px}
+.pano{margin:0}.pano img{width:100%;height:auto;aspect-ratio:1600/750;object-fit:cover;display:block;border-radius:20px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.duo figure{margin:0}.duo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block}.duo figcaption{color:#9fd4e4;font-size:14px;margin-top:6px}
+.pano figcaption{color:#9fd4e4;margin-top:8px}
+.ovfigs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:24px}
+.ovfigs div{color:#9fd4e4;font-size:14px;border-top:2px solid #2b5b6c;padding-top:10px}.ovfigs b{display:block;font:700 clamp(26px,3vw,36px) 'Space Grotesk';color:#fff}
+.amen{background:var(--bg)}
+.am{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.am figure{margin:0;background:var(--sea);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.am img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}.am figcaption{padding:16px 18px 18px}.am .t{grid-column:1/-1;background:var(--deep);color:#fff}.am .t p{color:#cfe8f0}
+.sub{font-size:22px;margin:32px 0 0}.map{width:100%;height:auto;border-radius:12px;margin-top:14px;display:block}
+.am b{font:700 30px 'Space Grotesk';color:var(--pink);display:block;margin-bottom:6px}
+.am h3{font-size:19px;margin-bottom:6px}.am p{margin:0;color:var(--mute);font-size:15px}
+.loc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;margin-top:28px;padding:22px;border:2px solid var(--ink);border-radius:18px}
+.loc h3{font-size:22px;margin-bottom:8px}.loc p{margin:0;color:var(--mute)}
+.loc ul{margin:0;padding-left:18px;display:grid;gap:12px;align-content:start}
+.real{background:var(--sea)}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;padding-bottom:6px}
+.gal figure{flex:0 0 min(78%,560px);scroll-snap-align:start;margin:0}
+.gal img{width:100%;height:clamp(240px,40vw,420px);object-fit:cover;border-radius:16px}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.galb{display:flex;gap:8px;margin-top:10px}
+@media(max-width:820px){.ovfigs{grid-template-columns:repeat(2,minmax(0,1fr))}.am{grid-template-columns:minmax(0,1fr)}.loc{grid-template-columns:minmax(0,1fr)}.duo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.types{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.hero .in,.two,.contact .in{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.me small{display:none}}
+@media(max-width:820px){.prof{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px;text-align:left;align-items:center;padding:18px}.prof img{width:96px;margin:0;grid-row:span 2;border-width:3px}.prof b{font-size:22px}.prof p{margin:0;font-size:14px}.prof .motto{grid-column:1/-1;margin:10px 0 0;font-size:12px;letter-spacing:.12em}.prof .tel,.prof .cta{grid-column:1/-1;justify-content:flex-start;margin:8px 0 0}}
+@media(max-width:520px){.types{grid-template-columns:repeat(2,minmax(0,1fr))}.acts .btn:first-child{display:none}form{grid-template-columns:minmax(0,1fr)}.mode{display:flex}.mode button{flex:1;padding:0 8px}.rows div{grid-template-columns:6em minmax(0,1fr) auto}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="in">
+  <a class="me" href="#top"><img src="avatar.webp" alt="" width="40" height="40"><div><b>Hà Biên Thùy</b><small>Tư vấn căn hộ Lumi Hà Nội</small></div></a>
+  <div class="acts"><a class="btn js-call" href="tel:0988037799">0988 037 799</a><a class="btn p js-zalo" href="https://zalo.me/0988037799">Nhắn Zalo</a></div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="in">
+  <div>
+    <h1>Căn hộ Lumi Hà Nội cho thuê và chuyển nhượng</h1>
+    <p class="lead">Quỹ căn thực tế tại các tòa Signature, Elite và Prestige, có giá, diện tích, hướng ban công và đơn giá trên mét vuông của từng căn. Anh chị chọn căn ưng ý, em Thùy xác nhận tình trạng và hẹn lịch xem nhà.</p>
+    <div class="figs" id="figs"></div>
+    <div class="cta"><a class="btn p" href="#chon-can" data-go="thue">Xem căn cho thuê</a><a class="btn" href="#chon-can" data-go="ban">Xem căn chuyển nhượng</a></div>
+    <p class="note" id="upd"></p>
+  </div>
+  <aside class="prof">
+    <img src="avatar.webp" alt="Ảnh chân dung Hà Biên Thùy" width="480" height="480">
+    <b>Hà Biên Thùy</b>
+    <p>Tư vấn thuê và mua căn hộ Lumi Hà Nội</p>
+    <p class="motto">Chuyên nghiệp · Tận tâm · Tử tế</p>
+    <a class="tel js-call" href="tel:0988037799">0988 037 799</a>
+    <div class="cta"><a class="btn p js-zalo" href="https://zalo.me/0988037799">Nhắn Zalo</a><a class="btn js-call" href="tel:0988037799">Gọi ngay</a></div>
+  </aside>
+</div></header>
+
+<section class="band ov" id="du-an"><div class="in">
+  <h2>Lumi Hà Nội: sống giữa công viên đồi cỏ phía Tây Hà Nội</h2>
+  <p class="ovlead">Khu căn hộ của CapitaLand Development trên Đại lộ Thăng Long, với hơn 75% diện tích dành cho cây xanh, đồi cỏ, hồ sinh thái và đường dạo trên tán cây.</p>
+  <figure class="pano">
+    <img src="anh/tong-quan.webp" alt="Phối cảnh tổng thể Lumi Hà Nội: các tòa tháp bao quanh công viên cây xanh" width="1600" height="750" fetchpriority="low">
+    <figcaption class="note">Phối cảnh tổng thể dự án. Hình ảnh phối cảnh mang tính minh họa, số liệu theo công bố của CapitaLand.</figcaption>
+  </figure>
+  <div class="duo">
+    <figure><img src="anh/facade-dem.webp" alt="Lumi Hà Nội lên đèn về đêm bên Đại lộ Thăng Long" width="1200" height="805" loading="lazy"><figcaption>Lên đèn bên Đại lộ Thăng Long</figcaption></figure>
+    <figure><img src="anh/facade-hoang-hon.webp" alt="Tòa tháp Lumi lúc hoàng hôn nhìn xuống hồ bơi" width="1200" height="805" loading="lazy"><figcaption>Hoàng hôn trên các tòa tháp</figcaption></figure>
+  </div>
+  <div class="ovfigs">
+    <div><b>5,6 ha</b>diện tích dự án</div>
+    <div><b>9 tòa</b>cao 29 – 35 tầng</div>
+    <div><b>~4.000</b>căn hộ, 1PN đến penthouse</div>
+    <div><b>75%+</b>diện tích cây xanh, cảnh quan</div>
+    <div><b>80+</b>tiện ích nội khu</div>
+  </div>
+</div></section>
+
+<section class="band amen"><div class="in">
+  <h2>Tiện ích và cảnh quan nổi bật</h2>
+  <p class="note">Hơn 80 tiện ích trong nhà và ngoài trời. Hình ảnh phối cảnh do chủ đầu tư công bố.</p>
+  <div class="am">
+    <figure><img src="anh/be-boi-50m.webp" alt="Hồ bơi ngoài trời" width="1200" height="675" loading="lazy"><figcaption><b>3</b><h3>Hồ bơi ngoài trời</h3><p>Bể bơi 50 m giữa cảnh quan xanh, nhiều căn có view trực diện xuống hồ bơi.</p></figcaption></figure>
+    <figure><img src="anh/duong-dao.webp" alt="Đường dạo trên tán cây" width="1200" height="675" loading="lazy"><figcaption><b>~200 m</b><h3>Đường dạo trên tán cây</h3><p>Lối đi bộ trên cao xuyên công viên, lên đèn khi về đêm.</p></figcaption></figure>
+    <figure><img src="anh/doi-co.webp" alt="Công viên trung tâm" width="1200" height="675" loading="lazy"><figcaption><b>Đồi cỏ</b><h3>Công viên trung tâm</h3><p>Đồi cỏ thoai thoải, khoảng xanh cho trẻ con chạy nhảy và picnic cuối tuần.</p></figcaption></figure>
+    <figure><img src="anh/ho-sinh-thai.webp" alt="Hồ sinh thái, đường dạo nổi" width="1200" height="675" loading="lazy"><figcaption><b>Hồ</b><h3>Hồ sinh thái, đường dạo nổi</h3><p>Mặt nước, cây thủy sinh và lối dạo nổi, yên tĩnh ngay trong khu.</p></figcaption></figure>
+    <figure><img src="anh/san-the-thao.webp" alt="Sân thể thao đa năng" width="1200" height="675" loading="lazy"><figcaption><b>12</b><h3>Sân thể thao đa năng</h3><p>Cầu lông, bóng rổ, pickleball và các môn vận động cho cả gia đình.</p></figcaption></figure>
+    <figure><img src="anh/vuon-tren-khong.webp" alt="Vườn trên không, Sky party house" width="1200" height="675" loading="lazy"><figcaption><b>Sky</b><h3>Vườn trên không, Sky party house</h3><p>Không gian xanh và tiệc trên cao cho cư dân tổ chức sinh nhật, gặp mặt.</p></figcaption></figure>
+    <figure class="t"><figcaption><b>9 tầng</b><h3>Nhà xe riêng và hầm thông minh</h3><p>Tòa đỗ xe 9 tầng cùng hệ thống đỗ xe tự động dưới hầm, giảm áp lực chỗ đỗ cho cư dân.</p></figcaption></figure>
+  </div>
+  <h3 class="sub">Thêm không gian sống tại Lumi</h3>
+  <div class="gal" id="gal2" tabindex="0" aria-label="Ảnh tiện ích">
+    <figure><img src="anh/spa-stella.webp" alt="Bể spa Stella, khu Elite" width="1200" height="675" loading="lazy"><figcaption>Bể spa Stella, khu Elite</figcaption></figure>
+    <figure><img src="anh/choi-ngam-sao.webp" alt="Chòi ngắm sao giữa vườn" width="1200" height="675" loading="lazy"><figcaption>Chòi ngắm sao giữa vườn</figcaption></figure>
+    <figure><img src="anh/be-boi-resort.webp" alt="Bể bơi resort, khu Signature" width="1200" height="675" loading="lazy"><figcaption>Bể bơi resort, khu Signature</figcaption></figure>
+    <figure><img src="anh/san-choi-nuoc.webp" alt="Sân chơi nước cho trẻ em" width="1200" height="675" loading="lazy"><figcaption>Sân chơi nước cho trẻ em</figcaption></figure>
+    <figure><img src="anh/gym.webp" alt="Phòng gym nhìn ra cây xanh" width="1200" height="675" loading="lazy"><figcaption>Phòng gym nhìn ra cây xanh</figcaption></figure>
+    <figure><img src="anh/golf.webp" alt="Phòng golf 3D" width="1200" height="675" loading="lazy"><figcaption>Phòng golf 3D</figcaption></figure>
+    <figure><img src="anh/dai-sanh.webp" alt="Đại sảnh cư dân" width="1200" height="675" loading="lazy"><figcaption>Đại sảnh cư dân</figcaption></figure>
+    <figure><img src="anh/nm-khach-bep.webp" alt="Nhà mẫu: phòng khách và bếp" width="1200" height="675" loading="lazy"><figcaption>Nhà mẫu: phòng khách và bếp</figcaption></figure>
+    <figure><img src="anh/nm-ngu.webp" alt="Nhà mẫu: phòng ngủ chính" width="1200" height="675" loading="lazy"><figcaption>Nhà mẫu: phòng ngủ chính</figcaption></figure>
+  </div>
+  <div class="galb"><button class="btn" id="gp2" aria-label="Ảnh trước">‹ Trước</button><button class="btn" id="gn2" aria-label="Ảnh sau">Sau ›</button></div>
+  <div class="loc">
+    <div><h3>Vị trí và kết nối</h3><p>Ô C3-CH01-1, khu đô thị Tây Mỗ – Đại Mỗ – Vinhomes Park, phường Tây Mỗ, Nam Từ Liêm, Hà Nội.</p><img class="map" src="anh/vi-tri.webp" alt="Bản đồ vị trí Lumi Hà Nội và các tuyến kết nối" width="1146" height="761" loading="lazy"></div>
+    <ul>
+      <li><b>Đại lộ Thăng Long</b> liền kề, kết nối trực tiếp Vành đai 3.5</li>
+      <li><b>Khoảng 20 phút</b> lái xe tới khu trung tâm thương mại Hà Nội</li>
+      <li><b>Khoảng 40 phút</b> tới sân bay Nội Bài</li>
+      <li><b>Metro số 5, 6, 7</b> trong quy hoạch, khi đi vào vận hành</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band real"><div class="in">
+  <h2>Ảnh thực tế từ căn hộ</h2>
+  <p class="note">Căn duplex tòa Signature 6, tầng 31, đang ở hiện trạng bàn giao thô. Kéo ngang để xem thêm.</p>
+  <div class="gal" id="gal" tabindex="0" aria-label="Ảnh thực tế">
+    <figure><img src="anh/thuc-te-1.webp" alt="Phòng khách thông tầng, cửa kính kịch trần nhìn ra thành phố" width="1100" height="825" loading="lazy"><figcaption>Phòng khách thông tầng, kính kịch trần</figcaption></figure>
+    <figure><img src="anh/thuc-te-3.webp" alt="Tầng trên nhìn xuống khoảng thông tầng và cửa sổ lớn" width="1100" height="825" loading="lazy"><figcaption>Tầng trên nhìn ra khoảng thông tầng</figcaption></figure>
+    <figure><img src="anh/thuc-te-2.webp" alt="Vách kính cao hai tầng mở ra ban công" width="1100" height="1467" loading="lazy"><figcaption>Vách kính cao hai tầng ra ban công</figcaption></figure>
+    <figure><img src="anh/thuc-te-4.webp" alt="Sảnh tầng trên với cửa sổ nhìn xa ra thành phố" width="1100" height="825" loading="lazy"><figcaption>View xa ra thành phố từ tầng trên</figcaption></figure>
+    <figure><img src="anh/thuc-te-5.webp" alt="Phòng khách với cửa sổ góc nhìn ra các tòa tháp" width="1100" height="1467" loading="lazy"><figcaption>Cửa sổ góc, nhiều ánh sáng tự nhiên</figcaption></figure>
+  </div>
+  <div class="galb"><button class="btn" id="gp" aria-label="Ảnh trước">‹ Trước</button><button class="btn" id="gn" aria-label="Ảnh sau">Sau ›</button></div>
+</div></section>
+
+
+<section class="band vids" id="video"><div class="in">
+  <h2>Video Lumi Hà Nội</h2>
+  <p class="note">Xem nhanh dự án qua video của chủ đầu tư CapitaLand.</p>
+  <div class="pgrid">
+    <figure class="pv"><video controls playsinline preload="none" poster="video/du-an-anhsang.jpg" src="video/du-an-anhsang.mp4"></video><figcaption><b>Lumi Hà Nội – Nơi ánh sáng giao hòa cùng kiến trúc</b><span>Video chủ đầu tư · 36 giây</span></figcaption></figure>
+    <figure class="pv"><video controls playsinline preload="none" poster="video/du-an-chatsong.jpg" src="video/du-an-chatsong.mp4"></video><figcaption><b>Chất sống năng động và bình yên giao hòa</b><span>Video chủ đầu tư · 29 giây</span></figcaption></figure>
+    <figure class="pv"><video controls playsinline preload="none" poster="video/du-an-tienich.jpg" src="video/du-an-tienich.mp4"></video><figcaption><b>Hơn 80 tiện ích, chuẩn chất sống rạng ngời</b><span>Video chủ đầu tư · 34 giây</span></figcaption></figure>
+  </div>
+  <h3 class="sub">Tổng hợp căn giá tốt nhất · cập nhật 18/12/2026</h3>
+  <p class="note">Mỗi loại căn, mỗi nhóm diện tích em Thùy chọn 1 căn giá tốt nhất đang có.</p>
+  <div class="vgrid">
+    <figure class="vc"><video controls playsinline preload="metadata" src="video/tong-hop-chuyen-nhuong.mp4"></video><figcaption><b>Tổng hợp chuyển nhượng · 14 căn</b><span>Từ 1PN 42,2 m² giá 2,9 tỷ đến Duplex 4PN 193 m² · 1 phút 29 giây</span></figcaption></figure>
+    <figure class="vc"><video controls playsinline preload="metadata" src="video/tong-hop-cho-thue.mp4"></video><figcaption><b>Tổng hợp cho thuê · 6 căn</b><span>Từ 1PN 6,5 triệu/tháng đến 3PN 106,6 m² 13 triệu/tháng · 49 giây</span></figcaption></figure>
+  </div>
+  <div id="vthat" hidden>
+    <h3 class="sub">Video căn hộ thực tế</h3>
+    <p class="note">Video em Thùy quay tại căn, kèm giá và thông tin. Bấm "Xem căn" để xem layout và lịch sử giá.</p>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</div></section>
+
+<section class="band pick" id="chon-can"><div class="in">
+  <h2>Chọn căn theo nhu cầu</h2>
+  <div class="mode" role="group" aria-label="Hình thức giao dịch"><button id="m-thue" data-m="thue">Cho thuê</button><button id="m-ban" data-m="ban">Chuyển nhượng</button></div>
+  <div class="types" id="types" role="group" aria-label="Loại căn"></div>
+  <div class="flt" role="group" aria-label="Lọc thêm">
+    <label>Tòa<select id="f-tw"></select></label>
+    <label>Hướng ban công<select id="f-dir"></select></label>
+    <label>Diện tích<select id="f-a"></select></label>
+    <button class="btn" id="f-x" type="button" hidden>Xóa lọc</button>
+  </div>
+  <div class="bar2"><p class="note" id="hint"></p>
+    <label class="note" style="flex-direction:row;align-items:center;gap:8px;color:var(--mute)">Sắp xếp<select id="sort"><option value="p">Giá thấp đến cao</option><option value="pd">Giá cao đến thấp</option><option value="m">Đơn giá/m² thấp nhất</option><option value="a">Diện tích lớn nhất</option></select></label></div>
+  <div class="grid" id="list"></div>
+  <button class="btn more" id="more" hidden></button>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div>
+    <h2>Giá thuê theo loại căn</h2>
+    <p class="note">Khoảng giá các căn đang chào thuê, triệu đồng/tháng.</p>
+    <div class="rows" id="sum-thue"></div>
+  </div>
+  <div>
+    <h2>Giá chuyển nhượng theo loại căn</h2>
+    <p class="note">Khoảng giá các căn đang chào bán, tỷ đồng, kèm đơn giá thấp nhất trên mét vuông thông thủy.</p>
+    <div class="rows" id="sum-ban"></div>
+  </div>
+</div></section>
+
+<section class="band sea"><div class="in">
+  <h2>Giao dịch cùng em Thùy trong 4 bước</h2>
+  <div class="steps">
+    <div><b>Gửi nhu cầu</b><p>Thuê hay mua, số phòng ngủ, ngân sách, thời gian.</p></div>
+    <div><b>Nhận danh sách căn</b><p>Em Thùy lọc căn phù hợp, gửi ảnh, video, mặt bằng và pháp lý.</p></div>
+    <div><b>Xem nhà thực tế</b><p>Hẹn giờ thuận tiện, đi cùng anh chị xem từng căn.</p></div>
+    <div><b>Ký hợp đồng</b><p>Thống nhất giá, điều khoản và hỗ trợ thủ tục đến khi nhận nhà.</p></div>
+  </div>
+  <div class="two" style="margin-top:clamp(32px,5vw,56px)">
+    <div><h2>Khi đi xem căn thuê</h2><ul class="tips">
+      <li>Hỏi rõ điều kiện cọc và kỳ thanh toán. Nhiều căn đang chào theo hình thức cọc 1 tháng, thanh toán 3 tháng.</li>
+      <li>Ban công Đông Nam đón gió mát, Tây Bắc thường nắng chiều. Căn Tây Bắc nên xem vào buổi chiều.</li>
+      <li>Căn có nội thất cần lập biên bản kiểm kê kèm ảnh khi nhận nhà.</li>
+      <li>Hỏi trước về chỗ đỗ ô tô, phí dịch vụ, điện nước, internet.</li>
+    </ul></div>
+    <div><h2>Khi mua chuyển nhượng</h2><ul class="tips">
+      <li>Giá "bao phí" là đã gồm phí chuyển nhượng. Giá "thu về" là chủ nhận đủ, bên mua chịu các khoản phí.</li>
+      <li>Đối chiếu giá chào với giá trên hợp đồng mua bán để biết mức chênh hoặc cắt lỗ.</li>
+      <li>Kiểm tra tiến độ thanh toán còn lại với chủ đầu tư và khoản vay nếu có.</li>
+      <li>So sánh đơn giá trên mét vuông thông thủy giữa các căn cùng loại.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="lien-he"><div class="in">
+  <div>
+    <h2>Gửi nhu cầu cho em Thùy</h2>
+    <p style="color:#cfe8f0;margin:0 0 18px">Điền nhanh nhu cầu, bấm nút để chép tin nhắn rồi dán vào Zalo. Hoặc gọi trực tiếp <a class="js-call" href="tel:0988037799" style="color:#fff;font-weight:600">0988 037 799</a>.</p>
+    <p style="color:#9fd4e4;margin:0;font-size:15px">Em Thùy hỗ trợ cả chung cư, biệt thự, liền kề tại các dự án trên toàn quốc.</p>
+  </div>
+  <form id="f">
+    <label>Nhu cầu<select id="f-m"><option>Thuê</option><option>Mua</option></select></label>
+    <label>Loại căn<select id="f-pn"><option>1 phòng ngủ</option><option selected>2 phòng ngủ</option><option>3 phòng ngủ</option><option>Duplex</option></select></label>
+    <label>Ngân sách<input id="f-bud" type="text" placeholder="Ví dụ: 9 triệu/tháng hoặc 4 tỷ"></label>
+    <label>Thời gian<input id="f-date" type="text" placeholder="Ví dụ: đầu tháng 1"></label>
+    <label class="full">Tên của anh chị<input id="f-name" type="text" autocomplete="name"></label>
+    <label class="full">Ghi chú thêm<textarea id="f-note" placeholder="Ví dụ: cần chỗ đỗ ô tô, hướng Đông Nam"></textarea></label>
+    <div class="full cta"><button class="btn p" type="submit">Chép tin nhắn và mở Zalo</button></div>
+    <p class="full" id="msg" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<dialog id="dt" aria-labelledby="dt-t"><div class="dh"><div><div class="pr" id="dt-p"></div><h3 id="dt-t"></h3></div><button id="dt-x" aria-label="Đóng">Đóng</button></div><div class="db" id="dt-b"></div></dialog>
+<footer class="band"><p class="foot in">Thông tin căn hộ do chủ nhà cung cấp và có thể thay đổi. Vui lòng liên hệ Hà Biên Thùy, 0988 037 799, để xác nhận giá và tình trạng căn trước khi hẹn xem.</p></footer>
+
+<script src="quy-can.js"></script>
+<script>
+{
+const ZALO = 'https://zalo.me/0988037799';
+const Q = window.QC || { upd: '', thue: [], ban: [] };
+const $ = s => document.querySelector(s), n = v => v.toLocaleString('vi-VN', { maximumFractionDigits: 3 }), f1 = v => v.toLocaleString('vi-VN', { maximumFractionDigits: 1 });
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const K = [['', 'Tất cả'], ['1', '1 phòng ngủ'], ['2', '2 phòng ngủ'], ['3', '3 phòng ngủ'], ['D', 'Duplex']];
+const unit = m => m === 'thue' ? 'tr' : 'tỷ', per = (m, x) => m === 'thue' ? x.p * 1000 / x.a : x.p * 1000 / x.a;
+let mode = 'thue', kind = '', shown = 12;
+const h = location.hash.slice(1).match(/^(thue|ban)(?:-([123d])(?:pn)?)?$/);
+if (h) { mode = h[1]; kind = (h[2] || '').toUpperCase(); }
+const live = m => Q[m].filter(x => !x.x), all = live('thue').concat(live('ban'));
+$('#figs').innerHTML = `<div><b>${live('thue').length} căn</b>cho thuê từ ${f1(Math.min(...live('thue').map(x => x.p)))} triệu/tháng</div><div><b>${live('ban').length} căn</b>chuyển nhượng từ ${n(Math.min(...live('ban').map(x => x.p)))} tỷ</div><div><b>${new Set(all.map(x => x.tw)).size} tòa</b>Signature, Elite, Prestige</div>`;
+$('#upd').textContent = 'Quỹ căn cập nhật ngày ' + Q.upd + '.';
+function ppm(x) { return mode === 'thue' ? Math.round(x.p * 1000 / x.a) + ' nghìn/m²/tháng' : f1(x.p * 1000 / x.a) + ' triệu/m²'; }
+const money = v => mode === 'thue' ? f1(v) + ' triệu' : v < 1 ? Math.round(v * 1000) + ' triệu' : f1(v) + ' tỷ';
+function drop(x) { const h = x.h || []; if (h.length < 2) return ''; const d = Math.max(...h.map(y => y[1])) - x.p; return d > 0.0001 ? money(d) : ''; }
+function detail(x) {
+  const u = mode === 'thue' ? ' triệu/tháng' : ' tỷ', fm = mode === 'thue' ? f1 : n;
+  $('#dt-p').innerHTML = mode === 'thue' ? `${f1(x.p)} tr<small>/tháng</small>` : `${n(x.p)} tỷ<small>${x.fee ? ' ' + x.fee : ''}</small>`;
+  $('#dt-t').textContent = `${x.t} · ${f1(x.a)} m² · ${x.z} ${x.tw.slice(1)}, tầng ${x.fl}`;
+  const sp = [['Mã tham chiếu', x.r], ['Loại căn', x.t + ' (layout ' + x.ly + ')'], ['Diện tích thông thủy', f1(x.a) + ' m²'], ['Ban công', x.dir], x.v && ['View', x.v], x.f && ['Nội thất', x.f], ['Đơn giá', ppm(x)], mode === 'ban' && ['Pháp lý', 'Hợp đồng mua bán']].filter(Boolean);
+  const h = x.h || [], fx = (x.fx || []).slice(); const dr = drop(x); if (dr) fx.unshift('Đã giảm ' + dr + ' so với giá chào cao nhất');
+  let prev = null;
+  const tl = h.map(([d, p, fee]) => { const ch = prev == null ? '' : p < prev ? `<em class="dn">giảm ${money(prev - p)}</em>` : p > prev ? `<em class="up">tăng ${money(p - prev)}</em>` : '<em>giữ giá</em>'; prev = p;
+    return `<li><time>${d ? esc(d.slice(0, 5)) : 'Trước đó'}</time><span>${fm(p)}${u}${fee ? ' ' + esc(fee) : ''}</span>${ch || '<em>chào lần đầu</em>'}</li>`; }).join('');
+  const cap = x.img.length === 2 ? ['Tầng dưới', 'Tầng trên'] : ['Mặt bằng căn hộ'];
+  $('#dt-b').innerHTML = `<div class="specs">${sp.map(([a, b]) => `<div><span>${a}</span><b>${esc(b)}</b></div>`).join('')}</div>
+    ${fx.length ? `<div><h4>Cắt lỗ và giảm giá</h4><div class="fx">${fx.map(f => `<span>${esc(f)}</span>`).join('')}</div></div>` : ''}
+    ${(x.vd || []).length ? `<div><h4>Video căn hộ</h4>${x.vd.map(v => `<figure class="vid"><video controls playsinline preload="metadata" src="${esc(v.f)}"></video><figcaption>${esc(v.t)}</figcaption></figure>`).join('')}</div>` : ''}
+    <div><h4>Lịch sử giá chào</h4>${h.length ? `<ul class="tl">${tl}</ul>` : '<p class="note">Chưa có lịch sử thay đổi giá.</p>'}${h.length < 2 ? '<p class="note">Giá chưa thay đổi kể từ lần chào đầu.</p>' : ''}</div>
+    <div><h4>Layout căn hộ</h4>${x.img.length ? `<div class="lay">${x.img.map((f, i) => `<figure><img src="img/${esc(f)}.jpg" alt="Layout ${esc(x.ly)} ${cap[i] || ''}" loading="lazy"><figcaption>${cap[i] || ''} · layout ${esc(x.ly)}${x.ln && i === 0 ? ' · ' + esc(x.ln) : ''}</figcaption></figure>`).join('')}</div>` : '<p class="note">Chưa có ảnh layout cho loại căn này, nhắn em Thùy để nhận mặt bằng.</p>'}</div>
+    ${x.x ? `<p class="drop">${esc(x.x)}${x.xd ? ' ngày ' + esc(x.xd.slice(0, 5)) : ''}. Nhắn em Thùy để tìm căn tương tự.</p>` : ''}<div class="cta"><button class="btn p" data-r="${esc(x.r)}">${x.x ? 'Tìm căn tương tự qua Zalo' : 'Hỏi căn ' + esc(x.r) + ' qua Zalo'}</button><a class="btn" href="tel:0988037799">Gọi 0988 037 799</a></div>`;
+  $('#dt').showModal(); $('#dt').scrollTop = 0;
+}
+function card(x) {
+  const pr = mode === 'thue' ? `${f1(x.p)} tr<small>/tháng</small>` : `${n(x.p)} tỷ<small>${x.fee ? ' ' + x.fee : ''}</small>`;
+  return `<article class="card${x.x ? ' done' : ''}" data-c="${esc(x.r)}">${x.x ? `<span class="badge">${esc(x.x)}${x.xd ? ' ' + esc(x.xd.slice(0, 5)) : ''}</span>` : ''}<div class="pr">${pr}</div>${!x.x && drop(x) ? `<div><span class="tagx">Đã giảm ${drop(x)}</span></div>` : ''}${(x.vd || []).length ? '<div><span class="tagv">▶ Có video căn hộ</span></div>' : ''}<h3>${esc(x.t)} · ${f1(x.a)} m²</h3>
+  <dl><dt>Tòa</dt><dd>${esc(x.z)} ${esc(x.tw.slice(1))}, tầng ${x.fl}</dd><dt>Ban công</dt><dd>${esc(x.dir)}</dd>${x.v ? `<dt>View</dt><dd>${esc(x.v)}</dd>` : ''}${x.f ? `<dt>Nội thất</dt><dd>${esc(x.f)}</dd>` : ''}<dt>Đơn giá</dt><dd>${ppm(x)}</dd>${mode === 'ban' ? '<dt>Pháp lý</dt><dd>Hợp đồng mua bán</dd>' : ''}</dl>
+  ${x.n ? `<div class="hl">${esc(x.n)}</div>` : ''}<div class="ref">Mã tham chiếu ${esc(x.r)} · cập nhật ${esc(x.u)}</div>
+  <div class="cbtns"><button class="btn" data-d="${esc(x.r)}">${(x.vd || []).length ? 'Video, layout & giá' : 'Layout & giá'}</button><button class="btn p" data-r="${esc(x.r)}">${x.x ? 'Tìm căn tương tự' : 'Hỏi qua Zalo'}</button></div></article>`;
+}
+const ZN = { S: 'Signature', E: 'Elite', P: 'Prestige' };
+const AR = [['', 'Tất cả diện tích'], ['0-50', 'Dưới 50 m²'], ['50-60', '50 – 60 m²'], ['60-80', '60 – 80 m²'], ['80-110', '80 – 110 m²'], ['110-999', 'Trên 110 m²']];
+const dirMain = x => x.dir.split(' (')[0];
+let fTw = '', fDir = '', fA = '';
+const pass = (x, skip) => (skip === 'tw' || !fTw || x.tw === fTw) && (skip === 'dir' || !fDir || dirMain(x) === fDir) && (skip === 'a' || !fA || (() => { const [lo, hi] = fA.split('-').map(Number); return x.a >= lo && x.a < hi; })());
+function opts() {
+  const L = live(mode).filter(x => !kind || x.k === kind), cnt = (sk, f) => L.filter(x => pass(x, sk) && f(x)).length;
+  const tws = [...new Set(live(mode).map(x => x.tw))].sort((a, b) => 'SEP'.indexOf(a[0]) - 'SEP'.indexOf(b[0]) || a.localeCompare(b));
+  if (fTw && !tws.includes(fTw)) fTw = '';
+  $('#f-tw').innerHTML = `<option value="">Tất cả các tòa</option>` + ['S', 'E', 'P'].map(z => { const g = tws.filter(t => t[0] === z); return g.length ? `<optgroup label="Lumi ${ZN[z]}">${g.map(t => { const c = cnt('tw', x => x.tw === t); return `<option value="${t}" ${t === fTw ? 'selected' : ''}>${ZN[z]} ${t.slice(1)} · ${c}</option>`; }).join('')}</optgroup>` : ''; }).join('');
+  const ds = ['Đông Nam', 'Tây Bắc', 'Đông Bắc', 'Tây Nam'].filter(d => live(mode).some(x => dirMain(x) === d));
+  if (fDir && !ds.includes(fDir)) fDir = '';
+  $('#f-dir').innerHTML = `<option value="">Tất cả các hướng</option>` + ds.map(d => `<option value="${d}" ${d === fDir ? 'selected' : ''}>${d} · ${cnt('dir', x => dirMain(x) === d)}</option>`).join('');
+  $('#f-a').innerHTML = AR.map(([v, t]) => { if (!v) return `<option value="">${t}</option>`; const [lo, hi] = v.split('-').map(Number), c = cnt('a', x => x.a >= lo && x.a < hi); return `<option value="${v}" ${v === fA ? 'selected' : ''}>${t} · ${c}</option>`; }).join('');
+  $('#f-tw').classList.toggle('on', !!fTw); $('#f-dir').classList.toggle('on', !!fDir); $('#f-a').classList.toggle('on', !!fA);
+  $('#f-x').hidden = !(fTw || fDir || fA);
+}
+function draw() {
+  const L = live(mode).filter(x => pass(x)), D = Q[mode].filter(x => x.x && (!kind || x.k === kind) && pass(x));
+  opts();
+  $('#m-thue').setAttribute('aria-pressed', mode === 'thue'); $('#m-ban').setAttribute('aria-pressed', mode === 'ban');
+  $('#types').innerHTML = K.map(([k, t]) => { const v = L.filter(x => !k || x.k === k), lo = v.length ? Math.min(...v.map(x => x.p)) : 0;
+    return `<button class="type" data-k="${k}" aria-pressed="${k === kind}" ${v.length ? '' : 'disabled'}><b>${t}</b><span>${v.length ? v.length + ' căn · từ ' + (mode === 'thue' ? f1(lo) : n(lo)) + ' ' + unit(mode) : 'Chưa có căn'}</span></button>`; }).join('');
+  const so = $('#sort').value;
+  const r = L.filter(x => !kind || x.k === kind).sort((a, b) => so === 'pd' ? b.p - a.p : so === 'm' ? a.p / a.a - b.p / b.a : so === 'a' ? b.a - a.a : a.p - b.p);
+  const fl = [fTw && ZN[fTw[0]] + ' ' + fTw.slice(1), fDir && 'hướng ' + fDir, fA && AR.find(a => a[0] === fA)[1].toLowerCase()].filter(Boolean).join(', ');
+  $('#hint').textContent = `${r.length} căn ${mode === 'thue' ? 'cho thuê' : 'chuyển nhượng'}${kind ? ', ' + K.find(k => k[0] === kind)[1].toLowerCase() : ''}${fl ? ', ' + fl : ''}${D.length ? ', ' + D.length + ' căn vừa giao dịch ở cuối danh sách' : ''}. Giá chủ nhà chào, có thể thương lượng.`;
+  r.push(...D.sort((a, b) => (b.xd || '').split('/').reverse().join('').localeCompare((a.xd || '').split('/').reverse().join(''))));
+  $('#list').innerHTML = r.length ? r.slice(0, shown).map(card).join('') : `<div class="empty">Hiện chưa có căn phù hợp${fl ? ' với bộ lọc này. Thử bỏ bớt điều kiện, hoặc' : '.'} Nhắn em Thùy để được báo ngay khi có căn mới.</div>`;
+  $('#more').hidden = r.length <= shown; $('#more').textContent = `Xem thêm ${r.length - shown} căn`;
+  history.replaceState(null, '', '#' + mode + (kind ? '-' + kind.toLowerCase() + (kind === 'D' ? '' : 'pn') : ''));
+}
+function sums(m, el) {
+  const L = live(m);
+  $(el).innerHTML = K.slice(1).map(([k, t]) => { const v = L.filter(x => x.k === k); if (!v.length) return '';
+    const p = v.map(x => x.p), lo = Math.min(...p), hi = Math.max(...p), fm = m === 'thue' ? f1 : n;
+    const pm = Math.min(...v.map(x => x.p * 1000 / x.a));
+    return `<div><b>${t}</b><span>${v.length} căn${m === 'ban' ? ' · từ ' + f1(pm) + ' tr/m²' : ''}</span><em>${lo === hi ? fm(lo) : fm(lo) + ' – ' + fm(hi)} ${unit(m)}</em></div>`; }).join('');
+}
+sums('thue', '#sum-thue'); sums('ban', '#sum-ban'); draw();
+$('.mode').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; mode = b.dataset.m; kind = ''; shown = 12; draw(); });
+$('#types').addEventListener('click', e => { const b = e.target.closest('.type'); if (!b) return; kind = b.dataset.k === kind ? '' : b.dataset.k; shown = 12; draw(); });
+$('#sort').addEventListener('change', () => { shown = 12; draw(); });
+$('#f-tw').addEventListener('change', e => { fTw = e.target.value; shown = 12; draw(); });
+$('#f-dir').addEventListener('change', e => { fDir = e.target.value; shown = 12; draw(); });
+$('#f-a').addEventListener('change', e => { fA = e.target.value; shown = 12; draw(); });
+$('#f-x').addEventListener('click', () => { fTw = fDir = fA = ''; shown = 12; draw(); });
+$('#more').addEventListener('click', () => { shown += 12; draw(); });
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => { mode = a.dataset.go; kind = ''; shown = 12; setTimeout(draw); }));
+const copy = (t, ok) => (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => ok(true), () => ok(false));
+function ask(r, b) {
+  const x = Q[mode].find(y => y.r === r);
+  const t = x.x ? `Chào Thùy, mình thấy căn ${x.r} (${x.t} ${f1(x.a)} m²) đã giao dịch. Bạn tìm giúp mình căn tương tự còn trống nhé.` : `Chào Thùy, mình quan tâm căn ${x.r}: ${x.t} ${f1(x.a)} m² tòa ${x.z} ${x.tw.slice(1)}, ${mode === 'thue' ? 'giá thuê ' + f1(x.p) + ' triệu/tháng' : 'giá ' + n(x.p) + ' tỷ'}. Căn còn không?`;
+  copy(t, ok => { b.textContent = ok ? 'Đã chép tin nhắn, dán vào Zalo' : 'Mở Zalo…'; setTimeout(() => location.href = ZALO, 700); });
+}
+$('#list').addEventListener('click', e => {
+  const b = e.target.closest('button[data-r]'); if (b) return ask(b.dataset.r, b);
+  const c = e.target.closest('[data-c]'); if (c) detail(Q[mode].find(y => y.r === c.dataset.c));
+});
+$('#dt-b').addEventListener('click', e => { const b = e.target.closest('button[data-r]'); if (b) ask(b.dataset.r, b); });
+$('#dt-x').addEventListener('click', () => { $('#dt').querySelectorAll('video').forEach(v => v.pause()); $('#dt').close(); });
+// Video căn hộ thực tế
+document.addEventListener('play', e => document.querySelectorAll('video').forEach(v => v !== e.target && v.pause()), true);
+$('#dt').addEventListener('close', () => $('#dt').querySelectorAll('video').forEach(v => v.pause()));
+{
+  const vs = [];
+  for (const m of ['ban', 'thue']) for (const x of Q[m]) if (!x.x) (x.vd || []).forEach(v => vs.push([m, x, v]));
+  if (vs.length) {
+    $('#vthat').hidden = false;
+    $('#vgrid').innerHTML = vs.map(([m, x, v]) => `<figure class="vc"><video controls playsinline preload="metadata" src="${esc(v.f)}"></video><figcaption><b>${m === 'thue' ? 'Cho thuê' : 'Chuyển nhượng'} · ${m === 'thue' ? f1(x.p) + ' triệu/tháng' : n(x.p) + ' tỷ' + (x.fee ? ' ' + esc(x.fee) : '')}</b><span>${esc(x.t)} · ${f1(x.a)} m² · ${esc(x.z)} ${esc(x.tw.slice(1))}, tầng ${x.fl} · mã ${esc(x.r)}</span><button class="btn" data-vm="${m}" data-vr="${esc(x.r)}">Xem căn</button></figcaption></figure>`).join('');
+    $('#vgrid').addEventListener('click', e => { const b = e.target.closest('[data-vr]'); if (!b) return; document.querySelectorAll('#video video').forEach(v => v.pause()); mode = b.dataset.vm; kind = ''; draw(); detail(Q[mode].find(y => y.r === b.dataset.vr)); });
+  }
+}
+
+$('#dt').addEventListener('click', e => { if (e.target.id === 'dt') $('#dt').close(); });
+$('#f').addEventListener('submit', e => {
+  e.preventDefault(); const v = id => $('#' + id).value.trim();
+  const t = [`Chào Thùy, mình cần ${v('f-m').toLowerCase()} căn ${v('f-pn')} tại Lumi Hà Nội.`, v('f-bud') && `Ngân sách: ${v('f-bud')}.`, v('f-date') && `Thời gian: ${v('f-date')}.`, v('f-note') && `Ghi chú: ${v('f-note')}.`, v('f-name') && `Tên: ${v('f-name')}.`].filter(Boolean).join('\n');
+  copy(t, ok => { $('#msg').textContent = ok ? 'Đã chép tin nhắn. Đang mở Zalo, anh chị dán vào khung chat với em Thùy.' : 'Không chép được tự động. Anh chị nhắn Zalo số 0988 037 799 với nội dung đã điền.'; setTimeout(() => location.href = ZALO, 900); });
+});
+}
+// Thư viện ảnh
+for (const [gi, pi, ni] of [['gal', 'gp', 'gn'], ['gal2', 'gp2', 'gn2']]) {
+  const g = document.getElementById(gi); if (!g) continue;
+  const step = d => g.scrollBy({ left: d * g.firstElementChild.clientWidth, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  document.getElementById(pi).onclick = () => step(-1); document.getElementById(ni).onclick = () => step(1);
+  g.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

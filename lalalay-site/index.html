@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lalalay Residences – Tòa Lala1</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="Trang thông tin gửi khách hàng về dự án căn hộ Lalalay Residences, tòa Lala1 tại Bắc An Khánh, Hà Nội, do chuyên viên tư vấn bất động sản tổng hợp. Có mục tin mới cập nhật dự án dạng thẻ ảnh hoặc video kèm ngày đăng và xem chi tiết, ảnh phối cảnh, video vị trí, thông tin dự án, bảng giá chỉ từ theo loại căn Studio, 1, 2, 3 phòng ngủ cho quỹ Lalakey tầng 3 đến 7 và quỹ thường tầng 8 đến 20, mặt bằng tầng điển hình với layout từng căn, công cụ lập phiếu tính giá tạm tính theo tầng, căn và phương án thanh toán đã trừ chiết khấu, lịch thanh toán từng đợt, chính sách bán hàng dự kiến, tiện ích nội khu, nội thất căn hộ mẫu và liên hệ tư vấn qua Zalo hoặc điện thoại.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="lala.js"></script>
+<style>
+:root{--brand:#b5482f;--brand2:#d9805f;--ink:#2b1a12;--mute:#7a5a48;--bg:#f6efe7;--card:#fffaf5;--line:#e8d9ca;--blue:#2f5f8a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--brand)}h3{font-size:22px}
+a{color:var(--brand)}img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+section{padding:56px 0}section.alt{background:#efe3d6}
+.kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:600}
+nav{position:sticky;top:0;z-index:20;background:rgba(246,239,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:56px}
+nav .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;letter-spacing:.14em;color:var(--brand);text-decoration:none;white-space:nowrap}
+nav .links{display:flex;gap:16px;overflow-x:auto;flex:1;scrollbar-width:none}nav .links a{color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:11px 20px;font:600 15px 'Be Vietnam Pro';text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}.btn.sm{padding:8px 14px;font-size:13px}
+.hero{position:relative;min-height:min(86vh,720px);display:flex;align-items:flex-end;color:#fff;background:#3a1f14 url(img/pc-anh-phoi-canh-1.jpg) center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,18,8,.05) 30%,rgba(40,18,8,.78))}
+.hero .wrap{position:relative;padding-bottom:48px;width:100%}
+.hero h1{font-size:clamp(40px,7vw,76px);letter-spacing:.06em;margin:0}.hero p{max-width:620px;font-size:17px;margin:.4em 0 1.2em}
+.hero .price{display:inline-block;background:rgba(255,250,245,.95);color:var(--ink);border-radius:14px;padding:12px 18px;margin-bottom:18px}
+.hero .price b{font-size:28px;color:var(--brand);font-family:'Cormorant Garamond',serif}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.info{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+.info td{padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px}.info td:first-child{color:var(--mute);width:38%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font:500 14px 'Be Vietnam Pro';cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.conn{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.conn div{background:var(--card);border-radius:14px;padding:14px 16px;border:1px solid var(--line)}.conn b{font-size:22px;color:var(--brand);font-family:'Cormorant Garamond',serif}
+.conn ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+video{width:100%;border-radius:16px;background:#000;max-height:640px}
+.prices{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.pc .t{font-weight:700;font-size:18px}.pc .a{color:var(--mute);font-size:13px}
+.pc .row{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);margin-top:10px;padding-top:8px;gap:8px}
+.pc .row span{font-size:13px;color:var(--mute)}.pc .row b{color:var(--brand);font-size:19px;white-space:nowrap}
+.note{font-size:13px;color:var(--mute)}
+.mb{background:#fff;border-radius:16px;padding:10px;border:1px solid var(--line);position:relative}
+.vt{margin:0;justify-self:center;max-width:340px;width:100%}.vt figcaption{font-size:12.5px;color:var(--mute);text-align:center;margin-top:6px}video.v169{aspect-ratio:16/9;max-height:none}
+.vids2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.vids2 .vt{max-width:none}
+.mbw{position:relative}.hl{position:absolute;border:3px solid #e0301e;background:rgba(224,48,30,.16);border-radius:6px;box-shadow:0 0 0 4px rgba(224,48,30,.18);transition:all .35s;pointer-events:none}.hl b{position:absolute;left:50%;top:-52px;transform:translateX(-50%);background:#e0301e;color:#fff;font:700 12px/1.3 "Be Vietnam Pro";padding:4px 10px;border-radius:10px;white-space:nowrap;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.25)}.hl b small{display:block;font-weight:500;font-size:11px}.mbw img{cursor:pointer}.dir{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.dir div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}.dir span{display:block;font-size:12px;color:var(--mute)}.dir b{color:var(--brand)}
+.cans{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.cans button{width:auto;min-width:64px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 8px;font:500 13px 'Be Vietnam Pro';cursor:pointer;color:var(--ink)}
+.cans button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.lay img{background:#fff;border-radius:10px;max-height:420px;margin:auto}
+.calc{display:grid;grid-template-columns:300px minmax(0,1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;position:sticky;top:70px}
+.panel label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px;font-weight:600}
+select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:500 15px 'Be Vietnam Pro';background:#fff;color:var(--ink)}
+.ck{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;margin:8px 0}.ck input{margin-top:3px;accent-color:var(--brand)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px}
+.pa{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.pa .q{font-size:12px;font-weight:700;color:#fff;background:var(--brand);border-radius:999px;padding:2px 10px;display:inline-block}
+.pa .q.lk{background:#8a5a2b}.pa h3{margin:.4em 0 .2em;font-size:21px}.pa p{font-size:14px;margin:0}
+.bar{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:10px 0 6px;background:#eadccd}
+.bar i{display:flex;align-items:center;justify-content:center;height:100%;border-right:1px solid #fffaf5;color:#fff;font:700 10px "Be Vietnam Pro";font-style:normal;overflow:hidden;white-space:nowrap}
+.ms{margin-top:8px;font-size:13px}.ms summary{cursor:pointer;color:var(--brand);font-weight:600}.ms ul{list-style:none;padding:0;margin:6px 0 0}.ms li{display:grid;grid-template-columns:10px 1fr auto 46px;gap:8px;align-items:center;padding:4px 0;border-bottom:1px dashed var(--line)}.ms li i{width:10px;height:10px;border-radius:3px}.ms li b{color:var(--ink)}.ms li em{font-style:normal;color:var(--mute);text-align:right}.ms li.h{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}.ms li.h b{color:var(--mute)}
+.pol{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pol div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.pol b{display:block;font-size:30px;color:var(--brand);font-family:'Cormorant Garamond',serif}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.c15{margin:14px 0 0}.c15 img{width:100%;border-radius:14px;cursor:zoom-in;display:block}.c15 figcaption{font-size:12px;color:#8a7a70;text-align:center;margin-top:6px}.l15{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 18px}.l15 li{display:flex;align-items:center;gap:9px;font-size:14.5px;cursor:pointer;min-height:44px;padding:4px 8px;border-radius:10px}.l15 li:hover,.l15 li:focus-visible{background:#f3dccd;outline:none}.l15 li:after{content:"›";margin-left:auto;color:var(--brand);font-size:20px}.l15 i{flex:none;width:24px;height:24px;border-radius:50%;background:#e8641b;color:#fff;font-style:normal;font-weight:700;font-size:12px;display:grid;place-items:center}@media(max-width:700px){.l15{grid-template-columns:1fr 1fr;gap:8px 12px}.l15 li{font-size:13.5px}}
+.tn{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin}
+.tn>article{flex:0 0 min(320px,82%);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.tn>article:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.tn .md{position:relative;aspect-ratio:4/3;overflow:hidden;background:#2b1a12}.tn .md img,.tn .md video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;max-height:none;display:block}
+.tn .dt{position:absolute;top:10px;left:10px;background:var(--brand);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.tn .ty{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:#fff;font-size:11.5px;padding:4px 9px;border-radius:999px}
+.tn .mq{position:absolute;left:0;right:0;bottom:0;background:rgba(43,26,18,.78);color:#fff;font-size:13.5px;overflow:hidden;white-space:nowrap;padding:7px 0}
+.tn .mq span{display:inline-block;padding-left:100%;animation:mq 16s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.tn .mq span{animation:none;padding-left:12px}}
+.tn h4{font-size:16px;margin:12px 14px 4px;line-height:1.35}.tn .more{margin:auto 14px 14px;font-size:13.5px;color:var(--brand);font-weight:600}
+.tnav{display:flex;gap:8px;justify-content:flex-end;margin:-6px 0 10px}.tnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--brand);background:transparent;color:var(--brand);font-size:20px;cursor:pointer}
+.tm{position:fixed;inset:0;z-index:60;background:rgba(20,10,5,.7);display:none;align-items:center;justify-content:center;padding:16px}.tm.on{display:flex}
+.tm .bx{background:var(--card);border-radius:18px;max-width:720px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.tm .bx img,.tm .bx video{width:100%;border-radius:18px 18px 0 0;max-height:60vh;object-fit:contain;background:#2b1a12}
+.tm .ct2{padding:16px 20px 22px}.tm .ct2 .dt2{font-size:13px;color:var(--mute);font-weight:600}.tm h3{margin:6px 0 10px;color:var(--brand)}.tm p{margin:0 0 10px}
+.tm .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:22px;cursor:pointer;z-index:2}
+.plg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}.plg>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}.plg span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#2e7d4f;color:#fff;font-weight:700;margin-bottom:8px}.plg b{display:block;font-size:15.5px}.plg p{margin:4px 0 0;font-size:14px;color:var(--mute)}.qt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:16px;counter-reset:q}.qt>div{position:relative;padding:0 12px 0 0}.qt>div:before{content:"";position:absolute;top:15px;left:34px;right:0;height:2px;background:var(--brand2)}.qt>div:last-child:before{display:none}.qt i{position:relative;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;font-style:normal;font-weight:700}.qt b{display:block;margin-top:8px}.qt p{margin:2px 0 0;font-size:14px;color:var(--mute)}@media(max-width:800px){.plg{grid-template-columns:1fr 1fr}.qt{grid-template-columns:1fr;gap:14px}.qt>div{padding-left:44px}.qt>div:before{display:none}.qt i{position:absolute;left:0;top:0}.qt b{margin-top:4px}}
+li.kn{cursor:pointer;border-radius:8px;padding:3px 6px;margin-left:-6px;list-style-position:inside}li.kn:hover,li.kn:focus-visible{background:#f3dccd;outline:none}li.kn:after{content:" ›";color:var(--brand);font-weight:700}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;cursor:zoom-in}
+.gal img.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;height:100%}
+.std{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.std>div{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14px;display:flex;flex-direction:column}.std img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in}.std .tx{padding:12px 16px 16px;position:relative}.std span{font:600 34px "Cormorant Garamond",serif;color:#7a3b2a;float:left;line-height:.9;margin:2px 10px 0 0}.std b{display:block;color:var(--brand);font-size:16px;margin-bottom:4px}.std p{margin:0;line-height:1.5}
+.tv{display:flex;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.tv img{width:130px;height:130px;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.tv .slo{font-weight:700;letter-spacing:.12em;color:var(--brand);font-size:13px}
+footer{padding:28px 0 110px;font-size:12.5px;color:var(--mute);text-align:center}
+.float{position:fixed;right:14px;bottom:14px;z-index:30;display:flex;gap:8px}
+.shr{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 14px}.shr b{background:#eaf5ee;color:#1d7a4a;border:1px solid #bfe0cb;border-radius:999px;padding:6px 14px;font-size:.9rem}
+.t4{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tw{background:#fffaf5;border:1px solid #eadfd3;border-radius:16px;padding:16px}.th{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.th b{font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:var(--brand)}.th span{font-size:.8rem;background:var(--brand);color:#fff;border-radius:20px;padding:2px 10px}.tw ul{margin:8px 0 12px;padding-left:18px;line-height:1.6}.ti{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}.ti figure{margin:0}.ti img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;cursor:zoom-in;display:block}.ti figcaption{font-size:.78rem;color:#6b5a4c;margin-top:4px;line-height:1.3}
+@media(max-width:860px){.t4{grid-template-columns:1fr}}
+.ld{background:#2b1a12;color:#f6efe7}.ld h2,.ld h3{color:#fff}.usp{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.usp div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px}.usp span{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--brand2);font-weight:700}.usp b{display:block;margin:2px 0 6px;color:#fff}.usp p{margin:0;font-size:.9rem;color:#e6d6c8}
+.kh{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.kh>div{background:var(--card);color:var(--ink);border-radius:16px;padding:16px}.kh h4{margin:0 0 4px;font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--brand)}.kh .who{font-size:.88rem;color:var(--mute);margin:0 0 8px}.kh .sp{background:#f6e5da;border-radius:10px;padding:8px 10px;font-size:.9rem}.kh .sp b{color:var(--brand)}.kh ul{padding-left:18px;margin:8px 0 0;font-size:.9rem}
+.tips{padding-left:20px;line-height:1.65}.tips li{margin-bottom:6px}.tips b{color:#ffd9c2}.tips a{color:#ffd9c2}
+@media(max-width:860px){.usp,.kh{grid-template-columns:1fr}}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.lb img{max-height:92vh;border-radius:8px}.lb.on{display:flex}
+@media(max-width:860px){.grid2,.calc,.lay{grid-template-columns:1fr}.prices{grid-template-columns:1fr 1fr}.conn,.pol,.std{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.panel{position:static}.tv{flex-direction:column;text-align:center}}
+@media(max-width:420px){.prices{grid-template-columns:1fr}}
+.std{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:10px}.std>div{cursor:zoom-in;border-radius:12px}.std img{aspect-ratio:1/1}.std .tx{padding:8px 10px 10px}.std span{font-size:22px;margin:0 6px 0 0}.std b{font-size:13.5px;line-height:1.3;margin:0}.std p{display:none}.std>div:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}@media(max-width:800px){.std{grid-template-columns:repeat(3,minmax(0,1fr))!important}.std b{font-size:12.5px}.std span{font-size:18px}}#tmB p{overflow-wrap:anywhere}
+.car{position:relative}.car .tr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px;scroll-behavior:smooth}.car .tr::-webkit-scrollbar{display:none}
+.car figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start;position:relative}.car figure img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;cursor:zoom-in}
+.car figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;background:linear-gradient(transparent,rgba(30,14,6,.75));color:#fff;font-size:15px;font-weight:600}
+.car .nv{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--brand);font-size:26px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25);z-index:2}.car .pv{left:10px}.car .nx{right:10px}
+.car .ct{position:absolute;top:10px;right:12px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px;z-index:2}
+.car .dots{display:flex;justify-content:center;gap:6px;margin-top:10px}.dots{display:flex;justify-content:center;gap:7px;margin-top:10px}.dots button{appearance:none;-webkit-appearance:none;width:10px!important;height:10px!important;min-height:0!important;border-radius:50%!important;border:0!important;background:#d8c3b2!important;padding:0!important;cursor:pointer;box-shadow:none!important}.dots button.on{background:var(--brand)!important;width:24px!important;border-radius:5px!important}
+@media(max-width:600px){.car figure img{aspect-ratio:4/3}.car .nv{width:40px;height:40px;font-size:22px}}
+.pk{position:static!important;margin:14px 0 16px}.pkh{font-weight:700;color:var(--brand);font-size:16px}.pkg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pk .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}@media(max-width:760px){.pkg{grid-template-columns:1fr;gap:0}}#phieu[hidden]{display:none}
+.ldn{color:#d9c3b3;font-size:14px;margin:-4px 0 12px}.ld h3.ldh{margin:26px 0 10px;font-size:1.25rem}
+.ld .usp>div,.ld .kh>div,.ld .tips li{cursor:pointer;transition:transform .15s,border-color .15s}.ld .usp>div:hover,.ld .kh>div:hover,.ld .tips li:hover{transform:translateY(-2px);border-color:var(--brand2)}
+.ld .usp{grid-template-columns:repeat(5,minmax(0,1fr))}.ld .usp>div{padding:12px 14px;display:flex;flex-direction:column}.ld .usp span{font-size:24px;line-height:1}.ld .usp b{font-size:15px;line-height:1.3;margin:4px 0 0}.ld .usp p{display:none}
+.ld .more{margin-top:auto;padding-top:6px;font-size:12.5px;color:var(--brand2);font-weight:600}
+.ld .kh{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ld .kh>div{padding:12px 14px;border:2px solid transparent}.ld .kh h4{font-size:1.2rem;margin:0 0 6px}.ld .kh .who,.ld .kh ul{display:none}.ld .kh .sp{font-size:13.5px}.ld .kh .more{color:var(--brand)}.ld .usp>div.more,.ld .usp .more{background:none!important;border:0!important;border-radius:0!important;padding:6px 0 0!important}
+.ld .tips{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;line-height:1.4}.ld .tips li{margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;font-size:14.5px;display:flex;flex-direction:column}.ld .tips li .tx{display:none}.ld .tips li b{color:#fff}
+@media(max-width:860px){.ld .usp{grid-template-columns:repeat(2,minmax(0,1fr))}.ld .usp>div:last-child{grid-column:span 2}.ld .kh{grid-template-columns:1fr}.ld .tips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.itg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.itg>div{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:14px;padding:12px 14px;min-width:0}
+.itg>div.w,.itg>div:last-child{grid-column:1/-1}.itg>div.w p span{display:block;position:relative;padding-left:14px}.itg>div.w p span+span:before{content:""}.itg>div.w p span:after{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--brand2,#d9805f)}
+.itg small{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:4px}
+.itg p{margin:0;font-size:15px;line-height:1.45;font-weight:600;color:var(--ink)}
+.itg p span{display:inline}.itg p span+span:before{content:" · ";color:#c9a98f;font-weight:400}
+@media(max-width:860px){.itg{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.itg>div{padding:10px 12px}.itg>div.w{grid-column:1/-1}.itg p{font-size:14.5px}
+.itg>div.w p span{display:block}.itg>div.w p span+span:before{content:"";}.itg>div.w p span{position:relative;padding-left:14px}.itg>div.w p span:after{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--brand2,#d9805f)}}
+.xpk .acts .btn,.pk .acts .btn{flex:1 1 0!important;justify-content:center;white-space:nowrap}
+.hero .kick.hk{color:#ffd9c2;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.hero h1{text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.hero .tg{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(22px,3.4vw,32px);margin:.15em 0 .3em;color:#ffe3cf;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero .hs{font-size:16.5px;margin:0 0 14px;text-shadow:0 1px 8px rgba(0,0,0,.6)}.hero .hs b{color:#ffd9c2}
+.hf{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:820px}
+.hf li{background:rgba(30,14,6,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,217,194,.35);border-radius:12px;padding:9px 12px;line-height:1.3}
+.hf b{display:block;font-size:16px;color:#fff}.hf span{font-size:12.5px;color:#f3d9c9}
+.hero .price{margin-bottom:0}.hero .price .pl{display:block;font-size:14px;font-weight:600;color:var(--brand);margin-top:2px}.hero .price .note{display:block;margin-top:2px}
+@media(max-width:760px){.hf{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .hs{font-size:15px}.hero .wrap{padding-bottom:30px}}
+.hero:before{background:linear-gradient(180deg,rgba(40,18,8,.05) 18%,rgba(40,18,8,.55) 40%,rgba(30,12,4,.88))}
+.hero .kick.hk{color:#ffe6d4;font-weight:700}
+@media(max-width:760px){.hero:before{background:linear-gradient(180deg,rgba(40,18,8,.1) 5%,rgba(35,15,6,.7) 22%,rgba(30,12,4,.9))}}
+.kmw{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px}
+.kmh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;padding:2px 4px 8px}.kmh b{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--brand)}.kmh small{color:var(--mute);font-size:12.5px}
+.kms{display:block;width:100%;aspect-ratio:4/3;border-radius:12px;background:#efe6dc;touch-action:pan-y}
+.kms .rt{fill:none;stroke:#c2452d;stroke-linecap:round;stroke-linejoin:round}.kms .rtb{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.kms .ds{fill:#8a5a44;stroke:#fff;cursor:pointer}.kms .ds.on{fill:#c2452d}
+.kmi{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:12px;background:#f6e5da}
+.kmi .t{font-weight:700;line-height:1.35}.kmi .t span{display:block;font-weight:500;font-size:13px;color:var(--mute)}.kmi .v{font:700 26px/1 'Be Vietnam Pro',sans-serif;color:var(--brand);white-space:nowrap}
+.kmi button{border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:999px;padding:7px 14px;font:600 13px 'Be Vietnam Pro',sans-serif;cursor:pointer;min-height:40px}
+.kmn{font-size:11.5px;color:var(--mute);margin:8px 4px 0;line-height:1.45}
+li.kn .kmv{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:var(--brand);background:#f6e5da;border-radius:999px;padding:0 7px}
+li.kn.on{background:#f3dccd}
+@media(min-width:861px){.kms{aspect-ratio:16/10}}
+.kmc{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:2px 2px 10px;margin:0 -2px}.kmc::-webkit-scrollbar{display:none}
+.kmc button{flex:none;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:1px;max-width:190px;min-height:52px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:7px 12px;cursor:pointer;font:500 13px/1.3 'Be Vietnam Pro',sans-serif;color:var(--ink)}
+.kmc button b{font-size:15px;color:var(--brand)}.kmc button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.kmc button.on{background:var(--brand);border-color:var(--brand);color:#fff}.kmc button.on b{color:#ffe3cf}
+.kmc button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.kmh{align-items:center}.kmh small{order:3;flex-basis:100%}.kmv2{display:flex;gap:6px;margin-left:auto}.kmv2 button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:22px;line-height:1;cursor:pointer;padding:0 0 3px}
+.kmq{margin-top:14px}.kmqh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;padding:0 4px 8px}.kmqh b{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--brand)}.kmqh small{color:var(--mute);font-size:12.5px}
+.kmc2 button{max-width:230px}.kmc2 button span{white-space:normal}
+.kmi .kmd{flex-basis:100%;margin:2px 0 0;font-size:14px;line-height:1.55;color:var(--ink)}
+.apop{position:absolute;left:0;top:0;z-index:3;pointer-events:none;opacity:0;transform:translateY(6px) scale(.96);transition:opacity .35s,transform .35s;line-height:1.3;background:#fffaf5;border-radius:10px;box-shadow:0 6px 22px rgba(0,0,0,.35);padding:5px 9px;max-width:62%;border:2px solid #ffcf4a}
+.apop b{display:block;font:700 12.5px/1.3 'Be Vietnam Pro',sans-serif;color:#2b1a12}
+.apop.ph{width:46%;padding:4px}.apop.ph img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:7px}.apop.ph b{padding:4px 3px 2px;font-size:12px}
+.apop.on{opacity:1;transform:none}
+@media(min-width:861px){.apop.ph{width:40%}.apop b{font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){.apop{transition:none}}
+.ams button b{margin-top:0!important}
+.snapb{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:4px 0 12px}.snapb span{font-size:12.5px;color:#7a5a48}
+#snap{position:fixed;inset:0;z-index:9999;background:#f4ece4;overflow:hidden}#snap[hidden]{display:none}.snw{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-start;padding:6px}.sns{transform-origin:top center;width:min(560px,100%);flex:0 0 auto}.sns .phieu{box-shadow:0 4px 18px rgba(60,30,10,.12)}
+.snc{position:absolute;left:0;right:0;bottom:0;background:rgba(43,26,18,.94);color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;transition:transform .3s}.snc.off{transform:translateY(110%)}.snc small{flex-basis:100%;text-align:center;font-size:11px;opacity:.75}
+.snp{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.snp button,#snX{font:600 12.5px/1 'Be Vietnam Pro',sans-serif;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:8px 12px;cursor:pointer}.snp button.on{background:#ffcf4a;color:#2b1a12;border-color:#ffcf4a}#snX{background:#b5482f;border-color:#b5482f}
+.pk .acts #bSnap2{flex:1 1 100%!important}
+@media print{#snap{display:none!important}}
+.rsm{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:9000;background:#2b1a12;color:#fff;border-radius:999px;padding:7px 8px 7px 16px;display:flex;gap:8px;align-items:center;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.3);max-width:94vw;animation:rsm .4s}.rsm button{border:0;border-radius:999px;padding:6px 11px;font:600 12px 'Be Vietnam Pro',sans-serif;cursor:pointer;background:#ffcf4a;color:#2b1a12;white-space:nowrap}.rsm button[data-a=x]{background:transparent;color:#fff;padding:6px 8px}@keyframes rsm{from{opacity:0;transform:translate(-50%,-10px)}}
+.plt{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px}.plt summary{cursor:pointer;font-weight:700;color:var(--brand);padding:10px 0}.plt ol{margin:4px 0 12px;padding-left:22px;line-height:1.55}.plt li{margin:0 0 8px}
+.plq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}.plq>div{background:#f6ece2;border-radius:10px;padding:8px 10px}.plq small{display:block;color:var(--mute);font-size:12px}.plq b{font-size:13.5px}
+@media(max-width:700px){.plq{grid-template-columns:1fr 1fr}}
+</style>
+<style id="phcss"></style>
+<style>:root{--ac:var(--brand)}
+/* === bố cục gọn, xem ngang === */
+.xs{display:flex!important;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;gap:12px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch;align-items:stretch}
+.xs::-webkit-scrollbar{display:none}
+.xs>*{flex:0 0 var(--xw,88%)!important;min-width:0;scroll-snap-align:start;margin-top:0!important;margin-bottom:0!important;box-sizing:border-box}
+.xs.xf>*{flex-basis:100%!important}
+@media(min-width:761px){.xs.xg>*{flex-basis:calc((100% - 36px)/4)!important}}
+.xs.xg>figure{grid-column:auto!important;grid-row:auto!important}
+.xs.xg>figure img{width:100%!important;height:auto!important;aspect-ratio:4/3!important;object-fit:cover}
+.xs.xg>figure.ct img{object-fit:contain;background:#fff}
+.xn{display:flex;align-items:center;justify-content:center;gap:14px;margin:10px 0 4px;font-size:13.5px;color:var(--mute)}
+.xn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ac);font-size:24px;line-height:1;cursor:pointer;padding:0 0 3px}
+.xn button:disabled{opacity:.35;cursor:default}
+.xn span{min-width:96px;text-align:center}
+.xc{position:relative;overflow:hidden!important}
+.xc:after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(transparent,var(--card));pointer-events:none}
+.xm{display:flex;margin:10px auto 6px;min-height:44px;align-items:center;border:1px solid var(--ac);background:none;color:var(--ac);border-radius:999px;padding:6px 18px;font:600 14px 'Be Vietnam Pro',sans-serif;cursor:pointer}
+.xn button:focus-visible,.xm:focus-visible,.am button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+/* thẻ căn: thông tin + layout */
+.uc{border:2px solid #c9a86a;border-radius:16px;background:rgba(255,255,255,.05);margin-top:12px;overflow:hidden;color:#efe6d4}
+.uch{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;padding:10px 14px}
+.uch .k{font-size:11.5px;letter-spacing:.06em;color:#dcbf86;font-weight:600}
+.uch .code{font:700 26px/1.15 'Be Vietnam Pro',sans-serif;color:#fff;margin:2px 0 0}
+.uch .gp{text-align:right;font:700 19px/1.2 'Be Vietnam Pro',sans-serif;color:#f0c97a;white-space:nowrap}
+.uch .gp small{display:block;font-size:11.5px;font-weight:500;color:#d8c7a8}
+.ucl{background:#fff;color:#2a1d12;padding:8px;min-width:0}
+.ucl>img{display:block;width:100%;max-height:300px;object-fit:contain;cursor:zoom-in;margin:0 auto}
+.ucl .nol{padding:30px 14px;text-align:center;font-size:14px}
+.ucl p,.ucl figcaption{position:static!important;background:none!important;margin:6px 2px 0!important;padding:0!important;font:400 12px/1.4 'Be Vietnam Pro',sans-serif!important;color:#6d5a47!important;text-align:left}
+.ucl .chips{display:flex;flex-wrap:nowrap;overflow-x:auto;margin:0 0 8px;gap:6px;scrollbar-width:none}.ucl .chip{white-space:nowrap;flex:none}
+.uc dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:0;background:#22190f;align-content:start}.uc.nv dl{background:#1c2938}
+.uc dl>div{box-shadow:0 0 0 1px rgba(201,168,106,.28);padding:7px 9px;min-width:0}
+.uc dl>div.w{grid-column:span 2}.uc dl>div.a{grid-column:1/-1}
+.uc dt{font-size:11.5px;line-height:1.3;color:#cdb894;font-weight:500}.uc dt small{display:inline;margin-left:3px}
+.uc dd{margin:1px 0 0;font-size:13.5px;line-height:1.35;font-weight:600;color:#fff;text-align:left}
+@media(min-width:861px){.ucb{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.uc dl{grid-template-columns:repeat(2,minmax(0,1fr))}.ucl>img{max-height:440px}}
+.pst .xpk{margin:12px 0 0!important;position:static!important;padding:12px 14px!important;color:var(--ink)}
+.xpk{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px 12px!important}
+.xpk label{margin:0 0 3px!important;font-size:12.5px!important}.xpk select,.xpk input[type=text]{width:100%;min-width:0;text-overflow:ellipsis}
+.xpk .f{grid-column:1/-1}.xpk .acts{grid-column:1/-1;margin:2px 0 0!important;display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:480px){.xpk .acts .btn{padding-left:12px;padding-right:12px;font-size:13px}.xpk .acts .btn:first-child{flex:1 0 100%;justify-content:center}.xpk .acts .btn:not(:first-child){flex:1;justify-content:center;white-space:nowrap}}
+.xhide{display:none!important}
+@media(max-width:860px){.pst .pg2.x3{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}.pst .pb2.x3{gap:6px!important}.pb2.x3 .pb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;text-align:left!important;padding:8px 12px!important;align-items:center}.pb2.x3 .pb .t{font-size:13.5px!important;margin:0!important}.pb2.x3 .pb .v{grid-column:2;grid-row:1/3;font-size:18px!important;margin:0!important;white-space:nowrap}.pb2.x3 .pb .s{font-size:12px!important;margin:0!important}}
+.uch>div{min-width:0}.uch .gp{flex:none;width:auto!important}.pst h3.pu{font-size:20px!important;line-height:1.3}
+/* tiện ích theo vị trí */
+.am{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px}
+.amf{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:10px}
+.amf button{flex:none;min-height:40px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);padding:4px 14px;font:600 13px 'Be Vietnam Pro',sans-serif;cursor:pointer}
+.amf button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.amp{position:relative;margin:0 auto;background:#fff;border-radius:12px;overflow:hidden;line-height:0;cursor:zoom-in}
+.amp img{width:100%;height:100%;display:block;filter:brightness(1.12) saturate(1.08)}.amp svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.amp .pu{fill:none;stroke:#ff9f1a;animation:ampu 1.5s ease-in-out infinite}
+@keyframes ampu{50%{stroke-opacity:.35}}
+.amb{margin-top:10px;min-width:0}
+.ams{line-height:1.4}.ams>button{border:0;background:none;padding:0;text-align:left;color:var(--ink);font:inherit;cursor:pointer;display:block;width:100%}
+.ams .im{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background-color:#ddd;object-fit:cover}
+.ams b{display:block;margin-top:8px;font-size:16px}.ams small{color:var(--mute);font-size:13px}
+.am .xn{flex-wrap:wrap;gap:8px 12px}.am .run{width:auto;border-radius:999px;padding:0 14px;font:600 13px 'Be Vietnam Pro',sans-serif}
+.aml{margin-top:10px}.aml>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--ac)}.aml>summary:before{content:"▸";margin-right:8px}.aml[open]>summary:before{content:"▾"}
+@media(min-width:861px){.am{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 20px;align-items:center}.amf,.aml{grid-column:1/-1}.amb{margin:0}}
+@media(prefers-reduced-motion:reduce){.amp .pu{animation:none}.xs{scroll-behavior:auto}}
+@media print{.xn,.xm{display:none}}
+.xs.xcard{list-style:none;padding-left:0}.xs.xcard>li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--ink)}
+.xs.xt{--xw:62%}@media(min-width:761px){.xs.xt{--xw:38%}}.xs.xt>figure img{width:100%}
+.grid2>*{min-width:0}
+.vws:not(.xs) .ph{grid-column:1/-1}.vws:not(.xs){grid-template-columns:repeat(4,1fr)!important}.vws.xs .lead small{display:none}
+@media(max-width:860px){.pg2.x3 .pb{padding:10px 6px!important;min-width:0}.pg2.x3 .pb .t{font-size:13px!important;line-height:1.3}.pg2.x3 .pb .v{font-size:clamp(14px,4.4vw,20px)!important;white-space:nowrap}.pg2.x3 .pb .s{font-size:11.5px!important}}
+#lay{gap:12px;padding:12px}#lay img{max-height:300px}#lay h3{font-size:1.15rem;margin-bottom:6px}.gx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 12px}.gx>div{background:#f6e5da;border-radius:10px;padding:8px 10px}.gx span{display:block;font-size:12px;color:var(--mute)}.gx b{color:var(--brand);font-size:17px}
+@media(max-width:760px){#cans{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#cans button{flex:none;min-height:40px}.vids2.xs figure{margin:0}}
+</style></head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">LALALAY</a><div class="links"><a href="#tin-moi">Tin mới</a><a href="#du-an">Dự án</a><a href="#vi-tri">Vị trí & video</a><a href="#tien-ich">Tiện ích</a><a href="#chinh-sach">Chính sách</a><a href="#gia">Giá</a><a href="#mat-bang">Mặt bằng</a><a href="#phieu">Phiếu tính giá tạm tính</a><a href="#ly-do">Góc tư vấn</a><a href="#lien-he">Liên hệ</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap">
+ <div class="kick hk">Ramond Holdings · Dự án đầu tay tại Hà Nội</div>
+ <h1>LALALAY RESIDENCES</h1>
+ <p class="tg">Sống đa bản bên dòng chảy phía Tây</p>
+ <p class="hs">Bắc An Khánh – cửa ngõ Đại lộ Thăng Long. Tòa <b>Lala1</b> mở bán đầu tiên: 252 căn Studio – 3PN, 14 căn/sàn.</p>
+ <ul class="hf">
+  <li><b>Metro số 5</b><span>gần ga An Khánh (dự kiến)</span></li>
+  <li><b>15+ tiện ích</b><span>ngoài trời, dùng chung 4 tòa</span></li>
+  <li><b>3 tầng hầm</b><span>liền kề công viên thành phố</span></li>
+  <li><b>Sổ hồng lâu dài</b><span>bàn giao dự kiến Q1/2029</span></li>
+ </ul>
+ <div class="price">Giá tạm tính chỉ từ <b id="minAll"></b><span class="pl">Vay 70% · hỗ trợ lãi suất 24 tháng · Tiến độ giãn đến 2032</span><span class="note">Đã trừ chiết khấu · gồm VAT & KPBT</span></div>
+</div></header>
+
+<section class="alt" id="tin-moi"><div class="wrap">
+ <div class="kick">Cập nhật dự án</div><h2>Tin mới Lalalay</h2>
+ <p class="note">Tin cập nhật về dự án, tòa Lala1 và chính sách bán hàng. Bấm vào từng tin để xem chi tiết.</p>
+ <div class="tnav"><button type="button" id="tnP" aria-label="Tin trước">‹</button><button type="button" id="tnN" aria-label="Tin sau">›</button></div>
+ <div class="tn" id="tn"></div>
+</div></section>
+<div class="tm" id="tm" role="dialog" aria-modal="true"><div class="bx"><button type="button" class="x" id="tmX" aria-label="Đóng">×</button><div id="tmM"></div><div class="ct2"><div class="dt2" id="tmD"></div><h3 id="tmT"></h3><div id="tmB"></div><a class="btn sm" id="tmG" href="#"></a></div></div></div>
+<section id="du-an"><div class="wrap grid2">
+ <div><div class="kick">Thông tin dự án</div><h2>Sống đa bản trên dòng chảy phía Tây</h2>
+ <p>Lalalay Residences gồm 4 tòa căn hộ 20 tầng trên khu đất gần 2,8 ha tại Bắc An Khánh, kề cận Đại lộ Thăng Long. Tòa <b>Lala1</b> mở bán đầu tiên với 14 căn/sàn, 5 thang máy, 3 tầng hầm đỗ xe.</p>
+ <div class="chips"><span class="chip">Studio 18 căn</span><span class="chip">1PN 36 căn</span><span class="chip">2PN 144 căn</span><span class="chip">3PN 54 căn</span></div>
+ <div class="vids2"><figure class="vt"><video src="video/lala1-co-gi-hot.mp4" poster="video/lala1-co-gi-hot.jpg" controls playsinline preload="none"></video><figcaption>Tòa Lala1 có gì hot? · quy mô, độ thoáng, cơ cấu căn hộ</figcaption></figure>
+ <figure class="vt"><video src="video/gioi-thieu-lala1.mp4" poster="video/gioi-thieu-lala1.jpg" controls playsinline preload="none"></video><figcaption>Lala1 · kết nối 2 chiều Metro số 5 – Ga An Khánh</figcaption></figure></div></div>
+ <div class="itg"><div class=""><small>Tên dự án</small><p><span>Lalalay Residences</span></p></div><div class=""><small>Vị trí</small><p><span>Xã Sơn Đồng (khu Bắc An Khánh), Hà Nội</span></p></div><div class="w"><small>Quy mô</small><p><span>4 tòa</span><span>20 tầng nổi</span><span>3 hầm</span><span>2 khối đế TMDV</span><span>1.492 căn</span></p></div><div class="w"><small>Tòa Lala1</small><p><span>252 căn</span><span>14 căn/sàn</span><span>tầng 3–20</span><span>5 thang máy + 1 thang vận hành</span></p></div><div class="w"><small>Tiện ích & hầm xe</small><p><span>Cư dân dùng chung toàn bộ tiện ích 4 tòa</span><span>Hầm xe 3 tòa Lala1, Lala2, Lala3 thông nhau</span></p></div><div class=""><small>Diện tích</small><p><span>36 – 100 m² thông thủy</span></p></div><div class=""><small>Chiều cao tầng</small><p><span>3,3 m (tầng căn hộ)</span></p></div><div class="w"><small>Chủ đầu tư · Phát triển</small><p><span>Chủ đầu tư: Công ty CP Quan hệ Quốc tế – Đầu tư sản xuất (CIRI)</span><span>Phát triển: Ramond Holdings</span><span>Thiết kế STELLAR</span><span>Tổng thầu Delta</span></p></div><div class="w"><small>Pháp lý</small><p><span>Tên pháp lý: Khu nhà ở cao cấp CIRI</span><span>Chấp thuận chủ trương đầu tư – QĐ 1946/QĐ-UBND (15/4/2026)</span><span>QHCT 1/500 điều chỉnh tổng thể đã phê duyệt – QĐ 2279/QĐ-UBND (02/7/2026)</span><span>Sở Xây dựng thẩm định BCNCKT – 24753/SXD-TĐ (02/11/2026)</span><span>Đã có Giấy chứng nhận quyền sử dụng đất (13/01/2026)</span></p></div><div class=""><small>Bàn giao</small><p><span>Dự kiến Quý 1/2029</span></p></div></div>
+</div></section>
+
+<section class="alt" id="vi-tri"><div class="wrap grid2">
+ <div><div class="kick">Vị trí kết nối</div><h2>Tâm điểm đa kết nối</h2>
+ <p>Kề cận Đại lộ Thăng Long, gần các tuyến Metro số 5 và số 7 (dự kiến), Vành đai 3,5, giữa quần thể khu đô thị, trường học, bệnh viện phía Tây Hà Nội.</p>
+ <p class="note" style="margin:6px 0 8px">Chạm vào từng địa danh để xem đường đi và khoảng cách trên bản đồ bên dưới.</p><div class="conn">
+ <div><b>5 phút</b><ul><li class="kn" tabindex="0" role="button" data-k="metro-map,metro-57">Metro số 5, 7</li><li class="kn" tabindex="0" role="button" data-k="st-paul">Trường QT St. Paul</li><li class="kn" tabindex="0" role="button" data-k="vinschool">Vinschool Thăng Long</li><li class="kn" tabindex="0" role="button" data-k="edison">Edison School</li><li class="kn" tabindex="0" role="button" data-k="bv-hoai-duc">BV Hoài Đức</li></ul></div>
+ <div><b>10 phút</b><ul><li class="kn" tabindex="0" role="button" data-k="bt-quan-su">Bảo tàng Lịch sử Quân sự</li><li class="kn" tabindex="0" role="button" data-k="svd-my-dinh">SVĐ Mỹ Đình</li><li class="kn" tabindex="0" role="button" data-k="vincom-mega-mall">Vincom Mega Mall Smart City</li><li class="kn" tabindex="0" role="button" data-k="phenikaa">BV Đại học Phenikaa</li></ul></div>
+ <div><b>15 phút</b><ul><li class="kn" tabindex="0" role="button" data-k="cv-cau-giay">Công viên Cầu Giấy</li><li class="kn" tabindex="0" role="button" data-k="aeon-ha-dong">AEON Mall Hà Đông</li><li class="kn" tabindex="0" role="button" data-k="the-garden,jw-marriott">The Garden · JW Marriott</li><li class="kn" tabindex="0" role="button" data-k="vinmec,hong-ngoc">Vinmec · Hồng Ngọc</li></ul></div></div></div>
+ <figure class="vt"><video src="video/tien-ich-xung-quanh.mp4" poster="video/tien-ich-xung-quanh.jpg" controls playsinline preload="none"></video><figcaption>Sống xanh · Chạm tiện ích – video tiện ích xung quanh dự án</figcaption></figure>
+</div><div class="wrap" style="margin-top:26px"><h3>Video giới thiệu vị trí Lalalay</h3><p class="note" style="margin-top:-4px">Kết nối 5 – 10 – 15 phút di chuyển từ dự án đến Metro, trường học, bệnh viện, trung tâm thương mại.</p>
+<video class="v169" src="video/vi-tri.mp4" poster="video/vi-tri.jpg" controls playsinline preload="metadata"></video></div></section>
+
+<section id="tien-ich"><div class="wrap">
+ <div class="kick">Phối cảnh & tiện ích</div><h2>Không gian sống Lalalay</h2>
+ <div class="gal" id="g1"></div>
+ <h3 style="margin-top:34px">Tiện ích nội khu & cảnh quan</h3>
+ <p class="note">Quảng trường Giao Hưởng · Vườn cảnh quan · Sảnh cư dân · Khu vui chơi trẻ em ngoài trời.</p>
+ <div class="gal" id="g2"></div>
+
+ <h3 style="margin-top:34px">Chuỗi 15+ tiện ích ngoài trời</h3>
+ <div class="shr"><b>✓ Cư dân dùng chung tiện ích cả 4 tòa</b><b>✓ Liền kề Công viên Thành phố &amp; Nhà đỗ xe nổi thành phố</b></div>
+ <figure class="c15"><img src="img/chuoi-15-tien-ich.jpg" loading="lazy" alt="Mặt bằng chuỗi 15+ tiện ích ngoài trời Lalalay"><figcaption>Bấm vào ảnh để phóng to · bấm tên từng tiện ích bên dưới để xem vị trí</figcaption></figure>
+ <ol class="l15"><li tabindex="0" role="button" data-n="1"><i>1</i>Thác nước Thư Thái</li><li tabindex="0" role="button" data-n="2"><i>2</i>Quảng trường Rong Chơi</li><li tabindex="0" role="button" data-n="3"><i>3</i>Khu nghỉ chân</li><li tabindex="0" role="button" data-n="4"><i>4</i>Đường dạo massage chân</li><li tabindex="0" role="button" data-n="5"><i>5</i>Khu vui chơi trẻ em</li><li tabindex="0" role="button" data-n="6"><i>6</i>Màn nước Sắc Màu</li><li tabindex="0" role="button" data-n="7"><i>7</i>Đường dạo bộ Thảnh Thơi</li><li tabindex="0" role="button" data-n="8"><i>8</i>Biểu tượng Miền hoa đỏ</li><li tabindex="0" role="button" data-n="9"><i>9</i>Biểu tượng Miền khởi sinh</li><li tabindex="0" role="button" data-n="10"><i>10</i>Khu gym ngoài trời</li><li tabindex="0" role="button" data-n="11"><i>11</i>Khu vui chơi trẻ em</li><li tabindex="0" role="button" data-n="12"><i>12</i>Đường dạo bộ Tiết Tấu</li><li tabindex="0" role="button" data-n="13"><i>13</i>Vườn cảnh quan Phiêu Nhịp</li><li tabindex="0" role="button" data-n="14"><i>14</i>Quảng trường Giao Hưởng</li><li tabindex="0" role="button" data-n="15"><i>15</i>Biển tên dự án</li></ol>
+
+<h3 style="margin-top:34px">Tiện ích trong nhà 4 tòa</h3>
+ <div class="shr"><b>✓ Cư dân Lalalay được sử dụng chung toàn bộ tiện ích của cả 4 tòa</b><b>✓ Hầm xe 3 tòa Lala1 – Lala2 – Lala3 thông nhau</b></div>
+ <div class="t4">
+ <div class="tw"><div class="th"><b>Tòa Lala1</b><span>Tòa mở bán đầu tiên</span></div><ul><li>Lala Kids 200 m² – khu vui chơi trong nhà cho bé: nhà cây, cầu trượt, bể bóng, không gian vũ trụ</li></ul><div class="ti"><figure><img src="img/ti4/lala1-kids-2.jpg" loading="lazy" alt="Lala Kids – cầu trượt & bể bóng"><figcaption>Lala Kids – cầu trượt & bể bóng</figcaption></figure><figure><img src="img/ti4/lala1-kids-3.jpg" loading="lazy" alt="Lala Kids – góc vũ trụ"><figcaption>Lala Kids – góc vũ trụ</figcaption></figure><figure><img src="img/ti4/lala1-kids-4.jpg" loading="lazy" alt="Lala Kids – nhà cây"><figcaption>Lala Kids – nhà cây</figcaption></figure></div></div>
+ <div class="tw"><div class="th"><b>Tòa Lala2</b></div><ul><li>Trung tâm giải trí gia đình</li><li>Game room</li><li>Co-working – Thư viện</li><li>Kid zone</li></ul><div class="ti"><figure><img src="img/ti4/lala2-giai-tri.jpg" loading="lazy" alt="Trung tâm giải trí gia đình"><figcaption>Trung tâm giải trí gia đình</figcaption></figure><figure><img src="img/ti4/lala2-game-room.jpg" loading="lazy" alt="Game room"><figcaption>Game room</figcaption></figure><figure><img src="img/ti4/lala2-coworking.jpg" loading="lazy" alt="Co-working – Thư viện"><figcaption>Co-working – Thư viện</figcaption></figure><figure><img src="img/ti4/lala2-kid-zone.jpg" loading="lazy" alt="Kid zone"><figcaption>Kid zone</figcaption></figure></div></div>
+ <div class="tw"><div class="th"><b>Tòa Lala3</b></div><ul><li>Tổ hợp hồ bơi 4 mùa + Sauna + Jacuzzi + Gym + Yoga trong nhà</li><li>Khu vực bể bơi ngoài trời và ghế nghỉ</li><li>Tropical Garden: ghế nghỉ + Relax Space</li><li>Kid zone</li></ul><div class="ti"><figure><img src="img/ti4/lala3-ho-boi.jpg" loading="lazy" alt="Hồ bơi 4 mùa"><figcaption>Hồ bơi 4 mùa</figcaption></figure><figure><img src="img/ti4/lala3-sauna.jpg" loading="lazy" alt="Sauna & Jacuzzi"><figcaption>Sauna & Jacuzzi</figcaption></figure><figure><img src="img/ti4/lala3-gym.jpg" loading="lazy" alt="Phòng Gym"><figcaption>Phòng Gym</figcaption></figure><figure><img src="img/ti4/lala3-yoga.jpg" loading="lazy" alt="Phòng Yoga"><figcaption>Phòng Yoga</figcaption></figure></div></div>
+ <div class="tw"><div class="th"><b>Tòa Lala4</b></div><ul><li>Phòng tập Gym & Yoga</li><li>Bắn cung trong nhà</li><li>Kid zone</li></ul><div class="ti"><figure><img src="img/ti4/lala4-ban-cung.jpg" loading="lazy" alt="Bắn cung trong nhà"><figcaption>Bắn cung trong nhà</figcaption></figure><figure><img src="img/ti4/lala4-yoga.jpg" loading="lazy" alt="Phòng Yoga"><figcaption>Phòng Yoga</figcaption></figure><figure><img src="img/ti4/lala4-gym.jpg" loading="lazy" alt="Phòng Gym"><figcaption>Phòng Gym</figcaption></figure></div></div>
+ </div>
+ <p class="note">Hình ảnh tiện ích mang tính minh họa; tiện ích thực tế theo phê duyệt và vận hành của Chủ đầu tư.</p>
+<h3 style="margin-top:34px">Tiêu chuẩn bàn giao dự kiến</h3>
+ <div class="std">
+ <div><img src="img/bg-1.jpg" loading="lazy" alt="Tiêu chuẩn bàn giao 1"><div class="tx"><span>1</span><b>Cửa nhôm kính</b><p>Hệ cửa nhôm kính khung cao cấp; cửa sổ kính khung nhôm</p></div></div>
+ <div><img src="img/bg-2.jpg" loading="lazy" alt="Tiêu chuẩn bàn giao 2"><div class="tx"><span>2</span><b>Cửa ra vào & khóa thông minh</b><p>Cửa chính gỗ công nghiệp cao cấp chống cháy, khóa thông minh nhập khẩu 4 tính năng</p></div></div>
+ <div><img src="img/bg-3.jpg" style="object-position:50% 22%" loading="lazy" alt="Tiêu chuẩn bàn giao 3"><div class="tx"><span>3</span><b>Điều hòa & thiết bị điện</b><p>Điều hòa phòng khách, phòng ngủ Daikin/LG/Panasonic/Samsung/Mitsubishi hoặc tương đương; ổ cắm, công tắc Panasonic/Schneider/Siemens; chuông cửa có màn hình</p></div></div>
+ <div><img src="img/bg-4.jpg" loading="lazy" alt="Tiêu chuẩn bàn giao 4"><div class="tx"><span>4</span><b>Bếp</b><p>Đầy đủ hệ tủ bếp Laminate, mặt đá Vicostone; bếp từ, hút mùi, chậu vòi Teka/Bosch/Hafele hoặc tương đương</p></div></div>
+ <div><img src="img/bg-5.jpg" loading="lazy" alt="Tiêu chuẩn bàn giao 5"><div class="tx"><span>5</span><b>Phòng vệ sinh</b><p>Thiết bị vệ sinh nhập khẩu Toto/Bravat/Inax hoặc tương đương; bình nóng lạnh Ariston/Ferroli; tường gạch granite</p></div></div>
+ <div><img src="img/bg-6.jpg" loading="lazy" alt="Tiêu chuẩn bàn giao 6"><div class="tx"><span>6</span><b>Sàn, trần & tường</b><p>Sàn gỗ công nghiệp phòng khách, phòng ngủ (sàn gạch tùy vị trí); trần thạch cao khung xương chìm; tường sơn nước</p></div></div></div>
+ <p class="note">Tiêu chuẩn bàn giao dự kiến, theo hợp đồng chính thức. Hình ảnh mang tính minh họa.</p>
+ <h3 style="margin-top:34px">Căn hộ mẫu</h3>
+ <div class="gal" id="g3"></div>
+</div></section>
+
+<section class="alt" id="chinh-sach"><div class="wrap">
+ <div class="kick">Chính sách bán hàng dự kiến</div><h2>Ưu đãi & phương án thanh toán</h2>
+ <div class="pol"><div><b>2 năm</b>Miễn phí dịch vụ & phí sử dụng tiện ích</div><div><b>−1,5%</b>Chiết khấu booking sớm (giới hạn 100 căn đầu tiên)</div><div><b>−1,8%</b>Chiết khấu khi không nhận bảo lãnh ngân hàng (không áp dụng PA siêu giãn quỹ Lalakey)</div></div>
+ <p class="note">Giá trên trang và trên phiếu tính giá tạm tính đã trừ toàn bộ các chiết khấu theo chính sách bán hàng của từng quỹ và phương án.</p>
+ <div class="pas" id="pas"></div>
+ <h3 style="margin-top:34px">Pháp lý & quy trình mua</h3>
+ <div class="plg">
+  <div><span>✓</span><b>Chấp thuận chủ trương đầu tư</b><p>QĐ 1946/QĐ-UBND ngày 15/4/2026 của UBND TP Hà Nội, đồng thời chấp thuận nhà đầu tư</p></div>
+  <div><span>✓</span><b>Quy hoạch chi tiết 1/500</b><p>Điều chỉnh tổng thể đã phê duyệt – QĐ 2279/QĐ-UBND ngày 02/7/2026 của UBND xã Sơn Đồng</p></div>
+  <div><span>✓</span><b>Thẩm định dự án</b><p>Sở Xây dựng Hà Nội: đủ điều kiện trình phê duyệt – VB 24753/SXD-TĐ ngày 02/11/2026</p></div>
+  <div><span>✓</span><b>Sổ đỏ & hợp đồng</b><p>Căn hộ được cấp Giấy chứng nhận; khách ký HĐ mua bán hoặc thuê mua với Chủ đầu tư</p></div>
+ </div>
+ <details class="plt"><summary>Xem toàn bộ hồ sơ pháp lý của dự án (8 văn bản)</summary>
+ <ol>
+  <li><b>01/8/2025</b> · Cục Tác chiến – Bộ Tổng Tham mưu, VB 450/TC-QC: chấp thuận độ cao tĩnh không xây dựng công trình.</li>
+  <li><b>13/01/2026</b> · Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất của khu đất dự án.</li>
+  <li><b>15/4/2026</b> · UBND TP Hà Nội, <b>QĐ 1946/QĐ-UBND</b>: chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư dự án <i>Xây dựng Khu nhà ở cao cấp CIRI</i>, xã Sơn Đồng (thực hiện theo Nghị quyết 171/2024/QH15 về thí điểm dự án nhà ở thương mại). Tổng diện tích đất khoảng 27.739 m², vốn đầu tư khoảng 3.903 tỷ đồng.</li>
+  <li><b>24/4/2026</b> · UBND xã Sơn Đồng, VB 981/UBND-KT: chấp thuận chủ trương lập điều chỉnh Quy hoạch chi tiết 1/500.</li>
+  <li><b>02/6/2026</b> · UBND xã Sơn Đồng, QĐ 2028/QĐ-UBND: phê duyệt nhiệm vụ điều chỉnh tổng thể Quy hoạch chi tiết 1/500.</li>
+  <li><b>02/7/2026</b> · UBND xã Sơn Đồng, <b>QĐ 2279/QĐ-UBND</b>: phê duyệt điều chỉnh tổng thể Quy hoạch chi tiết Khu nhà ở cao cấp CIRI, tỷ lệ 1/500.</li>
+  <li><b>7–10/2026</b> · Thỏa thuận cấp điện (EVN Hà Nội), cấp nước (Nước sạch Tây Hà Nội), hướng thoát nước (Trung tâm Quản lý hạ tầng kỹ thuật TP).</li>
+  <li><b>02/11/2026</b> · Sở Xây dựng Hà Nội, <b>VB 24753/SXD-TĐ</b>: thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi – dự án <b>đủ điều kiện trình phê duyệt</b> và triển khai các bước tiếp theo.</li>
+ </ol>
+ <div class="plq"><div><small>Quy mô theo thẩm định</small><b>4 khối CT-01, CT-02A, CT-02B, CT-03</b></div><div><small>Chiều cao</small><b>20 tầng nổi · 1 tum · 3 hầm · 79,4 m</b></div><div><small>Số căn hộ</small><b>1.492 căn · ~3.000 cư dân</b></div><div><small>Mật độ xây dựng</small><b>49,75% · công trình cấp I</b></div></div>
+ </details>
+ <div class="qt">
+  <div><i>1</i><b>Đặt cọc 50 triệu</b><p>Ký Hợp đồng dịch vụ với Ramond Holdings · dự kiến T1/2027</p></div>
+  <div><i>2</i><b>Thanh toán đủ 15%</b><p>Ký Hợp đồng mua bán hoặc Hợp đồng thuê mua · dự kiến Q3/2027</p></div>
+  <div><i>3</i><b>Bàn giao căn hộ</b><p>Dự kiến Quý 1/2029</p></div>
+  <div><i>4</i><b>Nhận sổ đỏ</b><p>Đóng đợt cuối khi nhận Giấy chứng nhận</p></div>
+ </div>
+ <p class="note">Tóm tắt theo các văn bản của cơ quan nhà nước về dự án Khu nhà ở cao cấp CIRI (tên thương mại Lalalay Residences). Mốc đặt cọc, ký HĐ, bàn giao là dự kiến của Chủ đầu tư. Anh chị cần bản chụp văn bản, vui lòng liên hệ Hà Biên Thùy để được gửi.</p>
+</div></section>
+
+<section id="gia"><div class="wrap">
+ <div class="kick">Giá tạm tính</div><h2>Giá chỉ từ – theo loại căn</h2>
+ <p>Hai quỹ căn áp dụng chính sách khác nhau: <b>Quỹ Lalakey</b> tầng 3–7 và <b>Quỹ thường</b> tầng 8–20. Giá dưới đây là căn tầng thấp nhất của mỗi quỹ, đơn giá đã trừ toàn bộ chiết khấu theo chính sách bán hàng.</p>
+ <div class="prices" id="prices"></div>
+ <p class="note">Giá tăng dần theo tầng, từ tầng thấp nhất đến tầng cao nhất của mỗi quỹ. Giá gồm VAT và kinh phí bảo trì; chính sách dự kiến, áp dụng theo công bố chính thức của Chủ đầu tư.</p>
+</div></section>
+
+<section class="alt" id="mat-bang"><div class="wrap">
+ <div class="kick">Tầng 3 – 20</div><h2>Mặt bằng tầng điển hình Lala1</h2>
+ <div class="mb"><div class="mbw"><img src="mb/mat-bang-lala1.jpg" alt="Mặt bằng tầng điển hình tòa Lala1, tầng 3 đến 20" loading="lazy"><div class="hl" id="hl"></div></div><p class="note" style="margin:8px 0 0">Bấm vào từng căn trên mặt bằng để xem diện tích và hướng ban công · <a href="#" id="zoomMb">Phóng to mặt bằng</a></p></div>
+ <div class="cans" id="cans" aria-label="Chọn nhanh căn"></div>
+ <div class="panel pk xpk">
+  <div class="pkh f">Chọn căn & xem giá tạm tính</div>
+  <div><label for="fT">Tầng</label><select id="fT"></select></div>
+  <div><label for="fC">Căn</label><select id="fC"></select></div>
+  <div class="f"><label for="fP">Phương án thanh toán</label><select id="fP"></select></div>
+  <div class="acts"><button class="btn sm" id="bSnap2" type="button">📸 Thu phiếu để chụp</button><button type="button" class="btn sm ghost" id="bPrint">In / Lưu PDF</button><a class="btn sm ghost" id="bZalo" href="https://zalo.me/0988037799">Gửi căn này qua Zalo</a></div>
+ </div>
+  <div class="lay" id="lay"></div>
+</div></section>
+
+<section id="phieu" hidden><div class="wrap">
+ <div class="kick">Chọn tầng · căn · phương án thanh toán</div><h2>Phiếu tính giá tạm tính</h2>
+ <p class="snapb"><button type="button" class="btn sm" id="bSnap">📸 Thu phiếu tính giá để chụp</button><span>Thu gọn vừa 1 màn hình điện thoại, chụp gửi khách · dùng cho mọi phương án</span></p>
+ <div id="out"></div>
+ <p style="margin-top:14px"><a class="btn sm ghost" href="#mat-bang" id="bBack">‹ Chọn căn khác</a></p>
+</div></section>
+
+<div id="snap" hidden><div class="snw"><div class="sns" id="snS"></div></div><div class="snc off" id="snC"><div class="snp" id="snP"></div><button type="button" id="snX">✕ Đóng</button><small>Chạm vào phiếu để ẩn/hiện thanh này, rồi chụp màn hình</small></div></div>
+<section class="ld" id="ly-do"><div class="wrap">
+ <div class="kick" style="color:#f3d9c9">Góc tư vấn của Hà Biên Thùy</div><h2>Vì sao nên chọn Lalalay?</h2>
+ <p class="ldn">Bấm vào từng mục để xem chi tiết.</p>
+ <div class="usp">
+  <div><span>01</span><b>Tâm điểm vị trí phía Tây</b><p>Nằm giữa quần thể khu đô thị cư dân cao cấp đã hình thành lâu đời, hưởng trọn tiện ích xung quanh; đón đầu giao điểm Đại lộ Thăng Long, Metro số 5, Vành đai 3.5.</p></div>
+  <div><span>02</span><b>4 tòa – tiện ích dùng chung</b><p>Cư dân dùng chung toàn bộ tiện ích của cả 4 tòa: Lala Kids 200 m², hồ bơi 4 mùa, sauna – jacuzzi, gym & yoga, co-working – thư viện, game room, bắn cung trong nhà.</p></div>
+  <div><span>03</span><b>3 tầng hầm đỗ xe</b><p>Lợi thế hiếm có khi khu vực đang thiếu chỗ đỗ xe. Hầm 3 tòa Lala1 – Lala2 – Lala3 thông nhau, thuận tiện cho gia đình có ô tô; dự án kề nhà đỗ xe nổi của thành phố.</p></div>
+  <div><span>04</span><b>Quỹ căn đa dạng, đa mặt thoáng</b><p>Gần 1.500 căn từ Studio đến 4PN; layout thông minh, nhiều mặt thoáng, thang rác riêng biệt.</p></div>
+  <div><span>05</span><b>Giá vừa tay – tiến độ giãn</b><p>Nhiều phương án thanh toán, quỹ Lalakey siêu giãn đến 2032; sổ hồng sở hữu lâu dài, pháp lý minh bạch.</p></div>
+ </div>
+ <h3 class="ldh">Căn hộ nào phù hợp với anh chị?</h3>
+ <div class="kh" id="kh"></div>
+ <h3 class="ldh">Lời khuyên chọn căn & phương án thanh toán</h3>
+ <ul class="tips">
+  <li><b>Mua để ở, gia đình trẻ có con nhỏ:</b> ưu tiên 2PN 68–70 m² (căn 01, 04, 05, 08, 09, 12, 14) – diện tích vừa đủ cho 3–4 người, giá dễ tiếp cận; tiện ích Lala Kids và kid zone ngay trong dự án.</li>
+  <li><b>Gia đình đa thế hệ, cần không gian rộng:</b> chọn 3PN căn góc (02, 10, 11) hoặc 2PN lớn 79,76 m² (căn 03) – nhiều mặt thoáng, đủ phòng cho ông bà và các con.</li>
+  <li><b>Người trẻ, mua căn đầu tiên hoặc đầu tư cho thuê:</b> Studio 36,37 m² (căn 07) và 1PN ~43,7 m² (căn 06, 13) – vốn ban đầu nhỏ, dễ cho thuê với chuyên gia, người đi làm khu Mỹ Đình, Nam Từ Liêm, Hòa Lạc.</li>
+  <li><b>Muốn nhẹ áp lực tài chính:</b> chọn quỹ Lalakey (tầng 3–7) với tiến độ siêu giãn đến 2032, hoặc phương án vay 70% hỗ trợ lãi suất 24 tháng (quỹ thường).</li>
+  <li><b>Có sẵn dòng tiền:</b> phương án thanh toán sớm được chiết khấu cao nhất (7% quỹ thường, 2,5% quỹ Lalakey) – giá về thấp nhất.</li>
+  <li><b>Muốn đúng hướng hợp tuổi:</b> mở mục <a href="#mat-bang">Mặt bằng</a>, bấm vào từng căn để xem diện tích và hướng ban công, rồi bấm “Phiếu tính giá tạm tính” để xem giá và lịch thanh toán từng đợt.</li>
+ </ul>
+ <p class="note" style="color:#d9c3b3">Thông tin tư vấn mang tính tham khảo; giá, chính sách và tiện ích theo công bố chính thức của Chủ đầu tư.</p>
+</div></section>
+<section class="alt" id="lien-he"><div class="wrap"><div class="tv">
+ <img src="avatar.webp" alt="Hà Biên Thùy">
+ <div><div class="kick">Quản lý dự án</div><h2 style="margin:.1em 0">Hà Biên Thùy</h2><div class="slo">CHUYÊN NGHIỆP · TẬN TÂM · TỬ TẾ</div>
+ <p>Em tư vấn chọn căn, tính giá và lịch thanh toán phù hợp với kế hoạch tài chính của anh chị; hỗ trợ booking và thủ tục ký hợp đồng.</p>
+ <div class="acts"><a class="btn" href="tel:0988037799">Gọi 0988.037.799</a><a class="btn ghost" href="https://zalo.me/0988037799">Nhắn Zalo</a></div></div>
+</div></div></section>
+<footer><div class="wrap">Trang thông tin do quản lý dự án Hà Biên Thùy phụ trách. Tất cả hình ảnh, tiện ích và giá dự kiến được cập nhật từ thông tin chính thức của Chủ đầu tư, và sẽ được cập nhật liên tục mỗi khi có thông tin mới. Anh chị hãy theo dõi trang để nắm thêm thông tin dự án.<br><b style="color:var(--brand)">Em Thùy xin cảm ơn!</b><br><span style="font-size:12px;opacity:.8">Giá và chính sách là dự kiến, áp dụng theo công bố chính thức của Chủ đầu tư tại thời điểm giao dịch.</span></div></footer>
+<div class="float"><a class="btn sm" href="tel:0988037799">Gọi</a><a class="btn sm" href="https://zalo.me/0988037799" style="background:#0068ff">Zalo</a></div>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const L=window.LALA,$=s=>document.querySelector(s);
+document.getElementById('phcss').textContent=L.PHIEU_CSS+L.CA_CSS;
+const CANS=L.CANS,LOAI=['Studio','1PN','2PN','3PN'];
+// giá chỉ từ
+let minAll=Infinity;
+const cards=LOAI.map(lo=>{const rows=[];for(const q of ['LK','TH']){const Q=L.QUY[q];let best=null;
+ for(const c of CANS.filter(c=>L.UNITS[c][0]===lo))for(const pa of Q.pa){const t=L.tinh(Q.tang[0],c,pa);if(!best||t.gia<best.gia)best=t}
+ minAll=Math.min(minAll,best.gia);rows.push(`<div class="row"><span>${Q.ten} (tầng ${Q.tang[0]}–${Q.tang[1]})<br>${L.PA[best.pa].ngan}</span><b>${L.ty(best.gia)}</b></div>`)}
+ const dts=CANS.filter(c=>L.UNITS[c][0]===lo).map(c=>L.UNITS[c][2]);
+ return `<div class="pc"><div class="t">${lo==='Studio'?'Studio':lo.replace('PN',' phòng ngủ')}</div><div class="a">${Math.min(...dts).toLocaleString('vi-VN')}${dts.length>1&&Math.max(...dts)!==Math.min(...dts)?' – '+Math.max(...dts).toLocaleString('vi-VN'):''} m² thông thủy</div>${rows.join('')}</div>`});
+$('#prices').innerHTML=cards.join('');$('#minAll').textContent=L.ty(minAll);
+// khách hàng phù hợp
+(()=>{const from=lo=>{let m=Infinity;for(const q of ['LK','TH']){const Q=L.QUY[q];for(const c of CANS.filter(c=>lo.includes(L.UNITS[c][0])))for(const pa of Q.pa)m=Math.min(m,L.tinh(Q.tang[0],c,pa).gia)}return L.ty(m)};
+const K=[['Gia đình trẻ','Vợ chồng 28–40 tuổi, 1–2 con nhỏ, làm việc tại Mỹ Đình, Cầu Giấy, Nam Từ Liêm, Hòa Lạc.',['2PN'],'2PN 68–70 m²',['Môi trường sống an toàn cho con, Lala Kids & kid zone','3 tầng hầm đỗ xe, hầm thông 3 tòa Lala1–2–3','Kết nối nơi làm việc qua Đại lộ Thăng Long, Metro 5']],
+['Gia đình đa thế hệ','Gia đình nâng cấp chỗ ở, mua nhà cho con ra ở riêng hoặc chuyển từ nhà đất lên căn hộ.',['3PN'],'3PN 96–100 m² căn góc · 2PN 79,76 m²',['Nhiều mặt thoáng, đủ phòng cho 3 thế hệ','Hồ bơi 4 mùa, gym, vườn cảnh quan cho người lớn tuổi','Tích lũy tài sản, sổ hồng lâu dài']],
+['Người trẻ & nhà đầu tư','Người trẻ mua căn đầu tiên, làm việc linh hoạt; khách đầu tư cho thuê.',['Studio','1PN'],'Studio 36,37 m² · 1PN ~43,7 m²',['Vốn ban đầu nhỏ, giảm phụ thuộc nhà thuê','Co-working – thư viện, game room, gym','Dễ cho thuê, thanh khoản tốt']]];
+$('#kh').innerHTML=K.map(([t,w,lo,sp,li])=>`<div><h4>${t}</h4><p class="who">${w}</p><div class="sp">Phù hợp: <b>${sp}</b><br>Giá tạm tính chỉ từ <b>${from(lo)}</b></div><ul>${li.map(x=>'<li>'+x+'</li>').join('')}</ul></div>`).join('')})();
+// mặt bằng
+let cur='06';
+function lay(c){cur=c;window.lalaSave&&setTimeout(lalaSave,0);document.querySelectorAll('#cans button').forEach(b=>b.classList.toggle('on',b.dataset.c===c));const u=L.UNITS[c];
+ const [x1,y1,x2,y2]=u[5],hl=$('#hl');Object.assign(hl.style,{left:x1/20+'%',top:y1/11.25+'%',width:(x2-x1)/20+'%',height:(y2-y1)/11.25+'%'});const cx=(x1+x2)/40,lb=cx<22?'left:0;transform:none':(cx>78?'left:auto;right:0;transform:none':'');const up=y1<600,bc=u[3].replace(/ \(căn góc, thêm mặt thoáng (.+)\)/,' + thoáng $1');hl.innerHTML=`<b style="${lb};${up?'':'top:auto;bottom:-54px'}">Căn ${c} · ${u[2].toLocaleString('vi-VN')} m²<small>Ban công: ${bc}</small></b>`;
+ const tl=L.tinh(3,c,'LE'),tt=L.tinh(8,c,'TS');
+ $('#lay').innerHTML=`<img src="mb/can-${c}.jpg" alt="Layout căn ${c}"><div><h3 style="margin-top:0">Căn số ${c} · ${u[0]} · ${u[2].toLocaleString('vi-VN')} m² thông thủy</h3><div class="dir"><div><span>Hướng ban công</span><b>${u[3]}</b></div><div><span>Hướng cửa chính</span><b>${u[4]}</b></div></div><p class="note">Hướng xác định theo la bàn trên mặt bằng của Chủ đầu tư, mang tính tham khảo.</p>
+ <div class="gx"><div><span>Quỹ Lalakey (tầng 3) chỉ từ</span><b>${L.ty(tl.gia)}</b></div><div><span>Quỹ thường (tầng 8) chỉ từ</span><b>${L.ty(tt.gia)}</b></div></div>
+ <a class="btn sm" href="#phieu" onclick="pick(3,'${c}')">Phiếu tính giá tạm tính căn ${c}</a></div>${L.canAnh({can:c},{strip:1})}`}
+$('#cans').innerHTML=CANS.map(c=>`<button data-c="${c}">${c} · ${L.UNITS[c][0]}</button>`).join('');
+document.querySelectorAll('#cans button').forEach(b=>b.onclick=()=>{lay(b.dataset.c);if(innerWidth<860)$('.mb').scrollIntoView({behavior:'smooth',block:'center'})});lay(cur);
+$('.mbw img').addEventListener('click',e=>{const r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*2000,y=(e.clientY-r.top)/r.height*1125;const c=CANS.find(c=>{const[a,b,d,f]=L.UNITS[c][5];return x>=a&&x<=d&&y>=b&&y<=f});if(c)lay(c)});
+$('#zoomMb').onclick=e=>{e.preventDefault();$('#lb img').src=$('.mbw img').src;$('#lb').classList.add('on')};
+// phiếu
+const fT=$('#fT'),fC=$('#fC'),fP=$('#fP');
+for(let f=3;f<=20;f++)fT.add(new Option('Tầng '+f+(f<=7?' · Quỹ Lalakey':' · Quỹ thường'),f));
+CANS.forEach(c=>fC.add(new Option('Căn '+c+' · '+L.UNITS[c][0]+' · '+L.UNITS[c][2].toLocaleString('vi-VN')+' m²',c)));
+function fillPA(){const q=L.quyOf(+fT.value),old=fP.value;fP.innerHTML='';L.QUY[q].pa.forEach(p=>fP.add(new Option(L.PA[p].ten,p)));if(L.QUY[q].pa.includes(old))fP.value=old}
+function render(){const t=L.tinh(+fT.value,fC.value,fP.value);$('#out').innerHTML=L.phieuHTML(t);
+ history.replaceState(null,'','#phieu-'+t.tang+'-'+t.can+'-'+t.pa);window.lalaSave&&lalaSave()}
+function pick(f,c,p){fT.value=f;fillPA();fC.value=c;if(p)fP.value=p;render()}
+fT.onchange=()=>{fillPA();render()};[fC,fP].forEach(e=>e.onchange=render);
+const PH=$('#phieu');const phT=()=>{const o=!PH.hidden;($('#bShow')||document.createElement('b')).textContent=o?'Ẩn phiếu tính giá ▴':'Xem phiếu tính giá tạm tính ▾';($('#bShow')||document.createElement('b')).setAttribute('aria-expanded',o)};function showPhieu(go){PH.hidden=false;phT();render();if(go)setTimeout(()=>PH.scrollIntoView({behavior:'smooth'}),30)}
+($('#bShow')||document.createElement('b')).onclick=()=>{if(PH.hidden)showPhieu(true);else{PH.hidden=true;phT()}};
+$('#bPrint').onclick=()=>{showPhieu(false);setTimeout(()=>window.print(),200)};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#phieu"]');if(a){e.preventDefault();showPhieu(true)}},true);
+(()=>{const S=$('#snap'),SS=$('#snS'),SC=$('#snC'),SP=$('#snP');let tm;
+ const fit=()=>{SS.style.transform='none';const ph=SS.firstElementChild;if(!ph)return;const h=ph.offsetHeight,w=SS.offsetWidth,H=innerHeight-12,W=innerWidth-12;const k=Math.min(1,H/h,W/w);SS.style.transform='scale('+k+')'};
+ let md='p';const draw=()=>{const t=L.tinh(+fT.value,fC.value,fP.value);SS.innerHTML=md==='a'?L.canAnh(t,{compact:1}):L.phieuHTML(t,{compact:1});SP.innerHTML=[...fP.options].map(o=>`<button type="button" data-p="${o.value}" class="${o.value===fP.value?'on':''}">${o.text.split(' – ')[0]}</button>`).join('')+`<button type="button" data-m="p" class="${md==='p'?'on':''}">🧾 Phiếu giá</button><button type="button" data-m="a" class="${md==='a'?'on':''}">🖼 Ảnh căn hộ</button>`;SS.querySelectorAll('img,image').forEach(i=>i.addEventListener('load',fit));fit();requestAnimationFrame(fit);setTimeout(fit,300);document.fonts&&document.fonts.ready.then(fit)};
+ const bar=on=>{SC.classList.toggle('off',!on);clearTimeout(tm);if(on)tm=setTimeout(()=>SC.classList.add('off'),3000)};
+ const open=()=>{md='p';if(PH.hidden){PH.hidden=false;phT();render()}S.hidden=false;document.documentElement.style.overflow='hidden';draw();bar(true)};
+ const close=()=>{S.hidden=true;document.documentElement.style.overflow=''};
+ [$('#bSnap'),$('#bSnap2')].forEach(b=>b&&(b.onclick=open));$('#snX').onclick=close;
+ SP.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.m){md=b.dataset.m}else{fP.value=b.dataset.p;md='p';render()}draw();bar(true)};
+ $('.snw').onclick=()=>bar(SC.classList.contains('off'));addEventListener('resize',()=>{if(!S.hidden)fit()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!S.hidden)close()});
+})();
+
+{const _lay=lay;lay=function(c){_lay(c);if(fC.value!==c){fC.value=c;render()}}}
+fC.addEventListener('change',()=>{if(cur!==fC.value)_layNoSync(fC.value)});
+function _layNoSync(c){const v=fC.value;lay(c)}
+const m=location.hash.match(/^#phieu-(\d+)-(\d+)-([A-Z]+)/);
+if(m&&+m[1]>=3&&+m[1]<=20&&L.UNITS[m[2]]){pick(+m[1],m[2],m[3]);PH.hidden=false;phT();setTimeout(()=>PH.scrollIntoView(),300)}else{pick(8,'06','TS');if(location.hash.startsWith('#phieu'))history.replaceState(null,'',location.pathname+location.search)}
+// Lưu chỗ xem gần nhất để vào lại xem tiếp
+const SK='lala1.last';let LS=null;try{localStorage.setItem('__t','1');localStorage.removeItem('__t');LS=localStorage}catch(e){}
+window.lalaSave=()=>{if(!LS||window.lalaRestoring)return;try{LS.setItem(SK,JSON.stringify({f:+fT.value,c:fC.value,p:fP.value,u:cur,o:!PH.hidden,y:Math.round(scrollY),t:Date.now()}))}catch(e){}};
+let st;addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(lalaSave,400)},{passive:true});addEventListener('pagehide',lalaSave);document.addEventListener('visibilitychange',()=>{if(document.hidden)lalaSave()});
+if(!m&&LS&&!location.hash){let v=null;try{v=JSON.parse(LS.getItem(SK)||'null')}catch(e){}
+ if(v&&Date.now()-v.t<60*864e5&&v.f>=3&&v.f<=20&&L.UNITS[v.c]){window.lalaRestoring=true;pick(v.f,v.c,v.p);if(L.UNITS[v.u])lay(v.u);if(v.o){PH.hidden=false;phT();render()}
+  const go=()=>scrollTo(0,v.y||0);if(v.y>200){setTimeout(go,350);setTimeout(go,1200)}
+  setTimeout(()=>{window.lalaRestoring=false},1500);
+  if(v.y>200||v.o){const b=document.createElement('div');b.className='rsm';b.innerHTML=`<span>Đã mở lại chỗ đang xem${v.o?` · phiếu căn ${v.c} tầng ${v.f}`:''}</span><button type="button" data-a="top">Về đầu trang</button><button type="button" data-a="x" aria-label="Đóng">✕</button>`;document.body.append(b);
+   b.onclick=e=>{const a=e.target.dataset.a;if(a==='top')scrollTo({top:0,behavior:'smooth'});if(a)b.remove()};setTimeout(()=>b.remove(),7000)}}}
+// phương án
+const COL={5:'#b5482f'};
+$("#pas").innerHTML=[...L.QUY.TH.pa,...L.QUY.LK.pa].map(k=>[k,L.PA[k]]).map(([k,p])=>{const col=d=>d[3]==='NH'?'#2f5f8a':(/Bàn giao/.test(d[0])?'#d9a441':(/sổ/.test(d[0])?'#7a3b2a':'#d9805f'));const ds=p.lich.filter(d=>d[2]!=='dep');
+ const segs=ds.map(d=>`<i style="width:${d[2]}%;background:${col(d)}">${d[2]>=5?d[2]+'%':''}</i>`).join('');
+ const g=[];ds.forEach(d=>{const l=g[g.length-1];if(l&&d[0]==='Thanh toán'&&l.t==='Thanh toán'&&l.pt===d[2]){l.n++;l.to=d[1]}else g.push({t:d[0],pt:d[2],n:1,from:d[1],to:d[1],c:col(d)})});
+ let lk=0;const ms=g.map(x=>{lk+=x.pt*x.n;const when=x.n>1?`${x.from} → ${x.to}`:x.from,what=x.n>1?`${x.n} đợt × ${x.pt}%`:`${x.pt}%`;return `<li><i style="background:${x.c}"></i><span>${x.t==='Thanh toán'?'':x.t+' · '}${when}</span><b>${what}</b><em>${lk}%</em></li>`}).join('');
+ return `<div class="pa"><span class="q ${p.quy==='LK'?'lk':''}">${L.QUY[p.quy].ten}</span><h3>${p.ten}</h3><div class="bar">${segs}</div><p>${p.ghi}</p><details class="ms"><summary>Xem % đóng tiền từng mốc</summary><ul><li class="h"><i></i><span>Thời điểm</span><b>Đóng</b><em>Lũy kế</em></li>${ms}</ul></details></div>`}).join('')
+ +`<p class="note" style="grid-column:1/-1">Đặt cọc & ký hợp đồng dịch vụ: 50 triệu (tính vào đợt thanh toán đầu tiên). Quỹ thường ký HĐMB, quỹ Lalakey ký hợp đồng thuê mua (HĐTM) dự kiến Quý 3/2027. Thanh màu: cam là khách thanh toán, xanh là ngân hàng giải ngân, vàng là bàn giao, nâu là nhận sổ.</p>`;
+// thư viện
+const IMG={g1:['pc-anh-phoi-canh-2','pc-anh-phoi-canh-3','pc-anh-phoi-canh-4','pc-anh-phoi-canh-5','pc-anh-phoi-canh-6'],
+ g2:['ti-quang-truong-giao-huong','ti-sanh-cu-dan-lala1','ti-vuon-noi-khu','ti-vuon-noi-khu-2','ti-vuon-noi-khu-3','ti-vuon-noi-khu-4','ti-vuon-noi-khu-5','ti-kid-zone-1','ti-kid-zone-2'],
+ g3:['nt-can-3pn-2','nt-can-1pn','nt-can-2pn','nt-can-2pn-2','nt-can-2pn-3','nt-can-3pn-1','nt-can-3pn-3','nt-can-3pn-4']};
+for(const [id,a] of Object.entries(IMG))$('#'+id).innerHTML=a.map((n,i)=>`<img ${i===0&&id!=='g3'?'class="big"':''} src="img/${n}.jpg" loading="lazy" alt="Lalalay ${n.replace(/^[a-z]+-/,'').replace(/-/g,' ')}">`).join('');
+document.querySelectorAll('.gal img,.mb img:not(.mbw img),.std img,.ti img,.c15 img').forEach(i=>i.onclick=()=>{$('#lb img').src=i.src;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+</script>
+<script>
+{
+const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const fd=d=>{const [y,m,dd]=String(d).split('-');return dd+'/'+m+'/'+y};
+const tn=document.getElementById('tn'),tm=document.getElementById('tm');let T=[];
+const card=(x,i)=>`<article tabindex="0" data-i="${i}"><div class="md">${x.type==='video'?`<video src="${E(x.src)}" poster="${E(x.poster)}" muted loop playsinline preload="none"></video>`:`<img src="${E(x.src)}" alt="${E(x.t)}" loading="lazy">`}<span class="dt">${fd(x.d)}</span><span class="ty">${x.type==='video'?'▶ Video':'Ảnh'}</span><div class="mq"><span>${E(x.s)}</span></div></div><h4>${E(x.t)}</h4><div class="more">Xem chi tiết →</div></article>`;
+function open(i){const x=T[i];if(!x)return;
+ document.getElementById('tmM').innerHTML=x.type==='video'?`<video src="${E(x.src)}" poster="${E(x.poster)}" controls playsinline autoplay></video>`:`<img src="${E(x.src)}" alt="${E(x.t)}">`;
+ document.getElementById('tmD').textContent='Ngày đăng '+fd(x.d);document.getElementById('tmT').textContent=x.t;
+ document.getElementById('tmB').innerHTML=(x.b||[]).map(p=>`<p>${E(p)}</p>`).join('');
+ const g=document.getElementById('tmG');if(x.go){g.href=x.go[0];g.textContent=x.go[1];g.style.display=''}else g.style.display='none';
+ tm.classList.add('on');document.getElementById('tmX').focus()}
+function close(){tm.classList.remove('on');document.getElementById('tmM').innerHTML=''}
+document.getElementById('tmX').onclick=close;tm.onclick=e=>{if(e.target===tm)close()};
+document.getElementById('tmG').onclick=close;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&tm.classList.contains('on'))close()});
+tn.onclick=e=>{const a=e.target.closest('article');if(a)open(+a.dataset.i)};
+tn.onkeydown=e=>{const a=e.target.closest('article');if(a&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+a.dataset.i)}};
+const step=d=>{const c=tn.querySelector('article');tn.scrollBy({left:d*((c?c.offsetWidth:300)+16),behavior:'smooth'})};
+document.getElementById('tnP').onclick=()=>step(-1);document.getElementById('tnN').onclick=()=>step(1);
+const io=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(en.isIntersecting){v.preload='metadata';v.play().catch(()=>{})}else v.pause()}),{threshold:.5});
+fetch('tin.json',{cache:'no-cache'}).then(r=>r.json()).then(a=>{T=a.slice().sort((p,q)=>q.d.localeCompare(p.d));tn.innerHTML=T.map(card).join('');
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)tn.querySelectorAll('video').forEach(v=>io.observe(v));
+ const h=location.hash.slice(1);const k=T.findIndex(x=>x.id===h);if(k>=0)open(k)}).catch(()=>{tn.innerHTML='<p class="note">Chưa tải được tin mới, anh chị vui lòng tải lại trang.</p>'});
+}
+</script>
+<script>
+{
+const tm=document.getElementById('tm'),q=i=>document.getElementById(i);
+const PH={3:[['img/ti15p/03a.jpg','Khu ngồi thư giãn – sân nội khu LALA1/LALA2'],['img/ti15p/03b.jpg','Ghế nghỉ chân – khu tòa LALA3']],5:[['img/ti15p/05.jpg','Khu vui chơi trẻ em – sân nội khu LALA1/LALA2']],6:[['img/ti15p/06.jpg','Màn nước Sắc Màu']],8:[['img/ti15p/08b.jpg','Biểu tượng Miền hoa đỏ & Miền khởi sinh']],9:[['img/ti15p/08b.jpg','Biểu tượng Miền hoa đỏ & Miền khởi sinh']],12:[['img/ti15p/12.jpg','Đường dạo bộ Tiết Tấu']],13:[['img/ti15p/13.jpg','Vườn cảnh quan Phiêu Nhịp']],14:[['img/ti15p/14.jpg','Quảng trường Giao Hưởng']],15:[['img/ti15p/15.jpg','Biển tên dự án LALALAY tại lối vào']],1:[['img/ti15p/01r.jpg','Ảnh minh họa – Thác nước Thư Thái']],2:[['img/ti15p/02r.jpg','Ảnh minh họa – Quảng trường Rong Chơi']],4:[['img/ti15p/04r.jpg','Ảnh minh họa – Đường dạo massage chân']],7:[['img/ti15p/07r.jpg','Ảnh minh họa – Đường dạo bộ Thảnh Thơi']],10:[['img/ti15p/10r.jpg','Ảnh minh họa – Khu gym ngoài trời']],11:[['img/ti15p/11r.jpg','Ảnh minh họa – Khu vui chơi trẻ em']]};
+function show(li){const n=+li.dataset.n,name=li.textContent.replace(/^\s*\d+/,'').trim(),f=String(n).padStart(2,'0'),ph=PH[n],loc=`<img src="img/ti15/${f}.jpg" alt="Vị trí tiện ích số ${n} trên mặt bằng" style="width:100%;border-radius:12px;margin:4px 0 6px">`;
+ q('tmM').innerHTML=ph?`<img src="${ph[0][0]}" alt="${ph[0][1]}">`:loc.replace(/ style="[^"]*"/,'');
+ q('tmD').textContent='Chuỗi 15+ tiện ích ngoài trời · số '+n;q('tmT').textContent=name;
+ const more=ph?ph.slice(1).map(x=>`<img src="${x[0]}" alt="${x[1]}" style="width:100%;border-radius:12px;margin:4px 0 6px"><p class="note" style="margin:0 0 12px">Phối cảnh ${x[1]}</p>`).join(''):'';
+ q('tmB').innerHTML=(ph?`<p class="note" style="margin:0 0 10px">${/^Ảnh (tham khảo )?minh họa/.test(ph[0][1])?'':'Phối cảnh '}${ph[0][1]}${/^Ảnh (tham khảo )?minh họa/.test(ph[0][1])?' (không phải phối cảnh chính thức của dự án)':''}</p>`+more+'<p><b>Vị trí trên mặt bằng tổng thể</b></p>'+loc:'<p>Vị trí được khoanh tròn trên mặt bằng tổng thể dự án Lalalay Residences.</p><p class="note" style="margin:0 0 10px">Ảnh phối cảnh riêng của tiện ích này sẽ được cập nhật khi Chủ đầu tư công bố.</p>')+(n===3?'<p>Khu nghỉ chân bố trí tại nhiều điểm trong sân nội khu giữa tòa LALA1 và LALA2.</p>':'')+'<p class="note" style="margin:0">Hình ảnh minh họa theo tài liệu của Chủ đầu tư.</p>';
+ q('tmG').style.display='none';
+ tm.classList.add('on');q('tmX').focus()}
+document.querySelectorAll('.l15 li').forEach(li=>{li.onclick=()=>show(li);li.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(li)}}});
+}
+</script>
+<script>
+{
+const tm=document.getElementById('tm'),q=i=>document.getElementById(i);
+const CAP={'metro-map':'Vị trí dự án giữa tuyến Metro số 5 và số 7 (dự kiến)','metro-57':'Tuyến Metro 5 & 7 theo quy hoạch'};
+function show(li){const ks=li.dataset.k.split(','),name=li.textContent.trim(),t=li.closest('div').querySelector('b').textContent;
+ const im=k=>`<img src="img/kn/${k}.jpg" alt="${CAP[k]||name}" style="width:100%;border-radius:12px;margin:4px 0 6px">`;
+ q('tmM').innerHTML=`<img src="img/kn/${ks[0]}.jpg" alt="${CAP[ks[0]]||name}">`;
+ q('tmD').textContent='Kết nối '+t+' di chuyển từ Lalalay';q('tmT').textContent=name;
+ q('tmB').innerHTML=(CAP[ks[0]]?`<p class="note" style="margin:0 0 10px">${CAP[ks[0]]}</p>`:'')+ks.slice(1).map(k=>im(k)+(CAP[k]?`<p class="note" style="margin:0 0 10px">${CAP[k]}</p>`:'')).join('')+'<p class="note" style="margin:6px 0 0">Thời gian di chuyển ước tính, tham khảo. Hình ảnh từ video giới thiệu vị trí dự án.</p>';
+ q('tmG').style.display='none';tm.classList.add('on');q('tmX').focus()}
+document.querySelectorAll('li.kn').forEach(li=>{li.onclick=()=>show(li);li.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(li)}}});
+}
+</script>
+<script>
+{
+const tm=document.getElementById('tm'),q=i=>document.getElementById(i);
+document.querySelectorAll('.std>div').forEach(d=>{const im=d.querySelector('img');im.onclick=null;d.tabIndex=0;d.setAttribute('role','button');
+ const open=()=>{q('tmM').innerHTML=`<img src="${im.getAttribute('src')}" alt="">`;q('tmD').textContent='Tiêu chuẩn bàn giao dự kiến · '+d.querySelector('span').textContent;q('tmT').textContent=d.querySelector('b').textContent;q('tmB').innerHTML='';const p=document.createElement('p');p.textContent=d.querySelector('p').textContent.replace(/\//g,' / ');q('tmB').append(p);const n=document.createElement('p');n.className='note';n.style.margin='0';n.textContent='Tiêu chuẩn bàn giao dự kiến, theo hợp đồng chính thức. Hình ảnh mang tính minh họa.';q('tmB').append(n);q('tmG').style.display='none';tm.classList.add('on');q('tmX').focus()};
+ d.onclick=open;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}}});
+}
+</script>
+<script>
+{
+const CAP={'nt-can-1pn':'Căn hộ mẫu 1 phòng ngủ','nt-can-2pn':'Căn hộ mẫu 2 phòng ngủ','nt-can-3pn':'Căn hộ mẫu 3 phòng ngủ','pc-anh-phoi-canh':'Phối cảnh Lalalay Residences','ti-quang-truong-giao-huong':'Quảng trường Giao Hưởng','ti-sanh-cu-dan-lala1':'Sảnh cư dân tòa Lala1','ti-vuon-noi-khu':'Vườn cảnh quan nội khu','ti-kid-zone':'Lala Kids – khu vui chơi trẻ em'};
+['g1','g2','g3'].forEach(id=>{const g=document.getElementById(id);if(!g)return;const imgs=[...g.querySelectorAll('img')];
+ g.className='car';g.tabIndex=0;g.setAttribute('aria-roledescription','carousel');
+ const tr=document.createElement('div');tr.className='tr';
+ imgs.forEach((im,i)=>{im.className='';const f=document.createElement('figure'),n=im.getAttribute('src').split('/').pop().replace('.jpg',''),k=Object.keys(CAP).find(x=>n.startsWith(x));const c=document.createElement('figcaption');c.textContent=CAP[k]||'';if(i>0)im.loading='lazy';f.append(im,c);tr.append(f)});
+ g.innerHTML='';g.append(tr);
+ const ct=document.createElement('span');ct.className='ct';g.append(ct);
+ const mk=(cl,t,d,l)=>{const b=document.createElement('button');b.type='button';b.className='nv '+cl;b.textContent=t;b.setAttribute('aria-label',l);b.onclick=e=>{e.stopPropagation();go(cur()+d)};g.append(b)};
+ const dots=document.createElement('div');dots.className='dots';imgs.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ảnh '+(i+1));b.onclick=()=>go(i);dots.append(b)});
+ mk('pv','‹',-1,'Ảnh trước');mk('nx','›',1,'Ảnh sau');g.after(dots);
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth),N=imgs.length;
+ function go(i){i=(i+N)%N;tr.scrollTo({left:i*tr.clientWidth})}
+ function upd(){const i=cur();ct.textContent=(i+1)+' / '+N;[...dots.children].forEach((d,j)=>d.classList.toggle('on',j===i))}
+ tr.addEventListener('scroll',()=>requestAnimationFrame(upd));upd();
+ g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+});
+}
+</script>
+<script>
+{
+const tm=document.getElementById('tm'),q=i=>document.getElementById(i);
+const show=(kick,title,html)=>{q('tmM').innerHTML='';q('tmD').textContent=kick;q('tmT').textContent=title;q('tmB').innerHTML=html;q('tmG').style.display='none';tm.classList.add('on');q('tmX').focus()};
+const bind=(el,fn)=>{el.tabIndex=0;el.setAttribute('role','button');el.onclick=fn;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}};const m=document.createElement('div');m.className='more';m.textContent='Xem chi tiết ›';el.append(m)};
+const K='Góc tư vấn',NOTE='<p class="note" style="margin:8px 0 0">Thông tin tư vấn mang tính tham khảo; giá, chính sách và tiện ích theo công bố chính thức của Chủ đầu tư.</p>';
+document.querySelectorAll('.ld .usp>div').forEach(d=>bind(d,()=>show(K+' · Lý do '+d.querySelector('span').textContent,d.querySelector('b').textContent,'<p>'+d.querySelector('p').innerHTML+'</p>'+NOTE)));
+const kh=()=>document.querySelectorAll('.ld .kh>div').forEach(d=>{if(d.dataset.b)return;d.dataset.b=1;bind(d,()=>show(K+' · Căn hộ phù hợp',d.querySelector('h4').textContent,'<p>'+d.querySelector('.who').innerHTML+'</p><p>'+d.querySelector('.sp').innerHTML+'</p><ul>'+d.querySelector('ul').innerHTML+'</ul>'+NOTE))});kh();
+document.querySelectorAll('.ld .tips li').forEach(li=>{const b=li.querySelector('b'),t=b.textContent.replace(/:\s*$/,'');const rest=li.cloneNode(true);rest.querySelector('b').remove();const body=rest.innerHTML.trim();
+ [...li.childNodes].forEach(n=>{if(n!==b)n.remove()});b.textContent=t;const sp=document.createElement('span');sp.className='tx';sp.innerHTML=body;li.append(sp);
+ bind(li,()=>show(K+' · Lời khuyên',t,'<p>'+body+'</p>'+NOTE))});
+q('tmB').addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))tm.classList.remove('on')});
+}
+</script>
+<script>
+{
+const Q=(s,r)=>(r||document).querySelector(s),QA=(s,r)=>[...(r||document).querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,ph=matchMedia('(max-width:760px)');
+const near=e=>{const k=[...e.children],x=e.scrollLeft;if(e.scrollWidth-e.clientWidth-x<3&&x>0)return k.length-1;let b=0,m=1e9;k.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-k[0].offsetLeft-x);if(d<m-1){m=d;b=i}});return b};
+const to=(e,i,q)=>{const k=e.children;if(k[i])e.scrollTo({left:k[i].offsetLeft-k[0].offsetLeft,behavior:q||calm?'auto':'smooth'})};
+// biến một nhóm thẻ/ảnh thành khung xem ngang; mode: 'm' chỉ điện thoại, 'a' mọi màn hình
+function slide(e,mode,cls){if(!e||e.children.length<2||e.dataset.x)return;e.dataset.x=1;
+ const n=document.createElement('div');n.className='xn';n.innerHTML='<button type="button" aria-label="Mục trước">‹</button><span aria-live="off"></span><button type="button" aria-label="Mục sau">›</button>';
+ e.after(n);const [p,s,r]=n.children;let i=0;
+ const up=()=>{i=near(e);const L=e.children.length,end=e.scrollWidth-e.clientWidth-e.scrollLeft<3;s.textContent=(i+1)+' / '+L+' · vuốt ngang';p.disabled=e.scrollLeft<3;r.disabled=end};
+ p.onclick=()=>to(e,Math.max(0,i-1));r.onclick=()=>to(e,Math.min(e.children.length-1,i+1));
+ let t;e.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(up,60)},{passive:true});
+ const set=()=>{const on=mode==='a'||ph.matches;e.classList.toggle('xs',on);(cls||'').split(' ').filter(Boolean).forEach(c=>e.classList.toggle(c,on));n.style.display=on?'':'none';if(on)up()};
+ set();ph.addEventListener('change',set);addEventListener('resize',()=>{if(e.classList.contains('xs'))up()})}
+// thu gọn khối dài trên điện thoại
+function clamp(e,h,name){if(!e)return;const b=document.createElement('button');b.type='button';b.className='xm';let w=e;
+ if(e.tagName==='TABLE'){w=document.createElement('div');e.before(w);w.append(e)}
+ w.after(b);let open=false;const set=()=>{const on=ph.matches&&!open;w.classList.toggle('xc',on);w.style.maxHeight=on?h+'px':(ph.matches?'none':'');b.style.display=ph.matches?'':'none';b.textContent=(open?'Thu gọn ':'Xem đầy đủ ')+name+(open?' ▴':' ▾');b.setAttribute('aria-expanded',open)};
+ b.onclick=()=>{open=!open;const y=b.getBoundingClientRect().top;set();if(!open)scrollBy(0,b.getBoundingClientRect().top-y)};set();ph.addEventListener('change',set)}
+// tiện ích: ảnh chạy ngang + vị trí sáng trên mặt bằng
+function amen(at,maps,items,all){const el=document.createElement('div');el.className='am';let uid='am'+Math.random().toString(36).slice(2,7);
+ el.innerHTML=(maps.length>1?`<div class="amf">${maps.map((m,i)=>`<button type="button" data-m="${i}">${m.t}</button>`).join('')}</div>`:'')+`<div class="amp"><img alt=""><svg aria-hidden="true"></svg></div><div class="amb"><div class="xs xf">${items.map((it,i)=>{const m=maps[it.m],p=it.p[0];const im=it.im?`<img class="im" src="${it.im}" loading="lazy" alt="${it.t}">`:p?`<span class="im" role="img" aria-label="Vị trí ${it.t} trên mặt bằng" style="background:url('${m.src}') ${pos(p[0]/m.w)}% ${pos(p[1]/m.h,m)}%/320% auto no-repeat"></span>`:'';return `<div class="ams"><button type="button" data-i="${i}"><b>${it.t}</b><small>${it.s}</small></button></div>`}).join('')}</div><div class="xn"><button type="button" aria-label="Tiện ích trước">‹</button><span></span><button type="button" aria-label="Tiện ích sau">›</button><button type="button" class="run">▶ Tự chạy</button></div></div>`;
+ function pos(f,m){const z=m?3.2*(m.h/m.w)/(9/16):3.2;return Math.max(0,Math.min(100,(f*z-.5)/(z-1)*100)).toFixed(1)}
+ at.before(el);if(all){const d=document.createElement('details');d.className='aml';d.innerHTML='<summary>'+all[1]+'</summary>';d.append(...all[0]);el.append(d)}
+ const im=Q('.amp img',el),sv=Q('.amp svg',el),sl=Q('.xs',el),[a,sp,b,run]=Q('.xn',el).children,L=items.length;let i=-1,cm=-1,tm=0,want=-1;
+ const mark=j=>{if(j===i)return;i=j;const it=items[j],m=maps[it.m];
+  if(cm!==it.m){cm=it.m;im.src=m.src;im.alt=m.alt;Q('.amp',el).style.cssText=`aspect-ratio:${m.w}/${m.h};width:min(100%,${Math.round((m.max||420)*m.w/m.h)}px)`;QA('.amf button',el).forEach((x,k)=>{x.classList.toggle('on',k===cm);if(k===cm){const f=x.parentNode;f.scrollLeft=x.offsetLeft-f.offsetLeft-f.clientWidth/2+x.offsetWidth/2}})}
+  sv.setAttribute('viewBox',`0 0 ${m.w} ${m.h}`);const r=m.r;
+  sv.innerHTML=it.p.length?`<defs><mask id="${uid}m"><rect width="100%" height="100%" fill="#fff"/>${it.p.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r*3.4}" fill="#000"/>`).join('')}</mask><radialGradient id="${uid}"><stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/><stop offset=".6" stop-color="#ffd84a" stop-opacity=".25"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient></defs><rect width="100%" height="100%" fill="rgba(12,8,4,.52)" mask="url(#${uid}m)"/>${it.p.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r*3.4}" fill="url(#${uid})"/><circle cx="${p[0]}" cy="${p[1]}" r="${r*2.2}" fill="none" stroke="#fff" stroke-width="${r*.6}"/><circle class="pu" cx="${p[0]}" cy="${p[1]}" r="${r*2.2}" stroke-width="${r*.4}"/>`).join('')}`:'';
+  sp.textContent=(j+1)+' / '+L;a.disabled=j===0;b.disabled=j===L-1;pop(it,m)}
+ const ampEl=Q('.amp',el),pv=document.createElement('div');pv.className='apop';ampEl.append(pv);
+ function pop(it,m){pv.classList.remove('on');clearTimeout(pop.t);pop.t=setTimeout(()=>{if(!it.p.length){pv.innerHTML='';return}
+  const ph=it.im&&/ti15p\//.test(it.im),p=it.p.reduce((a,c)=>c[1]<a[1]?c:a),x=p[0]/m.w*100,y=p[1]/m.h*100,gap=(m.r*2.6)/m.h*100;
+  pv.className='apop'+(ph?' ph':'');pv.innerHTML=(ph?`<img src="${it.im}" alt="${it.t}">`:'')+`<b>${it.t}</b>`;
+  const W=ampEl.clientWidth,pw=pv.offsetWidth,ph2=pv.offsetHeight,H=ampEl.clientHeight;let lx=Math.max(4,Math.min(W-pw-4,x/100*W-pw/2));
+  const px=x/100*W,py=y/100*H,g=gap/100*H;let ty=py-g-ph2-6,below=false;
+  if(ty<4){const lft=px-g-8-pw,rgt=px+g+8;if(lft>=4)lx=lft;else if(rgt+pw<=W-4)lx=rgt;else{below=true}ty=below?py+g+6:py-ph2/2}
+  pv.style.left=lx+'px';pv.style.top=Math.max(4,Math.min(H-ph2-4,ty))+'px';pv.classList.toggle('bl',below);requestAnimationFrame(()=>pv.classList.add('on'))},180)};
+ const go=(j,q)=>{want=j;mark(j);to(sl,j,q);clearTimeout(go.t);go.t=setTimeout(()=>want=-1,700)};
+ const stop=()=>{clearInterval(tm);tm=0;run.textContent='▶ Tự chạy'};
+ let st;sl.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{if(want<0)mark(near(sl))},70)},{passive:true});
+ a.onclick=()=>{stop();go(Math.max(0,i-1))};b.onclick=()=>{stop();go(Math.min(L-1,i+1))};
+ run.onclick=()=>{if(tm)return stop();run.textContent='❚❚ Dừng';tm=setInterval(()=>go((i+1)%L),2600)};
+ sl.addEventListener('pointerdown',stop);
+ new IntersectionObserver(e=>{if(!e[0].isIntersecting&&tm)stop()}).observe(el);
+ if(maps.length>1)Q('.amf',el).onclick=e=>{const x=e.target.closest('button');if(x){stop();go(items.findIndex(t=>t.m==x.dataset.m),1)}};
+ Q('.amp',el).onclick=e=>{const m=maps[cm],r=im.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*m.w,y=(e.clientY-r.top)/r.height*m.h;let k=-1,d=m.r*3;items.forEach((t,j)=>t.m===cm&&t.p.forEach(p=>{const q=Math.hypot(p[0]-x,p[1]-y);if(q<d){d=q;k=j}}));stop();k<0?m.open():go(k,1)};
+ sl.onclick=e=>{const x=e.target.closest('[data-i]');if(x){stop();const it=items[x.dataset.i];it.open?it.open():maps[it.m].open()}};
+ addEventListener('resize',()=>to(sl,i,1));mark(0)}
+
+const P15={"1":[[1337,256]],"2":[[1355,300]],"3":[[1501,481],[1460,505],[1417,542],[1444,602],[1494,672]],"4":[[1589,443]],"5":[[1550,504]],"6":[[1485,559]],"7":[[1615,678]],"8":[[1559,678]],"9":[[1609,787]],"10":[[622,600]],"11":[[797,506]],"12":[[776,599]],"13":[[862,576]],"14":[[1144,761]],"15":[[1196,801]]},F={1:'01r',2:'02r',3:'03a',4:'04r',5:'05',6:'06',7:'07r',8:'08b',9:'08b',10:'10r',11:'11r',12:'12',13:'13',14:'14',15:'15'},fig=Q('.c15'),ol=Q('.l15'),lis=QA('li',ol);
+const M15={t:'',src:'img/chuoi-15-tien-ich-goc.jpg',alt:'Mặt bằng chuỗi 15+ tiện ích ngoài trời Lalalay',w:2000,h:1414,r:22,max:560,open:()=>Q('img',fig).click()};
+amen(fig,[M15],lis.map(li=>{const n=+li.dataset.n;return {t:n+'. '+li.textContent.replace(/^\s*\d+/,'').trim(),s:[1,2,4,7,10,11].includes(n)?'Ảnh minh họa · bấm để xem chi tiết':/r$/.test(F[n])?'Ảnh tham khảo minh họa · bấm để xem chi tiết':'Ảnh phối cảnh · bấm để xem chi tiết',m:0,p:P15[n],im:F[n]?`img/ti15p/${F[n]}.jpg`:n===11?'img/ti15/11.jpg':'',open:()=>li.click()}}),[[ol],'Danh sách đầy đủ 15 tiện ích']);fig.style.display='none';
+slide(Q('.conn'),'m');slide(Q('.t4'),'m');slide(Q('.pol'),'m');
+{const p=Q('#pas>.note');if(p)Q('#pas').after(p)}slide(Q('#pas'),'m');slide(Q('.plg'),'m');slide(Q('#prices'),'m');slide(Q('#kh'),'m');
+
+
+}
+</script>
+<script>
+{
+const KM={"w":1258,"h":1024,"p":[368,559],"r":{"metro":{"n":"Ga Metro số 5 An Khánh 1 (dự kiến)","km":2.0,"d":"M368,561 L346,560 L338,565 L337,584 L376,586 L378,562 L410,564 L425,610 L424,617 L434,642","e":[437,644]},"st-paul":{"n":"Trường QT St. Paul","km":0.9,"d":"M368,561 L346,560 L338,565 L337,584 L376,586 L377,574","e":[379,574]},"vinschool":{"n":"Trường Vinschool Thăng Long","km":3.0,"d":"M368,561 L346,560 L338,565 L335,615 L333,622 L334,624 L330,695 L327,699 L329,701 L327,730 L323,749 L318,748 L315,762 L319,777 L294,782 L270,782 L271,778 L285,778 L285,769","e":[291,769]},"edison":{"n":"Edison School An Khánh","km":3.2,"d":"M368,561 L346,560 L338,565 L336,604 L295,601 L298,554 L230,551 L224,553 L172,587 L173,588 L224,556","e":[227,562]},"bv-hoai-duc":{"n":"BVĐK Hoài Đức","km":6.9,"d":"M368,561 L346,560 L338,565 L339,560 L336,555 L304,506 L289,478 L284,472 L281,458 L302,401 L314,393 L341,381 L352,380 L375,384 L377,362 L386,317 L388,298 L385,296 L383,299 L371,301 L364,300 L356,295 L343,281 L327,269 L281,247 L200,225 L140,210 L141,166 L150,131 L122,102","e":[119,97]},"bt-quan-su":{"n":"Bảo tàng Lịch sử Quân sự Việt Nam","km":7.5,"d":"M368,561 L346,560 L338,565 L336,604 L255,599 L244,602 L213,622 L219,634 L232,678 L248,672 L279,666 L341,663 L614,681 L712,701 L714,689 L693,685 L694,682 L701,683 L704,668 L714,655 L722,651 L732,652","e":[731,655]},"svd-my-dinh":{"n":"SVĐ Quốc gia Mỹ Đình","km":9.2,"d":"M368,561 L346,560 L338,565 L339,560 L336,555 L304,506 L289,478 L284,472 L282,457 L302,401 L314,393 L341,381 L352,380 L375,384 L377,362 L386,317 L388,294 L437,266 L446,264 L483,264 L492,266 L532,287 L669,344 L737,399 L748,404 L834,435 L837,440 L823,483 L817,511 L816,555 L824,553 L830,560 L842,562","e":[838,544]},"vincom-mega-mall":{"n":"Vincom Mega Mall Smart City","km":7.2,"d":"M368,561 L346,560 L338,565 L336,604 L255,599 L244,602 L213,622 L219,634 L232,678 L243,673 L261,669 L317,663 L341,663 L614,681 L674,692 L744,708 L748,714 L747,724 L730,720","e":[728,726]},"phenikaa":{"n":"BV Đại học Phenikaa","km":6.1,"d":"M368,561 L346,560 L338,565 L337,584 L376,586 L378,562 L417,563 L438,525 L448,527 L465,520 L477,499 L492,492 L498,487 L502,471 L567,445 L565,439 L558,431 L557,420 L550,405 L541,364 L551,363 L599,373 L647,365 L690,362 L692,364 L695,361 L670,342 L682,311 L684,312 L686,306 L691,307","e":[690,309]},"cv-cau-giay":{"n":"Công viên Cầu Giấy","km":11.4,"d":"M368,561 L346,560 L338,565 L339,560 L336,555 L304,506 L289,478 L284,472 L282,457 L302,401 L314,393 L341,381 L352,380 L375,384 L377,362 L386,317 L388,294 L437,266 L446,264 L483,264 L492,266 L532,287 L669,344 L737,399 L748,404 L841,437 L861,373 L865,371 L896,381 L944,393 L952,400 L970,428 L982,436 L1104,455 L1113,461 L1121,473 L1143,460","e":[1152,449]},"aeon-ha-dong":{"n":"AEON Mall Hà Đông","km":7.2,"d":"M368,561 L346,560 L338,565 L326,736 L354,754 L361,762 L466,731 L518,916 L545,966 L599,946 L608,941 L638,929 L695,909 L698,916 L689,919 L685,918 L679,923 L676,928","e":[683,931]},"the-garden":{"n":"TTTM The Garden","km":10.4,"d":"M368,561 L346,560 L338,565 L336,604 L255,599 L244,602 L213,622 L219,634 L232,678 L248,672 L279,666 L341,663 L636,683 L677,689 L756,707 L813,722 L838,734 L847,736 L853,736 L861,732 L877,714 L930,673 L936,672 L948,693 L955,690 L943,671 L943,664 L973,641 L956,619 L966,612 L973,617 L982,617 L996,607","e":[999,610]},"jw-marriott":{"n":"JW Marriott Hanoi","km":11.5,"d":"M368,561 L346,560 L338,565 L336,604 L255,599 L244,602 L213,622 L219,634 L232,678 L248,672 L279,666 L341,663 L625,682 L666,687 L1017,766 L1044,775 L1047,780 L1046,788 L1027,823 L1028,825 L1047,789 L1059,739 L1055,724 L1040,704 L1046,699 L1053,702","e":[1054,705]},"vinmec":{"n":"BVĐK Quốc tế Vinmec Smart City","km":6.2,"d":"M368,561 L346,560 L338,565 L336,604 L255,599 L244,602 L213,622 L219,634 L232,678 L248,672 L279,666 L341,663 L614,681 L644,688 L651,696 L643,697","e":[643,701]},"hong-ngoc":{"n":"BVĐK Hồng Ngọc Phúc Trường Minh","km":8.9,"d":"M368,561 L346,560 L338,565 L336,604 L255,599 L244,602 L213,622 L219,634 L232,678 L248,672 L279,666 L341,663 L636,683 L677,689 L756,707 L813,722 L838,734 L847,736 L853,736 L861,732 L877,714 L911,689 L909,687 L900,694 L894,686 L895,682 L900,679","e":[901,680]}},"inf":{"tl":"M0,725 L100,702 L180,682 L300,666 L450,668 L560,675 L650,690 L760,712 L850,727 L950,752 L1030,768 L1120,770 L1200,768","vd":"M372,40 L377,150 L381,300 L384,450 L392,555 L420,620 L450,668 L468,730 L483,800 L494,880","m7":"M372,40 L377,150 L381,300 L384,450 L392,555 L420,620 L450,668","ga":[437,644]}};
+const conn=document.querySelector('.conn');if(conn){
+const fmt=v=>v.toLocaleString('vi-VN',{minimumFractionDigits:1,maximumFractionDigits:1});
+const NS='http://www.w3.org/2000/svg',W=KM.w,H=KM.h,P=KM.p;
+const w=document.createElement('div');w.className='kmw';
+w.innerHTML=`<div class="kmh"><b>Bản đồ kết nối từ Lalalay</b><small>Chạm vào địa danh để xem đường đi</small></div><svg class="kms" viewBox="0 0 ${W} ${H}" role="img" aria-label="Bản đồ đường đi từ dự án Lalalay đến các địa danh"><image href="img/ban-do-ket-noi.jpg" width="${W}" height="${H}"/><g class="dl"></g><path class="rtb"/><path class="rt"/><g class="mk"></g></svg><div class="kmi" aria-live="polite"><div class="t">Lalalay Residences<span>Bắc An Khánh · chọn một địa danh</span></div></div><p class="kmn">Khoảng cách tính theo đường ô tô ngắn nhất trên bản đồ số (dữ liệu © OpenStreetMap), có thể chênh lệch nhỏ so với Google Maps tùy tuyến đường chọn. Vị trí ga Metro theo quy hoạch dự kiến.</p>`;
+let anchor=conn.nextElementSibling&&conn.nextElementSibling.classList.contains('xn')?conn.nextElementSibling:conn;anchor.after(w);
+const sv=w.querySelector('svg'),rt=w.querySelector('.rt'),rtb=w.querySelector('.rtb'),mk=w.querySelector('.mk'),dl=w.querySelector('.dl'),info=w.querySelector('.kmi');
+let vb=[0,0,W,H],raf=0;
+const sc=()=>vb[2]/sv.getBoundingClientRect().width||1;
+function marks(keys){const s=sc();let h=`<circle cx="${P[0]}" cy="${P[1]}" r="${16*s}" fill="rgba(194,69,45,.25)"/><circle cx="${P[0]}" cy="${P[1]}" r="${8*s}" fill="#c2452d" stroke="#fff" stroke-width="${2.5*s}"/><g font-family="Be Vietnam Pro,sans-serif" font-weight="700" font-size="${12*s}"><rect x="${P[0]+12*s}" y="${P[1]-11*s}" width="${74*s}" height="${22*s}" rx="${11*s}" fill="#c2452d"/><text x="${P[0]+49*s}" y="${P[1]+4.3*s}" fill="#fff" text-anchor="middle">LALALAY</text></g>`;
+ keys.forEach(k=>{const r=KM.r[k],[x,y]=r.e,lab=fmt(r.km)+' km',tw=(lab.length*7.2+16)*s;h+=`<circle cx="${x}" cy="${y}" r="${8*s}" fill="#fff" stroke="#c2452d" stroke-width="${3.5*s}"/><g font-family="Be Vietnam Pro,sans-serif" font-weight="700" font-size="${12.5*s}"><rect x="${x-tw/2}" y="${y-36*s}" width="${tw}" height="${22*s}" rx="${11*s}" fill="#2b1a12"/><text x="${x}" y="${y-20.5*s}" fill="#fff" text-anchor="middle">${lab}</text></g>`});
+ mk.innerHTML=h;
+ dl.innerHTML=Object.entries(KM.r).map(([k,r])=>`<circle class="ds${keys.includes(k)?' on':''}" data-k="${k}" cx="${r.e[0]}" cy="${r.e[1]}" r="${5*s}" stroke-width="${1.6*s}"/>`).join('');
+ [rt,rtb].forEach((e,i)=>e.style.strokeWidth=(i?9:5)*s)}
+function zoom(to,done){cancelAnimationFrame(raf);const fr=vb.slice(),t0=performance.now(),D=matchMedia('(prefers-reduced-motion: reduce)').matches?0:700;
+ const st=t=>{const k=D?Math.min(1,(t-t0)/D):1,e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;vb=fr.map((v,i)=>v+(to[i]-v)*e);sv.setAttribute('viewBox',vb.join(' '));if(k<1)raf=requestAnimationFrame(st);else done&&done()};raf=requestAnimationFrame(st)}
+function box(keys){let x0=P[0],x1=P[0],y0=P[1],y1=P[1];keys.forEach(k=>{KM.r[k].d.slice(1).split(' L').forEach(q=>{const[x,y]=q.split(',').map(Number);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)})});
+ const ar=sv.getBoundingClientRect(),R=ar.width/ar.height||4/3;let bw=Math.max(x1-x0,200)*1.3,bh=Math.max(y1-y0,150)*1.3+60;if(bw/bh>R)bh=bw/R;else bw=bh*R;bw=Math.min(bw,W);bh=Math.min(bh,H);
+ let cx=(x0+x1)/2-bw/2,cy=(y0+y1)/2-bh/2-20;cx=Math.max(0,Math.min(W-bw,cx));cy=Math.max(0,Math.min(H-bh,cy));return[cx,cy,bw,bh]}
+function draw(keys){const d=keys.map(k=>KM.r[k].d).join(' ');[rt,rtb].forEach(e=>{e.setAttribute('d',d)});const L=keys.reduce((a,k)=>a+0,0);
+ rt.style.transition=rtb.style.transition='none';const len=rt.getTotalLength();[rt,rtb].forEach(e=>{e.style.strokeDasharray=len;e.style.strokeDashoffset=len});
+ rt.getBoundingClientRect();const T=matchMedia('(prefers-reduced-motion: reduce)').matches?'none':'stroke-dashoffset 1.4s ease-in-out';[rt,rtb].forEach(e=>{e.style.transition=T;e.style.strokeDashoffset=0})}
+let cur=null;
+const SN={'metro':'Ga Metro số 5 An Khánh 1 (dự kiến)','st-paul':'Trường QT St. Paul','vinschool':'Vinschool Thăng Long','edison':'Edison School','bv-hoai-duc':'BVĐK Hoài Đức','bt-quan-su':'Bảo tàng Lịch sử Quân sự','svd-my-dinh':'SVĐ Quốc gia Mỹ Đình','vincom-mega-mall':'Vincom Mega Mall Smart City','phenikaa':'BV Đại học Phenikaa','cv-cau-giay':'Công viên Cầu Giấy','aeon-ha-dong':'AEON Mall Hà Đông','the-garden':'TTTM The Garden','jw-marriott':'JW Marriott Hanoi','vinmec':'BV Quốc tế Vinmec','hong-ngoc':'BV Hồng Ngọc'};
+const IMG={};document.querySelectorAll('li.kn').forEach(li=>{const f=li.onclick;(li.dataset.k||'').split(',').forEach(k=>{IMG[k==='metro-map'||k==='metro-57'?'metro':k]=f})});
+const items=Object.keys(KM.r).map(k=>({k,n:SN[k]||KM.r[k].n,km:KM.r[k].km,img:IMG[k]})).sort((x,y)=>x.km-y.km);
+const strip=document.createElement('div');strip.className='kmc';strip.setAttribute('role','list');
+strip.innerHTML=items.map((it,i)=>`<button type="button" role="listitem" data-i="${i}"><b>${fmt(it.km)} km</b><span>${it.n}</span></button>`).join('');
+w.querySelector('.kmh').after(strip);
+const kmPick=function(i,scroll){const it=items[i];cur=it;[...strip.children].forEach((x,j)=>{x.classList.toggle('on',j===i);x.setAttribute('aria-pressed',j===i)});
+ const c=strip.children[i];strip.scrollTo({left:c.offsetLeft-strip.offsetLeft-(strip.clientWidth-c.offsetWidth)/2,behavior:'smooth'});
+ info.innerHTML=`<div class="t">Lalalay → ${it.n}<span>${KM.r[it.k].n} · đường ô tô</span></div><div class="v">${fmt(it.km)} km</div>`+(it.img?'<button type="button">Xem hình ảnh ›</button>':'');
+ const bt=info.querySelector('button');if(bt)bt.onclick=()=>it.img();
+ rt.setAttribute('d','');rtb.setAttribute('d','');marks([it.k]);
+ if(scroll){const r=sv.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight)sv.scrollIntoView({behavior:'smooth',block:'center'})}
+ zoom(box([it.k]),()=>{marks([it.k]);draw([it.k])})}
+{const nv=document.createElement('div');nv.className='kmv2';nv.innerHTML='<button type="button" aria-label="Địa danh gần hơn">‹</button><button type="button" aria-label="Địa danh xa hơn">›</button>';w.querySelector('.kmh').append(nv);const[a,b]=nv.children;a.onclick=()=>kmPick(Math.max(0,items.indexOf(cur)-1),false);b.onclick=()=>kmPick(Math.min(items.length-1,items.indexOf(cur)+1),false)}
+strip.addEventListener('click',e=>{const t=e.target.closest('button');if(t)kmPick(+t.dataset.i,false)});
+dl.addEventListener('click',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;const i=items.findIndex(x=>x.k===k);if(i>=0)kmPick(i,false)});
+// ẩn 3 ô 5-10-15 phút cũ
+conn.hidden=true;conn.style.setProperty('display','none','important');if(anchor!==conn)anchor.remove();{const n=conn.previousElementSibling;if(n&&n.classList.contains('note'))n.style.display='none'}
+w.querySelector('.kmh small').textContent='Xếp từ gần đến xa · vuốt ngang để xem thêm';
+
+// ===== Quy hoạch hạ tầng =====
+const INF=[
+ {k:'m5',bx:[200,520,800,720],t:'Metro số 5',s:'Văn Cao – Hòa Lạc · 39,58 km',d:'20 ga, trong đó 8 ga trung chuyển · tổng vốn khoảng 72.300 tỷ đồng · khởi công 19/12/2025 · mục tiêu hoàn thành 2030. Ga An Khánh 1 (S10) dự kiến tại nút giao Vành đai 3.5 – Đại lộ Thăng Long, cách dự án khoảng 2 km.',v:'2030',p:['tl'],c:'#6b3fa0',ga:1},
+ {k:'m7',bx:[300,20,520,700],t:'Metro số 7 (dự kiến)',s:'Mê Linh – Vành đai 3.5 – SVĐ Hùng Vương',d:'Tuyến định hướng mới dài khoảng 62 km theo trục Bắc – Nam, đi dọc Vành đai 3.5 ngay cạnh dự án. Giai đoạn triển khai dự kiến 2036 – 2045.',v:'62 km',p:['m7'],c:'#1f7a6d',dash:1},
+ {k:'vd',bx:[300,20,560,900],t:'Vành đai 3.5',s:'Trục Bắc – Nam phía Tây',d:'Tuyến vành đai chạy sát dự án, nối Quốc lộ 32 ở phía Bắc với Đại lộ Thăng Long và các khu đô thị phía Nam (Lê Trọng Tấn – Geleximco). Nút giao Vành đai 3.5 – Đại lộ Thăng Long là điểm kết nối hạ tầng trọng điểm của khu vực.',v:'Sát dự án',p:['vd'],c:'#d9802a'},
+ {k:'tl',bx:[0,560,1258,800],t:'Đại lộ Thăng Long',s:'Trục Đông – Tây cửa ngõ Thủ đô',d:'Trục huyết mạch nối khu trung tâm (Trung Hòa – Phạm Hùng) với Hòa Lạc. Từ dự án ra Đại lộ Thăng Long khoảng 2 km, về Mỹ Đình – Cầu Giấy khoảng 15 phút di chuyển.',v:'~2 km',p:['tl'],c:'#c2452d'},
+ {k:'hl',bx:[0,560,700,780],t:'Hòa Lạc – cực tăng trưởng phía Tây',s:'Khu CNC 1.586 ha · 21 trường đại học',d:'Khu Công nghệ cao Hòa Lạc 1.586 ha và Làng đại học Hòa Lạc với 21 trường đại học tạo động lực việc làm, nghiên cứu và cộng đồng cư dân trẻ tri thức dọc trục Đại lộ Thăng Long – Metro số 5.',v:'1.586 ha',p:['tl'],c:'#c2452d',w:1},
+ {k:'qh',bx:[0,0,1258,1024],t:'Quy hoạch Thủ đô: 9 cực tăng trưởng',s:'Phía Tây hội tụ 4/9 cực',d:'Hành lang phía Tây (Tây Bắc – Tây Hòa Lạc – Tây Nam – Nam/Tây Nam mở rộng) hội tụ 4 trong 9 cực tăng trưởng của Thủ đô. Phía Tây dự kiến có khoảng 340.000 m² văn phòng mới từ cuối 2026 đến 2028, chiếm tới 73% nguồn cung văn phòng toàn Hà Nội (Cushman & Wakefield Q3/2026).',v:'4/9 cực',p:['tl','vd'],c:'#c2452d'}];
+const ig=document.createElementNS(NS,'g');ig.setAttribute('class','inf');sv.insertBefore(ig,dl);
+const iw=document.createElement('div');iw.className='kmq';iw.innerHTML='<div class="kmqh"><b>Quy hoạch hạ tầng kết nối</b><small>Chạm để xem trên bản đồ</small></div><div class="kmc kmc2">'+INF.map((x,i)=>`<button type="button" data-j="${i}"><b>${x.v}</b><span>${x.t}</span></button>`).join('')+'</div>';
+w.querySelector('.kmn').before(iw);
+const strip2=iw.querySelector('.kmc2');
+function inf(j){const x=INF[j];cur=null;[...strip.children].forEach(c=>c.classList.remove('on'));[...strip2.children].forEach((c,i)=>c.classList.toggle('on',i===j));
+ rt.setAttribute('d','');rtb.setAttribute('d','');marks([]);
+ const ar=sv.getBoundingClientRect(),R=ar.width/ar.height||4/3;let[x0,y0,x1,y1]=x.bx,bw=x1-x0,bh=y1-y0;if(bw/bh>R)bh=bw/R;else bw=bh*R;bw=Math.min(bw,W);bh=Math.min(bh,H);let cx=Math.max(0,Math.min(W-bw,(x0+x1)/2-bw/2)),cy=Math.max(0,Math.min(H-bh,(y0+y1)/2-bh/2));const tb=[cx,cy,bw,bh],k=bw/ar.width;
+ ig.innerHTML=x.p.map(q=>`<path d="${KM.inf[q]}" fill="none" stroke="#fff" stroke-width="${10*k}" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/><path class="ip" d="${KM.inf[q]}" fill="none" stroke="${x.c}" stroke-width="${6*k}" stroke-linecap="round" stroke-linejoin="round" ${x.dash?`stroke-dasharray="${14*k} ${9*k}"`:''}/>`).join('')+(x.ga?`<circle cx="${KM.inf.ga[0]}" cy="${KM.inf.ga[1]}" r="${8*k}" fill="#fff" stroke="${x.c}" stroke-width="${4*k}"/><rect x="${KM.inf.ga[0]-60*k}" y="${KM.inf.ga[1]+12*k}" width="${120*k}" height="${24*k}" rx="${12*k}" fill="${x.c}"/><text x="${KM.inf.ga[0]}" y="${KM.inf.ga[1]+28.5*k}" fill="#fff" font-family="Be Vietnam Pro,sans-serif" font-weight="700" font-size="${13*k}" text-anchor="middle">Ga An Khánh 1</text>`:'');
+ ig.querySelectorAll('.ip').forEach(e=>{if(x.dash)return;const L=e.getTotalLength();e.style.strokeDasharray=L;e.style.strokeDashoffset=L;e.getBoundingClientRect();e.style.transition=matchMedia('(prefers-reduced-motion: reduce)').matches?'none':'stroke-dashoffset 1.6s ease-in-out';e.style.strokeDashoffset=0});
+ info.innerHTML=`<div class="t">${x.t}<span>${x.s}</span></div><div class="v">${x.v}</div><p class="kmd">${x.d}</p>`;
+ zoom(tb,()=>marks([]));
+ const r=sv.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight)sv.scrollIntoView({behavior:'smooth',block:'center'})}
+strip2.addEventListener('click',e=>{const t=e.target.closest('button');if(t)inf(+t.dataset.j)});
+{const _p=pick;pick=function(i,sc){ig.innerHTML='';[...strip2.children].forEach(c=>c.classList.remove('on'));_p(i,sc)}}
+addEventListener('resize',()=>{if(cur)marks([cur.k]);else marks([])});setTimeout(()=>kmPick(0,false),300);
+}
+}
+</script>
+</body>
+</html>
