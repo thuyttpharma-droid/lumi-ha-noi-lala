@@ -202,6 +202,9 @@ li.kn.on{background:#f3dccd}
 .ss details{margin-top:8px}.ss summary{cursor:pointer;color:var(--brand);font-weight:600}
 .ss .note{font-size:12.5px;color:var(--mute);margin-top:8px}
 @media(max-width:600px){.ss .sm{display:block}.ss .rt{grid-template-columns:repeat(4,minmax(0,1fr))}.ss .hm{display:none}}
+#ssOv{position:fixed;inset:0;z-index:200;background:#1c120cdd;display:grid;place-items:center;padding:14px;overflow:auto}#ssOv[hidden]{display:none}
+.sso{max-width:520px;width:100%;text-align:center}.sso img{width:100%;border-radius:12px;box-shadow:0 10px 30px #0006;display:block}.sso p{color:#f3d9c9;font-size:14px;margin:10px 0}.sso div{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.sso .ghost{background:#fff}
+.ssb{display:flex;gap:8px;flex-wrap:wrap}
 </style>
 <style id="phcss"></style>
 <style>:root{--ac:var(--brand)}
@@ -517,13 +520,13 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
  const lbl={rut:'Rút ra đóng đợt',con:'Còn lại, gửi tiếp',them:'Đóng thêm so với '+bn+' (mất lãi gửi)'};
  const rows=r.rows.map(x=>`<tr class="${x.k==='them'?'neg':x.k==='con'?'end':''}"><td>${lbl[x.k]}<br><small>${MS(x.m0)} → ${MS(x.m1)} · gốc ${trd(x.p)}</small><small class="sm">Gửi: ${plan(x.q)}</small></td><td>${x.h}</td><td class="hm" style="text-align:left">${plan(x.q)}</td><td>${x.k==='them'&&x.v-x.p>=5e5?'−':''}${trd(x.v-x.p)}</td><td class="hm">${x.k==='them'?'−':''}${trd(x.v)}</td></tr>`).join('');
  const end=r.H===H0?'khi nhận nhà ('+MS(H0)+')':'khi đóng hết ('+MS(r.H)+')';
- const kq=`Nếu có sẵn tiền theo <b>${bn}</b> mà chọn <b>${L.PA[sel].ten}</b>: giá cao hơn <b>${trd(r.t.gia-A.t.gia)}</b>, phần đóng chậm đem gửi ngân hàng được <b>${trd(r.gain)}</b> tiền lãi. ${r.owe>1?`Đến ${MS(H0)} còn phải đóng thêm sau nhận nhà <b>${trd(r.owe)}</b> nhiều hơn ${bn}. `:''}Tính đến ${end}, khách <b class="${r.net>=0?'g':'x'}">${r.net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(r.net))}</b>.`;
+ LAST={f,c,q,base,order,res,top,end};const kq=`Nếu có sẵn tiền theo <b>${bn}</b> mà chọn <b>${L.PA[sel].ten}</b>: giá cao hơn <b>${trd(r.t.gia-A.t.gia)}</b>, phần đóng chậm đem gửi ngân hàng được <b>${trd(r.gain)}</b> tiền lãi. ${r.owe>1?`Đến ${MS(H0)} còn phải đóng thêm sau nhận nhà <b>${trd(r.owe)}</b> nhiều hơn ${bn}. `:''}Tính đến ${end}, khách <b class="${r.net>=0?'g':'x'}">${r.net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(r.net))}</b>.`;
  el.innerHTML=`<h3>So sánh phương án · tiền đóng chậm gửi ngân hàng</h3><p class="sub">Tầng ${f} · căn ${c} · ${L.QUY[q].ten}. Giả sử khách có sẵn tiền đóng theo ${bn}; chọn phương án khác thì phần chưa phải đóng được gửi tiết kiệm, mỗi khoản chọn cách ghép kỳ hạn lợi nhất, gộp lãi vào gốc.</p>
  <div class="chips" id="ssM"><button data-m="het" aria-pressed="${mode==='het'}">Tính đến khi đóng hết</button><button data-m="bg" aria-pressed="${mode==='bg'}">Tính đến khi nhận nhà</button></div>
  <div class="cards">${order.map(card).join('')}</div>
  <div class="kq">${kq}</div>
  <details class="ssd"><summary>Xem từng khoản gửi: số tháng, cách gửi tối ưu, tiền lãi (${r.rows.length} khoản)</summary><div class="tw"><table><thead><tr><th>Khoản tiền</th><th>Số tháng</th><th class="hm" style="text-align:left">Cách gửi tối ưu</th><th>Lãi</th><th class="hm">Gốc + lãi</th></tr></thead><tbody>${rows}</tbody><tfoot><tr><td colspan="2" style="text-align:left">Tổng lãi gửi nhờ đóng chậm</td><td class="hm"></td><td>${trd(r.gain)}</td><td class="hm"></td></tr></tfoot></table></div></details>
- <p><button type="button" class="btn sm" id="ssCopy">Chép so sánh gửi khách</button></p>
+ <p class="ssb"><button type="button" class="btn sm" id="ssImg">🖼 Tạo ảnh so sánh gửi khách</button><button type="button" class="btn sm ghost" id="ssCopy">Chép chữ</button></p>
  <details><summary>Lãi suất tiết kiệm từng kỳ hạn (%/năm)</summary><div class="rt">${Object.keys(R0).map(k=>`<label>${k} tháng<input inputmode="decimal" data-k="${k}" value="${String(R[k]).replace('.',',')}"></label>`).join('')}</div><button type="button" class="btn sm ghost" id="ssR">Về mức ban đầu</button></details>
  <p class="note">${sel==='TV'||pas.includes('TV')?'PA vay: khoản vay 70% được hỗ trợ lãi 24 tháng từ lần giải ngân đầu, giả định khách trả hết nợ khi hết hỗ trợ ('+MS(9+HTLS)+'). ':''}Số liệu tham khảo theo bảng giá, tiến độ dự kiến của Chủ đầu tư và lãi suất nhập ở trên; lãi tính tròn tháng, giả định gửi lại giữ nguyên lãi suất. Lãi thực tế theo ngân hàng tại ngày gửi.</p>`;
  el.querySelectorAll('.cd').forEach(b=>b.onclick=()=>{if(b.dataset.p!==base){sel=b.dataset.p;draw()}});
@@ -532,6 +535,54 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
  $('#ssR').onclick=()=>{R={...R0};memo={};save();draw()};
  $('#ssCopy').onclick=async()=>{const t=`So sánh phương án thanh toán – Lalalay Lala1, tầng ${f} căn ${c} (${L.UNITS[c][0]}, ${String(L.UNITS[c][2]).replace('.',',')} m²)\n`+order.map(p=>`• ${L.PA[p].ten}: ${L.ty(res[p].t.gia)}${p===base?'':` – lãi gửi nhờ đóng chậm ${trd(res[p].gain)}, ${res[p].net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(res[p].net))} so với ${bn}`}`).join('\n')+`\n\nPhương án có lợi nhất: ${L.PA[top].ten}.\nCách tính: phần tiền đóng chậm gửi tiết kiệm (${terms().map(k=>k+'th '+String(R[k]).replace('.',',')+'%').join(', ')}), mỗi khoản chọn kỳ hạn tối ưu, gộp lãi vào gốc, tính đến ${end}.\nSố liệu tham khảo. Liên hệ Hà Biên Thùy 0988037799.`;
   try{await navigator.clipboard.writeText(t);$('#ssCopy').textContent='Đã chép, dán vào Zalo được rồi'}catch(e){prompt('Chép nội dung:',t)}};}
+
+ // ---- ảnh so sánh gửi khách ----
+ let LAST=null;
+ const lo=()=>{const x=LAST,u=L.UNITS[x.c];return {...x,u}};
+ function wrap(g,t,x,y,w,lh){const ws=t.split(' ');let l='';for(const w0 of ws){const tt=l?l+' '+w0:w0;if(g.measureText(tt).width>w&&l){g.fillText(l,x,y);y+=lh;l=w0}else l=tt}if(l){g.fillText(l,x,y);y+=lh}return y}
+ function rr(g,x,y,w,h,r,fill,stroke,lw){g.beginPath();g.roundRect(x,y,w,h,r);if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.lineWidth=lw||2;g.strokeStyle=stroke;g.stroke()}}
+ async function makeImg(){await document.fonts.ready;const x=lo(),W=1080,SC=2,pad=64,BV="'Be Vietnam Pro',sans-serif",CG="'Cormorant Garamond',serif";
+  const av=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src='avatar.webp'});
+  const Hh=2400;const cv=document.createElement('canvas');cv.width=W*SC;cv.height=Hh*SC;const g=cv.getContext('2d');g.scale(SC,SC);
+  g.fillStyle='#f6efe7';g.fillRect(0,0,W,Hh);
+  // đầu ảnh
+  g.fillStyle='#b5482f';g.fillRect(0,0,W,250);g.fillStyle='#f3d9c9';g.font=`600 26px ${BV}`;g.fillText('LALALAY RESIDENCES · TÒA LALA1',pad,70);
+  g.fillStyle='#fff';g.font=`700 64px ${CG}`;g.fillText('So sánh phương án thanh toán',pad,140);
+  g.font=`500 28px ${BV}`;g.fillStyle='#fff';g.fillText(`Tầng ${x.f} · Căn ${x.c} · ${x.u[0]} · ${String(x.u[2]).replace('.',',')} m² · ${L.QUY[x.q].ten}`,pad,200);
+  let y=290;g.fillStyle='#7a5a48';g.font=`400 24px ${BV}`;y=wrap(g,`Giả sử khách có sẵn tiền đóng theo ${L.PA[x.base].ngan}. Chọn phương án khác thì phần tiền chưa phải đóng được gửi tiết kiệm (chọn kỳ hạn tối ưu, gộp lãi vào gốc) đến ${x.end}.`,pad,y,W-2*pad,36)+14;
+  // thẻ phương án
+  for(const p of x.order){const r=x.res[p],tp=p===x.top,b0=p===x.base,o=tp?56:0,ch=(b0?112:190)+o;
+   rr(g,pad,y,W-2*pad,ch,24,tp?'#eaf5ec':'#fffaf5',tp?'#2e7d4f':'#e8d9ca',tp?4:2);
+   if(tp){rr(g,pad+30,y+24,214,42,21,'#2e7d4f');g.fillStyle='#fff';g.font=`700 22px ${BV}`;g.fillText('✓ CÓ LỢI NHẤT',pad+50,y+53)}
+   g.fillStyle='#2b1a12';g.font=`600 28px ${BV}`;g.fillText(L.PA[p].ten,pad+30,y+56+o);
+   g.font=`700 44px ${BV}`;g.textAlign='right';g.fillText(L.ty(r.t.gia),W-pad-30,y+60+o);g.textAlign='left';
+   if(b0){g.fillStyle='#7a5a48';g.font=`400 24px ${BV}`;g.fillText('Mốc so sánh · đóng sớm, giá thấp nhất',pad+30,y+94+o)}
+   else{const ln=(t,v,c,yy)=>{g.font=`400 25px ${BV}`;g.fillStyle='#4a3428';g.fillText(t,pad+30,yy);g.font=`700 29px ${BV}`;g.fillStyle=c;g.textAlign='right';g.fillText(v,W-pad-30,yy);g.textAlign='left'};
+    g.strokeStyle='#e8d9ca';g.lineWidth=1.5;g.beginPath();g.moveTo(pad+30,y+84+o);g.lineTo(W-pad-30,y+84+o);g.stroke();
+    ln('Lãi gửi ngân hàng nhờ đóng chậm','+'+trd(r.gain),'#2e7d4f',y+124+o);
+    ln('So với '+L.PA[x.base].ngan,(r.net>=0?'Lợi hơn ':'Thiệt hơn ')+trd(Math.abs(r.net)),r.net>=0?'#2e7d4f':'#b5482f',y+166+o)}
+   y+=ch+18}
+  // thanh chi phí thực
+  y+=16;g.fillStyle='#2b1a12';g.font=`700 30px ${BV}`;g.fillText('Chi phí thực sau khi tính lãi gửi',pad,y);y+=16;
+  const bg=x.res[x.base].t.gia,cost=x.order.map(p=>bg-x.res[p].net),mx=Math.max(...cost),mn=Math.min(...cost);
+  for(const [i,p] of x.order.entries()){y+=26;g.fillStyle='#7a5a48';g.font=`500 22px ${BV}`;g.fillText(L.PA[p].ngan,pad,y+22);const bw=(W-2*pad-300)*(0.55+0.45*(cost[i]-mn*0.98)/(mx-mn*0.98||1));
+   rr(g,pad+190,y,bw,34,17,p===x.top?'#2e7d4f':'#d9805f');g.fillStyle='#2b1a12';g.font=`700 24px ${BV}`;g.fillText(L.ty(cost[i]),pad+200+bw,y+26);y+=34}
+  y+=46;// kết luận
+  {const t=`👉 Có lợi nhất cho căn này: ${L.PA[x.top].ten}.`;g.font=`600 27px ${BV}`;const nl=Math.ceil(g.measureText(t).width/(W-2*pad-56))||1,bh=44+nl*38;rr(g,pad,y,W-2*pad,bh,20,'#fbe9dc');g.fillStyle='#2b1a12';g.font=`600 27px ${BV}`;wrap(g,t,pad+28,y+50,W-2*pad-56,38);y+=bh+30}
+  g.fillStyle='#7a5a48';g.font=`400 20px ${BV}`;y=wrap(g,`Lãi suất tiết kiệm tham khảo: ${terms().map(k=>k+' tháng '+String(R[k]).replace('.',',')+'%').join(' · ')}. Giá theo bảng giá dự kiến của Chủ đầu tư, đã trừ chiết khấu. Số liệu mang tính tham khảo.`,pad,y,W-2*pad,30);
+  // chân ảnh
+  const fy=y+20;g.fillStyle='#2b1a12';g.fillRect(0,fy,W,150);
+  if(av){g.save();g.beginPath();g.arc(pad+50,fy+75,50,0,7);g.clip();g.drawImage(av,pad,fy+25,100,100);g.restore()}
+  g.fillStyle='#fff';g.font=`700 34px ${BV}`;g.fillText('Hà Biên Thùy',pad+130,fy+66);g.fillStyle='#f3d9c9';g.font=`500 24px ${BV}`;g.fillText('Quản lý dự án Lalalay · Tư vấn miễn phí',pad+130,fy+104);
+  g.textAlign='right';g.fillStyle='#fff';g.font=`700 40px ${BV}`;g.fillText('0988 037 799',W-pad,fy+70);g.fillStyle='#f3d9c9';g.font=`500 22px ${BV}`;g.fillText('Gọi / Zalo',W-pad,fy+104);g.textAlign='left';
+  const out=document.createElement('canvas');out.width=W*SC;out.height=(fy+150)*SC;out.getContext('2d').drawImage(cv,0,0);return out}
+ async function showImg(){const b=$('#ssImg'),t0=b.textContent;b.textContent='Đang tạo ảnh…';try{const cv=await makeImg(),url=cv.toDataURL('image/jpeg',.92),nm=`so-sanh-lala1-tang${LAST.f}-can${LAST.c}.jpg`;
+  let ov=$('#ssOv');if(!ov){ov=document.createElement('div');ov.id='ssOv';document.body.appendChild(ov)}
+  ov.innerHTML=`<div class="sso"><img src="${url}" alt="Ảnh so sánh phương án"><p>Nhấn giữ vào ảnh để lưu hoặc chia sẻ</p><div><a class="btn sm" href="${url}" download="${nm}">⬇ Tải ảnh</a><button type="button" class="btn sm" id="ssSh">Chia sẻ</button><button type="button" class="btn sm ghost" id="ssX">✕ Đóng</button></div></div>`;ov.hidden=false;
+  $('#ssX').onclick=()=>ov.hidden=true;ov.onclick=e=>{if(e.target===ov)ov.hidden=true};
+  $('#ssSh').onclick=async()=>{try{const bl=await new Promise(r=>cv.toBlob(r,'image/jpeg',.92)),fl=new File([bl],nm,{type:'image/jpeg'});if(navigator.canShare&&navigator.canShare({files:[fl]}))await navigator.share({files:[fl],title:'So sánh phương án – Lalalay Lala1'});else $('#ssSh').textContent='Máy chưa hỗ trợ, hãy nhấn giữ ảnh'}catch(e){}}}
+  finally{b.textContent=t0}}
+ document.addEventListener('click',e=>{if(e.target.id==='ssImg')showImg()});
 window.ssDraw=draw;})();
 
 function pick(f,c,p){fT.value=f;fillPA();fC.value=c;if(p)fP.value=p;render()}
