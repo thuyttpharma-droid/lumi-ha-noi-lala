@@ -186,6 +186,22 @@ li.kn.on{background:#f3dccd}
 .plt{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px}.plt summary{cursor:pointer;font-weight:700;color:var(--brand);padding:10px 0}.plt ol{margin:4px 0 12px;padding-left:22px;line-height:1.55}.plt li{margin:0 0 8px}
 .plq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}.plq>div{background:#f6ece2;border-radius:10px;padding:8px 10px}.plq small{display:block;color:var(--mute);font-size:12px}.plq b{font-size:13.5px}
 @media(max-width:700px){.plq{grid-template-columns:1fr 1fr}}
+.ss{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.ss h3{margin:0 0 4px}.ss .sub{color:var(--mute);font-size:14px;margin:0 0 12px}
+.ss .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.ss .chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.ss .chips button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.ss .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:8px 0 14px}
+.ss .cd{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.ss .cd[aria-pressed=true]{outline:2px solid var(--brand)}.ss .cd.top{background:#eef6ef;border-color:#9cc6a6}
+.ss .cd small{display:block;color:var(--mute);font-size:12.5px}.ss .cd b{display:block;font-size:20px;margin:2px 0}.ss .cd .g{color:#2e7d4f}.ss .cd .x{color:#b5482f}
+.ss .tag{display:inline-block;background:#2e7d4f;color:#fff;border-radius:999px;font-size:11.5px;padding:2px 8px;margin-bottom:4px}
+.ss table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}.ss th,.ss td{padding:7px 5px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}.ss th:first-child,.ss td:first-child{text-align:left}.ss th{color:var(--mute);font-weight:600;font-size:12.5px}
+.ss td small{display:block;color:var(--mute)}.ss .sm{display:none}.ss td:not(:first-child){white-space:nowrap}.ss tr.neg td{color:#b5482f}.ss tr.end td{background:#f3f8f3}.ss tfoot td{font-weight:700}
+.ss .tw{overflow-x:auto}.ss .kq{background:#fbf1e8;border-radius:12px;padding:10px 12px;margin:10px 0;line-height:1.5}
+.ss .rt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0}.ss .rt label{font-size:12px;color:var(--mute);text-align:center}.ss .rt input{width:100%;box-sizing:border-box;padding:7px 2px;border:1px solid var(--line);border-radius:8px;text-align:center;font:inherit;font-weight:700}
+.ss details{margin-top:8px}.ss summary{cursor:pointer;color:var(--brand);font-weight:600}
+.ss .note{font-size:12.5px;color:var(--mute);margin-top:8px}
+@media(max-width:600px){.ss .sm{display:block}.ss .rt{grid-template-columns:repeat(4,minmax(0,1fr))}.ss .hm{display:none}}
 </style>
 <style id="phcss"></style>
 <style>:root{--ac:var(--brand)}
@@ -394,6 +410,7 @@ li.kn.on{background:#f3dccd}
  <div class="kick">Chọn tầng · căn · phương án thanh toán</div><h2>Phiếu tính giá tạm tính</h2>
  <p class="snapb"><button type="button" class="btn sm" id="bSnap">📸 Thu phiếu tính giá để chụp</button><span>Thu gọn vừa 1 màn hình điện thoại, chụp gửi khách · dùng cho mọi phương án</span></p>
  <div id="out"></div>
+ <div id="ss" class="ss"></div>
  <p style="margin-top:14px"><a class="btn sm ghost" href="#mat-bang" id="bBack">‹ Chọn căn khác</a></p>
 </div></section>
 
@@ -466,7 +483,57 @@ for(let f=3;f<=20;f++)fT.add(new Option('Tầng '+f+(f<=7?' · Quỹ Lalakey':' 
 CANS.forEach(c=>fC.add(new Option('Căn '+c+' · '+L.UNITS[c][0]+' · '+L.UNITS[c][2].toLocaleString('vi-VN')+' m²',c)));
 function fillPA(){const q=L.quyOf(+fT.value),old=fP.value;fP.innerHTML='';L.QUY[q].pa.forEach(p=>fP.add(new Option(L.PA[p].ten,p)));if(L.QUY[q].pa.includes(old))fP.value=old}
 function render(){const t=L.tinh(+fT.value,fC.value,fP.value);$('#out').innerHTML=L.phieuHTML(t);
- history.replaceState(null,'','#phieu-'+t.tang+'-'+t.can+'-'+t.pa);window.lalaSave&&lalaSave()}
+ history.replaceState(null,'','#phieu-'+t.tang+'-'+t.can+'-'+t.pa);window.ssDraw&&ssDraw();window.lalaSave&&lalaSave()}
+
+// ===== So sánh phương án: tiền đóng chậm gửi ngân hàng =====
+(()=>{const SK='lala1.ls',R0={1:4.4,3:4.65,6:6.2,12:6.4,18:5.5,24:5.5,36:5.5};
+let R={...R0},mode='het',sel=null;try{const o=JSON.parse(localStorage.getItem(SK));if(o&&o.R)R={...R0,...o.R};if(o&&o.mode)mode=o.mode}catch(e){}
+const save=()=>{try{localStorage.setItem(SK,JSON.stringify({R,mode}))}catch(e){}};
+const H0=26,HTLS=24;
+const mon=s=>{if(/Ngày T/.test(s))return 0;if(/T\+30/.test(s))return 1;if(/T\+60/.test(s))return 2;let m=s.match(/Quý (\d)\/(\d{4})/);if(m)return (m[2]-2027)*12+(+m[1])*3-1;if(/Khi có sổ/.test(s))return 33;m=s.match(/(\d\d)\/(\d{4})/);return m?(m[2]-2027)*12+(+m[1]-1):0};
+const MS=m=>String(m%12+1).padStart(2,'0')+'/'+(2027+Math.floor(m/12));
+let memo={};const terms=()=>Object.keys(R).map(Number).filter(k=>R[k]>0).sort((a,b)=>a-b);
+function best(h){if(memo[h])return memo[h];const T=terms(),d=[{v:1,q:[]}];for(let m=1;m<=h;m++){let b={v:d[m-1].v,q:[...d[m-1].q,0]};for(const k of T)if(k<=m){const c={v:d[m-k].v*(1+R[k]/100*k/12),q:[...d[m-k].q,k]};if(c.v>b.v+1e-12||(Math.abs(c.v-b.v)<1e-12&&c.q.length<b.q.length))b=c}d[m]=b}return memo[h]=d[h]}
+const plan=q=>{const g=[];for(const k of [...q].sort((a,b)=>b-a)){const l=g[g.length-1];l&&l[0]===k?l[1]++:g.push([k,1])}return g.length?g.map(([k,n])=>k?`${k} th${n>1?' × '+n:''}`:`để không ${n} th`).join(' + '):'–'};
+function cf(f,c,pa){const t=L.tinh(f,c,pa),o={};let nh=0,m1=null;for(const d of t.dot){const m=mon(d.tg);if(d.nguon==='NH'){nh+=d.tien;if(m1===null)m1=m;continue}o[m]=(o[m]||0)+d.tien}
+ if(nh)o[m1+HTLS]=(o[m1+HTLS]||0)+nh;return {t,o}}
+function run(A,B){const all=[...new Set([...Object.keys(A.o),...Object.keys(B.o)].map(Number))].sort((a,b)=>a-b),H=mode==='bg'?H0:all[all.length-1];
+ const tr=[],rows=[];let lost=0,gain=0;
+ for(const m of all){if(m>H)break;const e=(A.o[m]||0)-(B.o[m]||0);
+  if(e>0)tr.push({m0:m,p:e});
+  else if(e<0){let need=-e;while(need>1&&tr.length){const t=tr[0],h=m-t.m0,b=best(h),val=t.p*b.v;
+    if(val<=need+1){rows.push({k:'rut',m0:t.m0,m1:m,h,p:t.p,q:b.q,v:val});gain+=val-t.p;need-=val;tr.shift()}
+    else{const p=need/b.v;rows.push({k:'rut',m0:t.m0,m1:m,h,p,q:b.q,v:need});gain+=need-p;t.p-=p;need=0}}
+   if(need>1){const h=H-m,b=best(h);lost+=need*b.v;rows.push({k:'them',m0:m,m1:H,h,p:need,q:b.q,v:need*b.v})}}}
+ let pot=0;for(const t of tr){const h=H-t.m0,b=best(h);rows.push({k:'con',m0:t.m0,m1:H,h,p:t.p,q:b.q,v:t.p*b.v});pot+=t.p*b.v;gain+=t.p*b.v-t.p}
+ const owe=all.filter(m=>m>H).reduce((s,m)=>s+(B.o[m]||0)-(A.o[m]||0),0);
+ return {H,rows,lost,pot,owe,gain,net:pot-lost-owe}}
+const trd=x=>Math.round(x/1e6).toLocaleString('vi-VN')+' tr',sg=x=>(x>=0?'+':'−')+trd(Math.abs(x));
+function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=fC.value,q=L.quyOf(f),pas=L.QUY[q].pa,base=pas.includes('TS')?'TS':'LE';
+ const A=cf(f,c,base),res={};res[base]={t:A.t,net:0,gain:0};for(const p of pas)if(p!==base){const B=cf(f,c,p);res[p]={t:B.t,...run(A,B)}}
+ const order=[base,...pas.filter(p=>p!==base)],top=order.reduce((a,b)=>res[b].net>res[a].net?b:a);
+ if(!sel||!res[sel]||sel===base)sel=order.find(p=>p!==base);const r=res[sel],bn=L.PA[base].ngan;
+ const card=p=>{const x=res[p];return `<button class="cd${p===top?' top':''}" data-p="${p}" aria-pressed="${p===sel}">${p===top?'<span class="tag">Có lợi nhất</span>':''}<small>${L.PA[p].ten}</small><b>${L.ty(x.t.gia)}</b>${p===base?`<small>Mốc so sánh</small>`:`<small>Lãi gửi nhờ đóng chậm <span class="g">${sg(x.gain)}</span></small><small>So với ${bn}: <span class="${x.net>=0?'g':'x'}">${x.net>=0?'lợi hơn ':'thiệt hơn '}${trd(Math.abs(x.net))}</span></small>`}</button>`};
+ const lbl={rut:'Rút ra đóng đợt',con:'Còn lại, gửi tiếp',them:'Đóng thêm so với '+bn+' (mất lãi gửi)'};
+ const rows=r.rows.map(x=>`<tr class="${x.k==='them'?'neg':x.k==='con'?'end':''}"><td>${lbl[x.k]}<br><small>${MS(x.m0)} → ${MS(x.m1)} · gốc ${trd(x.p)}</small><small class="sm">Gửi: ${plan(x.q)}</small></td><td>${x.h}</td><td class="hm" style="text-align:left">${plan(x.q)}</td><td>${x.k==='them'&&x.v-x.p>=5e5?'−':''}${trd(x.v-x.p)}</td><td class="hm">${x.k==='them'?'−':''}${trd(x.v)}</td></tr>`).join('');
+ const end=r.H===H0?'khi nhận nhà ('+MS(H0)+')':'khi đóng hết ('+MS(r.H)+')';
+ const kq=`Nếu có sẵn tiền theo <b>${bn}</b> mà chọn <b>${L.PA[sel].ten}</b>: giá cao hơn <b>${trd(r.t.gia-A.t.gia)}</b>, phần đóng chậm đem gửi ngân hàng được <b>${trd(r.gain)}</b> tiền lãi. ${r.owe>1?`Đến ${MS(H0)} còn phải đóng thêm sau nhận nhà <b>${trd(r.owe)}</b> nhiều hơn ${bn}. `:''}Tính đến ${end}, khách <b class="${r.net>=0?'g':'x'}">${r.net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(r.net))}</b>.`;
+ el.innerHTML=`<h3>So sánh phương án · tiền đóng chậm gửi ngân hàng</h3><p class="sub">Tầng ${f} · căn ${c} · ${L.QUY[q].ten}. Giả sử khách có sẵn tiền đóng theo ${bn}; chọn phương án khác thì phần chưa phải đóng được gửi tiết kiệm, mỗi khoản chọn cách ghép kỳ hạn lợi nhất, gộp lãi vào gốc.</p>
+ <div class="chips" id="ssM"><button data-m="het" aria-pressed="${mode==='het'}">Tính đến khi đóng hết</button><button data-m="bg" aria-pressed="${mode==='bg'}">Tính đến khi nhận nhà</button></div>
+ <div class="cards">${order.map(card).join('')}</div>
+ <div class="kq">${kq}</div>
+ <details class="ssd"><summary>Xem từng khoản gửi: số tháng, cách gửi tối ưu, tiền lãi (${r.rows.length} khoản)</summary><div class="tw"><table><thead><tr><th>Khoản tiền</th><th>Số tháng</th><th class="hm" style="text-align:left">Cách gửi tối ưu</th><th>Lãi</th><th class="hm">Gốc + lãi</th></tr></thead><tbody>${rows}</tbody><tfoot><tr><td colspan="2" style="text-align:left">Tổng lãi gửi nhờ đóng chậm</td><td class="hm"></td><td>${trd(r.gain)}</td><td class="hm"></td></tr></tfoot></table></div></details>
+ <p><button type="button" class="btn sm" id="ssCopy">Chép so sánh gửi khách</button></p>
+ <details><summary>Lãi suất tiết kiệm từng kỳ hạn (%/năm)</summary><div class="rt">${Object.keys(R0).map(k=>`<label>${k} tháng<input inputmode="decimal" data-k="${k}" value="${String(R[k]).replace('.',',')}"></label>`).join('')}</div><button type="button" class="btn sm ghost" id="ssR">Về mức ban đầu</button></details>
+ <p class="note">${sel==='TV'||pas.includes('TV')?'PA vay: khoản vay 70% được hỗ trợ lãi 24 tháng từ lần giải ngân đầu, giả định khách trả hết nợ khi hết hỗ trợ ('+MS(9+HTLS)+'). ':''}Số liệu tham khảo theo bảng giá, tiến độ dự kiến của Chủ đầu tư và lãi suất nhập ở trên; lãi tính tròn tháng, giả định gửi lại giữ nguyên lãi suất. Lãi thực tế theo ngân hàng tại ngày gửi.</p>`;
+ el.querySelectorAll('.cd').forEach(b=>b.onclick=()=>{if(b.dataset.p!==base){sel=b.dataset.p;draw()}});
+ el.querySelectorAll('#ssM button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;save();draw()});
+ el.querySelectorAll('.rt input').forEach(i=>i.onchange=()=>{const v=parseFloat(i.value.replace(',','.'));if(v>=0&&v<=20){R[i.dataset.k]=v;memo={};save();draw()}else i.value=String(R[i.dataset.k]).replace('.',',')});
+ $('#ssR').onclick=()=>{R={...R0};memo={};save();draw()};
+ $('#ssCopy').onclick=async()=>{const t=`So sánh phương án thanh toán – Lalalay Lala1, tầng ${f} căn ${c} (${L.UNITS[c][0]}, ${String(L.UNITS[c][2]).replace('.',',')} m²)\n`+order.map(p=>`• ${L.PA[p].ten}: ${L.ty(res[p].t.gia)}${p===base?'':` – lãi gửi nhờ đóng chậm ${trd(res[p].gain)}, ${res[p].net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(res[p].net))} so với ${bn}`}`).join('\n')+`\n\nPhương án có lợi nhất: ${L.PA[top].ten}.\nCách tính: phần tiền đóng chậm gửi tiết kiệm (${terms().map(k=>k+'th '+String(R[k]).replace('.',',')+'%').join(', ')}), mỗi khoản chọn kỳ hạn tối ưu, gộp lãi vào gốc, tính đến ${end}.\nSố liệu tham khảo. Liên hệ Hà Biên Thùy 0988037799.`;
+  try{await navigator.clipboard.writeText(t);$('#ssCopy').textContent='Đã chép, dán vào Zalo được rồi'}catch(e){prompt('Chép nội dung:',t)}};}
+window.ssDraw=draw;})();
+
 function pick(f,c,p){fT.value=f;fillPA();fC.value=c;if(p)fP.value=p;render()}
 fT.onchange=()=>{fillPA();render()};[fC,fP].forEach(e=>e.onchange=render);
 const PH=$('#phieu');const phT=()=>{const o=!PH.hidden;($('#bShow')||document.createElement('b')).textContent=o?'Ẩn phiếu tính giá ▴':'Xem phiếu tính giá tạm tính ▾';($('#bShow')||document.createElement('b')).setAttribute('aria-expanded',o)};function showPhieu(go){PH.hidden=false;phT();render();if(go)setTimeout(()=>PH.scrollIntoView({behavior:'smooth'}),30)}
