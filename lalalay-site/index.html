@@ -205,6 +205,7 @@ li.kn.on{background:#f3dccd}
 #ssOv{position:fixed;inset:0;z-index:200;background:#1c120cdd;display:grid;place-items:center;padding:14px;overflow:auto}#ssOv[hidden]{display:none}
 .sso{max-width:520px;width:100%;text-align:center}.sso img{width:100%;border-radius:12px;box-shadow:0 10px 30px #0006;display:block}.sso p{color:#f3d9c9;font-size:14px;margin:10px 0}.sso div{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.sso .ghost{background:#fff}
 .ssb{display:flex;gap:8px;flex-wrap:wrap}
+.ss .kql{width:100%;border-collapse:collapse;font-size:14.5px}.ss .kql td{padding:6px 0;border-bottom:1px dashed #e3cdb9;text-align:left;vertical-align:top}.ss .kql td:last-child{text-align:right;white-space:nowrap;padding-left:10px}.ss .kql small{display:block;font-size:12px;color:var(--mute)}.ss .kql .kt td{border-bottom:0;padding-top:9px;font-weight:600}.ss .g{color:#2e7d4f}.ss .x{color:#b5482f}
 </style>
 <style id="phcss"></style>
 <style>:root{--ac:var(--brand)}
@@ -510,17 +511,24 @@ function run(A,B){const all=[...new Set([...Object.keys(A.o),...Object.keys(B.o)
    if(need>1){const h=H-m,b=best(h);lost+=need*b.v;rows.push({k:'them',m0:m,m1:H,h,p:need,q:b.q,v:need*b.v})}}}
  let pot=0;for(const t of tr){const h=H-t.m0,b=best(h);rows.push({k:'con',m0:t.m0,m1:H,h,p:t.p,q:b.q,v:t.p*b.v});pot+=t.p*b.v;gain+=t.p*b.v-t.p}
  const owe=all.filter(m=>m>H).reduce((s,m)=>s+(B.o[m]||0)-(A.o[m]||0),0);
- return {H,rows,lost,pot,owe,gain,net:pot-lost-owe}}
+ const dr=rows.filter(x=>x.k!=='them'),dep=dr.reduce((a,x)=>a+x.p,0),hb=dep?dr.reduce((a,x)=>a+x.p*x.h,0)/dep:0,extra=rows.filter(x=>x.k==='them').reduce((a,x)=>a+x.p,0);
+ return {H,rows,lost,pot,owe,gain,dep,hb,extra,net:pot-lost-owe}}
 const trd=x=>Math.round(x/1e6).toLocaleString('vi-VN')+' tr',sg=x=>(x>=0?'+':'−')+trd(Math.abs(x));
 function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=fC.value,q=L.quyOf(f),pas=L.QUY[q].pa,base=pas.includes('TS')?'TS':'LE';
  const A=cf(f,c,base),res={};res[base]={t:A.t,net:0,gain:0};for(const p of pas)if(p!==base){const B=cf(f,c,p);res[p]={t:B.t,...run(A,B)}}
  const order=[base,...pas.filter(p=>p!==base)],top=order.reduce((a,b)=>res[b].net>res[a].net?b:a);
  if(!sel||!res[sel]||sel===base)sel=order.find(p=>p!==base);const r=res[sel],bn=L.PA[base].ngan;
- const card=p=>{const x=res[p];return `<button class="cd${p===top?' top':''}" data-p="${p}" aria-pressed="${p===sel}">${p===top?'<span class="tag">Có lợi nhất</span>':''}<small>${L.PA[p].ten}</small><b>${L.ty(x.t.gia)}</b>${p===base?`<small>Mốc so sánh</small>`:`<small>Lãi gửi nhờ đóng chậm <span class="g">${sg(x.gain)}</span></small><small>So với ${bn}: <span class="${x.net>=0?'g':'x'}">${x.net>=0?'lợi hơn ':'thiệt hơn '}${trd(Math.abs(x.net))}</span></small>`}</button>`};
+ const card=p=>{const x=res[p];return `<button class="cd${p===top?' top':''}" data-p="${p}" aria-pressed="${p===sel}">${p===top?'<span class="tag">Có lợi nhất</span>':''}<small>${L.PA[p].ten}</small><b>${L.ty(x.t.gia)}</b>${p===base?`<small>Mốc so sánh</small>`:`<small>Đóng chậm ${L.ty(x.dep)} · lãi gửi <span class="g">${sg(x.gain)}</span></small><small>So với ${bn}: <span class="${x.net>=0?'g':'x'}">${x.net>=0?'lợi hơn ':'thiệt hơn '}${trd(Math.abs(x.net))}</span></small>`}</button>`};
  const lbl={rut:'Rút ra đóng đợt',con:'Còn lại, gửi tiếp',them:'Đóng thêm so với '+bn+' (mất lãi gửi)'};
  const rows=r.rows.map(x=>`<tr class="${x.k==='them'?'neg':x.k==='con'?'end':''}"><td>${lbl[x.k]}<br><small>${MS(x.m0)} → ${MS(x.m1)} · gốc ${trd(x.p)}</small><small class="sm">Gửi: ${plan(x.q)}</small></td><td>${x.h}</td><td class="hm" style="text-align:left">${plan(x.q)}</td><td>${x.k==='them'&&x.v-x.p>=5e5?'−':''}${trd(x.v-x.p)}</td><td class="hm">${x.k==='them'?'−':''}${trd(x.v)}</td></tr>`).join('');
  const end=r.H===H0?'khi nhận nhà ('+MS(H0)+')':'khi đóng hết ('+MS(r.H)+')';
- LAST={f,c,q,base,order,res,top,end};const kq=`Nếu có sẵn tiền theo <b>${bn}</b> mà chọn <b>${L.PA[sel].ten}</b>: giá cao hơn <b>${trd(r.t.gia-A.t.gia)}</b>, phần đóng chậm đem gửi ngân hàng được <b>${trd(r.gain)}</b> tiền lãi. ${r.owe>1?`Đến ${MS(H0)} còn phải đóng thêm sau nhận nhà <b>${trd(r.owe)}</b> nhiều hơn ${bn}. `:''}Tính đến ${end}, khách <b class="${r.net>=0?'g':'x'}">${r.net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(r.net))}</b>.`;
+ LAST={f,c,q,base,order,res,top,end};const kq=`<p style="margin:0 0 6px">Có sẵn tiền theo <b>${bn}</b> nhưng chọn <b>${L.PA[sel].ten}</b>:</p><table class="kql">
+ <tr><td>Giá cao hơn ${bn}</td><td><b>${trd(r.t.gia-A.t.gia)}</b></td></tr>
+ <tr><td>Số tiền đóng chậm đem gửi ngân hàng<small>Gửi bình quân ${Math.round(r.hb)} tháng</small></td><td><b>${L.ty(r.dep)}</b></td></tr>
+ ${r.extra>1?`<tr><td>Các đợt đóng cao hơn ${bn}<small>Phải bỏ thêm tiền, mất phần lãi gửi</small></td><td><b>${trd(r.extra)}</b></td></tr>`:''}
+ <tr><td>Tiền lãi gửi được nhờ đóng chậm</td><td><b class="g">+${trd(r.gain)}</b></td></tr>
+ ${r.owe>1?`<tr><td>Còn phải đóng sau nhận nhà nhiều hơn ${bn}</td><td><b>${trd(r.owe)}</b></td></tr>`:''}
+ <tr class="kt"><td>Kết quả tính đến ${end}</td><td><b class="${r.net>=0?'g':'x'}">${r.net>=0?'Lợi hơn':'Thiệt hơn'} ${trd(Math.abs(r.net))}</b></td></tr></table>`;
  el.innerHTML=`<h3>So sánh phương án · tiền đóng chậm gửi ngân hàng</h3><p class="sub">Tầng ${f} · căn ${c} · ${L.QUY[q].ten}. Giả sử khách có sẵn tiền đóng theo ${bn}; chọn phương án khác thì phần chưa phải đóng được gửi tiết kiệm, mỗi khoản chọn cách ghép kỳ hạn lợi nhất, gộp lãi vào gốc.</p>
  <div class="chips" id="ssM"><button data-m="het" aria-pressed="${mode==='het'}">Tính đến khi đóng hết</button><button data-m="bg" aria-pressed="${mode==='bg'}">Tính đến khi nhận nhà</button></div>
  <div class="cards">${order.map(card).join('')}</div>
@@ -533,7 +541,7 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
  el.querySelectorAll('#ssM button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;save();draw()});
  el.querySelectorAll('.rt input').forEach(i=>i.onchange=()=>{const v=parseFloat(i.value.replace(',','.'));if(v>=0&&v<=20){R[i.dataset.k]=v;memo={};save();draw()}else i.value=String(R[i.dataset.k]).replace('.',',')});
  $('#ssR').onclick=()=>{R={...R0};memo={};save();draw()};
- $('#ssCopy').onclick=async()=>{const t=`So sánh phương án thanh toán – Lalalay Lala1, tầng ${f} căn ${c} (${L.UNITS[c][0]}, ${String(L.UNITS[c][2]).replace('.',',')} m²)\n`+order.map(p=>`• ${L.PA[p].ten}: ${L.ty(res[p].t.gia)}${p===base?'':` – lãi gửi nhờ đóng chậm ${trd(res[p].gain)}, ${res[p].net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(res[p].net))} so với ${bn}`}`).join('\n')+`\n\nPhương án có lợi nhất: ${L.PA[top].ten}.\nCách tính: phần tiền đóng chậm gửi tiết kiệm (${terms().map(k=>k+'th '+String(R[k]).replace('.',',')+'%').join(', ')}), mỗi khoản chọn kỳ hạn tối ưu, gộp lãi vào gốc, tính đến ${end}.\nSố liệu tham khảo. Liên hệ Hà Biên Thùy 0988037799.`;
+ $('#ssCopy').onclick=async()=>{const t=`So sánh phương án thanh toán – Lalalay Lala1, tầng ${f} căn ${c} (${L.UNITS[c][0]}, ${String(L.UNITS[c][2]).replace('.',',')} m²)\n`+order.map(p=>`• ${L.PA[p].ten}: ${L.ty(res[p].t.gia)}${p===base?'':` – đóng chậm ${L.ty(res[p].dep)} (gửi bình quân ${Math.round(res[p].hb)} tháng), lãi gửi ${trd(res[p].gain)}, ${res[p].net>=0?'lợi hơn':'thiệt hơn'} ${trd(Math.abs(res[p].net))} so với ${bn}`}`).join('\n')+`\n\nPhương án có lợi nhất: ${L.PA[top].ten}.\nCách tính: phần tiền đóng chậm gửi tiết kiệm (${terms().map(k=>k+'th '+String(R[k]).replace('.',',')+'%').join(', ')}), mỗi khoản chọn kỳ hạn tối ưu, gộp lãi vào gốc, tính đến ${end}.\nSố liệu tham khảo. Liên hệ Hà Biên Thùy 0988037799.`;
   try{await navigator.clipboard.writeText(t);$('#ssCopy').textContent='Đã chép, dán vào Zalo được rồi'}catch(e){prompt('Chép nội dung:',t)}};}
 
  // ---- ảnh so sánh gửi khách ----
@@ -551,7 +559,7 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
   g.font=`500 28px ${BV}`;g.fillStyle='#fff';g.fillText(`Tầng ${x.f} · Căn ${x.c} · ${x.u[0]} · ${String(x.u[2]).replace('.',',')} m² · ${L.QUY[x.q].ten}`,pad,200);
   let y=290;g.fillStyle='#7a5a48';g.font=`400 24px ${BV}`;y=wrap(g,`Giả sử khách có sẵn tiền đóng theo ${L.PA[x.base].ngan}. Chọn phương án khác thì phần tiền chưa phải đóng được gửi tiết kiệm (chọn kỳ hạn tối ưu, gộp lãi vào gốc) đến ${x.end}.`,pad,y,W-2*pad,36)+14;
   // thẻ phương án
-  for(const p of x.order){const r=x.res[p],tp=p===x.top,b0=p===x.base,o=tp?56:0,ch=(b0?112:190)+o;
+  for(const p of x.order){const r=x.res[p],tp=p===x.top,b0=p===x.base,o=tp?56:0,ch=(b0?112:232)+o;
    rr(g,pad,y,W-2*pad,ch,24,tp?'#eaf5ec':'#fffaf5',tp?'#2e7d4f':'#e8d9ca',tp?4:2);
    if(tp){rr(g,pad+30,y+24,214,42,21,'#2e7d4f');g.fillStyle='#fff';g.font=`700 22px ${BV}`;g.fillText('✓ CÓ LỢI NHẤT',pad+50,y+53)}
    g.fillStyle='#2b1a12';g.font=`600 28px ${BV}`;g.fillText(L.PA[p].ten,pad+30,y+56+o);
@@ -559,8 +567,8 @@ function draw(){const el=$('#ss');if(!el||!fT.value)return;const f=+fT.value,c=f
    if(b0){g.fillStyle='#7a5a48';g.font=`400 24px ${BV}`;g.fillText('Mốc so sánh · đóng sớm, giá thấp nhất',pad+30,y+94+o)}
    else{const ln=(t,v,c,yy)=>{g.font=`400 25px ${BV}`;g.fillStyle='#4a3428';g.fillText(t,pad+30,yy);g.font=`700 29px ${BV}`;g.fillStyle=c;g.textAlign='right';g.fillText(v,W-pad-30,yy);g.textAlign='left'};
     g.strokeStyle='#e8d9ca';g.lineWidth=1.5;g.beginPath();g.moveTo(pad+30,y+84+o);g.lineTo(W-pad-30,y+84+o);g.stroke();
-    ln('Lãi gửi ngân hàng nhờ đóng chậm','+'+trd(r.gain),'#2e7d4f',y+124+o);
-    ln('So với '+L.PA[x.base].ngan,(r.net>=0?'Lợi hơn ':'Thiệt hơn ')+trd(Math.abs(r.net)),r.net>=0?'#2e7d4f':'#b5482f',y+166+o)}
+    ln('Số tiền đóng chậm đem gửi ('+Math.round(r.hb)+' tháng bình quân)',L.ty(r.dep),'#2b1a12',y+124+o);ln('Tiền lãi gửi được','+'+trd(r.gain),'#2e7d4f',y+166+o);
+    ln('So với '+L.PA[x.base].ngan,(r.net>=0?'Lợi hơn ':'Thiệt hơn ')+trd(Math.abs(r.net)),r.net>=0?'#2e7d4f':'#b5482f',y+208+o)}
    y+=ch+18}
   // thanh chi phí thực
   y+=16;g.fillStyle='#2b1a12';g.font=`700 30px ${BV}`;g.fillText('Chi phí thực sau khi tính lãi gửi',pad,y);y+=16;
